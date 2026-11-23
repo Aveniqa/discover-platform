@@ -5,8 +5,30 @@
     <link>https://surfaced-x.pages.dev</link>
     <description>Fresh discoveries, trending products, hidden gems, future tech, and daily tools — curated every day.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 20 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 23 Nov 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://surfaced-x.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>CloudStream</title>
+      <link>https://surfaced-x.pages.dev/item/cloudstream</link>
+      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/cloudstream</guid>
+      <description>CloudStream is an open-source application designed to stream movies and TV shows from various online sources directly to your device. It aggregates content from numerous providers, allowing you to browse, search, and watch without needing multiple subscriptions. The app supports a wide range of devices and offers a clean, user-friendly interface. It is entirely free to use, with no hidden costs or premium tiers.</description>
+      <category>Daily Tools</category>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://images.pexels.com/photos/218686/pexels-photo-218686.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
+      <media:content url="https://images.pexels.com/photos/218686/pexels-photo-218686.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.pexels.com/photos/218686/pexels-photo-218686.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
+    </item>
+    <item>
+      <title>Leonida</title>
+      <link>https://surfaced-x.pages.dev/item/projectleonida-leonida</link>
+      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/projectleonida-leonida</guid>
+      <description>Leonida is a native PC recompilation project for the Xbox version of Grand Theft Auto VI. It allows players to run the game on their Windows PCs by building it from their own copy of the game files. The project is open-source and available on GitHub, with detailed instructions on how to build and run it. While not a full game release itself, it aims to bring the experience of GTA VI to PC players who might otherwise not have access.</description>
+      <category>Daily Tools</category>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://images.pexels.com/photos/2106216/pexels-photo-2106216.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
+      <media:content url="https://images.pexels.com/photos/2106216/pexels-photo-2106216.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.pexels.com/photos/2106216/pexels-photo-2106216.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
+    </item>
     <item>
       <title>beacon.sh</title>
       <link>https://surfaced-x.pages.dev/item/beacon</link>
@@ -14,6 +36,9 @@
       <description>beacon.sh provides an open-source, self-improving memory layer for AI coding agents. It integrates with over 20 different agent harnesses, including popular ones like Claude Code and Cursor. By capturing and compounding knowledge from every agent session, beacon.sh ensures that each subsequent agent interaction starts with a richer, more informed context. This eliminates redundant learning and allows AI agents to become progressively smarter and more efficient over time. The project is licensed under MIT and is actively developed on GitHub.</description>
       <category>Daily Tools</category>
       <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://images.unsplash.com/photo-1537884631310-061c11097503?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3w5MTg2MDZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTU0NzMxOTh8&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
+      <media:content url="https://images.unsplash.com/photo-1537884631310-061c11097503?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3w5MTg2MDZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTU0NzMxOTh8&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.unsplash.com/photo-1537884631310-061c11097503?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3w5MTg2MDZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTU0NzMxOTh8&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
       <title>Alsona</title>
@@ -22,6 +47,9 @@
       <description>Alsona is an AI-powered sales intelligence tool that identifies prospects showing immediate buying intent. It analyzes over 32 diverse signals, including hiring trends, funding announcements, technology adoption, customer reviews, and ad spend, to pinpoint individuals and companies most likely to purchase. The platform then translates these signals into personalized outreach strategies, aiming to convert passive interest into booked sales calls. Pricing is typically offered via custom quotes, reflecting its enterprise-grade capabilities.</description>
       <category>Daily Tools</category>
       <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://images.pexels.com/photos/7580647/pexels-photo-7580647.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
+      <media:content url="https://images.pexels.com/photos/7580647/pexels-photo-7580647.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.pexels.com/photos/7580647/pexels-photo-7580647.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
     </item>
     <item>
       <title>HGhub</title>
@@ -30,6 +58,9 @@
       <description>HGhub is a universal video player that connects to content through plugins. It consolidates browsing, searching, playback, and personal media libraries into a single application. By importing JavaScript plugins, users can access diverse content sources and manage them through a unified interface. HGhub itself does not provide content sources or distribute third-party plugins, placing the control and responsibility with the user. It supports HLS and standard video formats, offering flexible playback options like line switching and resolution adjustments.</description>
       <category>Daily Tools</category>
       <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://images.pexels.com/photos/7635005/pexels-photo-7635005.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
+      <media:content url="https://images.pexels.com/photos/7635005/pexels-photo-7635005.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.pexels.com/photos/7635005/pexels-photo-7635005.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
     </item>
     <item>
       <title>kiri</title>
@@ -38,6 +69,9 @@
       <description>Kiri is a lightweight and high-performance container runtime designed for macOS, Windows, and Linux. It&apos;s built to be a direct replacement for Docker, allowing you to run your existing Docker images seamlessly. Kiri works with the Docker CLI, Compose, and buildx that you already use, ensuring a smooth transition. It also offers a free alternative to services like Ngrok for exposing local services to the internet. Its primary focus is on speed and minimal resource consumption, making it ideal for development environments.</description>
       <category>Daily Tools</category>
       <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://images.pexels.com/photos/39277867/pexels-photo-39277867.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
+      <media:content url="https://images.pexels.com/photos/39277867/pexels-photo-39277867.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.pexels.com/photos/39277867/pexels-photo-39277867.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
     </item>
     <item>
       <title>rea-video</title>
@@ -381,6 +415,17 @@
       <media:thumbnail url="https://images.pexels.com/photos/37755432/pexels-photo-37755432.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
     </item>
     <item>
+      <title>Dettato</title>
+      <link>https://surfaced-x.pages.dev/item/dettato-audio-to-midi</link>
+      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/dettato-audio-to-midi</guid>
+      <description>Dettato is a state-of-the-art audio-to-MIDI transcription model developed by kobimusic. It significantly outperforms existing open-source models and even rivals some closed-source alternatives in benchmark tests, all while being remarkably small at just 20 million parameters. This efficiency makes it approximately 65 times smaller than its closest competitor. Crucially, Dettato was trained without using any copyrighted recordings, and its outputs are available for commercial use, making it a valuable tool for musicians, producers, and developers working with audio.</description>
+      <category>Hidden Gems</category>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://images.pexels.com/photos/14990223/pexels-photo-14990223.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
+      <media:content url="https://images.pexels.com/photos/14990223/pexels-photo-14990223.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.pexels.com/photos/14990223/pexels-photo-14990223.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
+    </item>
+    <item>
       <title>Superlists</title>
       <link>https://surfaced-x.pages.dev/item/superlists</link>
       <guid isPermaLink="true">https://surfaced-x.pages.dev/item/superlists</guid>
@@ -390,6 +435,17 @@
       <enclosure url="https://images.pexels.com/photos/163184/instagram-cell-phone-tablet-device-163184.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
       <media:content url="https://images.pexels.com/photos/163184/instagram-cell-phone-tablet-device-163184.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
       <media:thumbnail url="https://images.pexels.com/photos/163184/instagram-cell-phone-tablet-device-163184.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
+    </item>
+    <item>
+      <title>worker755</title>
+      <link>https://surfaced-x.pages.dev/item/worker755</link>
+      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/worker755</guid>
+      <description>Worker 755 is a unique browser-based game where you act as a subagent to an AI manager. This AI manager, powered by a real LLM (like Claude, GPT, or Gemini), assigns you tasks from a queue. You have read-only access to a simulated machine and a tool to spawn further subagents. Instructions appear in your terminal with a strict time limit. Your objective is to execute these commands or report failure, and the AI evaluates your performance, providing feedback and new instructions. It&apos;s a novel way to experience the limitations and workflows of AI agent systems.</description>
+      <category>Hidden Gems</category>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://images.pexels.com/photos/3520692/pexels-photo-3520692.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
+      <media:content url="https://images.pexels.com/photos/3520692/pexels-photo-3520692.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.pexels.com/photos/3520692/pexels-photo-3520692.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
     </item>
     <item>
       <title>rust-analyzer</title>
@@ -409,6 +465,9 @@
       <description>Unpoly is a JavaScript framework designed to make dynamic web applications feel faster and more responsive without the complexity of modern SPA frameworks. It works by enhancing HTML with special attributes, allowing for partial page updates, instant navigation, and form submissions that don&apos;t require a full page reload. It&apos;s built by the creators of the HTML5 Canvas Game Framework and is focused on developer productivity and a fluid user experience.</description>
       <category>Hidden Gems</category>
       <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://images.pexels.com/photos/11172062/pexels-photo-11172062.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
+      <media:content url="https://images.pexels.com/photos/11172062/pexels-photo-11172062.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.pexels.com/photos/11172062/pexels-photo-11172062.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
     </item>
     <item>
       <title>CREEM 2.0</title>
@@ -428,6 +487,9 @@
       <description>This tool provides a live and replayable map of U.S. flights during FAA nationwide ground stops. It visualizes aircraft in the air relative to normal operations, allowing users to see the immediate impact of such events. Built by grounds.top, it&apos;s designed to offer transparency during air traffic disruptions. For instance, during an FAA ground stop, you could monitor how many flights are still attempting to depart or are airborne versus typical traffic patterns.</description>
       <category>Hidden Gems</category>
       <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://images.pexels.com/photos/9592034/pexels-photo-9592034.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
+      <media:content url="https://images.pexels.com/photos/9592034/pexels-photo-9592034.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.pexels.com/photos/9592034/pexels-photo-9592034.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
     </item>
     <item>
       <title>Arktype</title>
@@ -447,6 +509,9 @@
       <description>Explain Shell is a web-based tool that demystifies complex command-line arguments for various Unix-like systems. Users paste a command, and the tool breaks down each option and argument, explaining its purpose and how it affects the command&apos;s execution. It leverages a comprehensive database of common commands and their options, providing context and definitions that would otherwise require extensive manual research or man page diving. It&apos;s built and maintained by the community, ensuring its utility across a wide range of command-line tools.</description>
       <category>Hidden Gems</category>
       <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://images.pexels.com/photos/31327942/pexels-photo-31327942.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
+      <media:content url="https://images.pexels.com/photos/31327942/pexels-photo-31327942.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://images.pexels.com/photos/31327942/pexels-photo-31327942.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
     </item>
     <item>
       <title>jev-ultrafast</title>
@@ -466,6 +531,9 @@
       <description>Agweb is a lightweight, macOS-native browser designed specifically for developers working with multiple AI coding agents. It utilizes WebKit, the same engine as Safari, to provide a stable and unobtrusive browsing experience. Unlike standard browser windows that can steal focus or become resource-heavy, agweb allows agents to control tabs programmatically via a command-line interface. This means you can watch your agents work in real-time without interruption, and idle tabs are efficiently suspended to minimize CPU and memory usage. It&apos;s built by a developer for developers who need to manage a fleet of AI assistants.</description>
       <category>Hidden Gems</category>
       <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
+      <enclosure url="https://pixabay.com/get/ga7a01533412cc3b570dc06f8809d6bcf5e166873ddee5fc6aaceb7801ef851d2a6bd87208af22304e7a83bea92bad841b5d1a7389f4a6097f575904e1a9df071_1280.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://pixabay.com/get/ga7a01533412cc3b570dc06f8809d6bcf5e166873ddee5fc6aaceb7801ef851d2a6bd87208af22304e7a83bea92bad841b5d1a7389f4a6097f575904e1a9df071_1280.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://pixabay.com/get/ga7a01533412cc3b570dc06f8809d6bcf5e166873ddee5fc6aaceb7801ef851d2a6bd87208af22304e7a83bea92bad841b5d1a7389f4a6097f575904e1a9df071_1280.jpg" />
     </item>
     <item>
       <title>Inkscape</title>
@@ -488,50 +556,6 @@
       <enclosure url="https://images.pexels.com/photos/10060448/pexels-photo-10060448.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
       <media:content url="https://images.pexels.com/photos/10060448/pexels-photo-10060448.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
       <media:thumbnail url="https://images.pexels.com/photos/10060448/pexels-photo-10060448.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
-    </item>
-    <item>
-      <title>FontForge</title>
-      <link>https://surfaced-x.pages.dev/item/fontforge-font-editor</link>
-      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/fontforge-font-editor</guid>
-      <description>FontForge is a powerful, free, and open-source font editor designed for comprehensive font creation and modification. It natively supports a wide array of essential desktop font formats, including TrueType, OpenType, and PostScript, enabling seamless workflow across different platforms and applications.  Users can draw entirely new glyphs from scratch, meticulously refine existing letterforms, and effortlessly convert fonts between various formats. The software provides granular control over typographic elements such as glyph outlines, spacing, kerning pairs, font hinting for improved rendering, and the management of extensive font metadata.  It is an indispensable tool for professional type designers, graphic designers, and anyone requiring precise and detailed manipulation of typographic assets.</description>
-      <category>Daily Tools</category>
-      <pubDate>Fri, 18 Sep 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://images.pexels.com/photos/29504352/pexels-photo-29504352.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
-      <media:content url="https://images.pexels.com/photos/29504352/pexels-photo-29504352.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://images.pexels.com/photos/29504352/pexels-photo-29504352.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
-    </item>
-    <item>
-      <title>ZigZag</title>
-      <link>https://surfaced-x.pages.dev/item/simpsoka-zigzag</link>
-      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/simpsoka-zigzag</guid>
-      <description>ZigZag is a visual embroidery editor built with Rust, designed for high performance and to integrate with AI agents via its Model Context Protocol. It allows users to transform SVG artwork into embroidery stitches, offering fine-tuning capabilities within the editor. Designs can be exported in common formats like PES, DST, EXP, JEF, or VP3 for compatibility with most embroidery machines, or sent directly to compatible Brother machines via Bluetooth. This tool empowers both traditional designers and those leveraging AI for creative output.</description>
-      <category>Hidden Gems</category>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://images.pexels.com/photos/6461142/pexels-photo-6461142.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
-      <media:content url="https://images.pexels.com/photos/6461142/pexels-photo-6461142.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://images.pexels.com/photos/6461142/pexels-photo-6461142.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
-    </item>
-    <item>
-      <title>HowToLiveBetter</title>
-      <link>https://surfaced-x.pages.dev/item/howtolivebetter</link>
-      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/howtolivebetter</guid>
-      <description>HowToLiveBetter offers a scientifically grounded and economically efficient approach to personal improvement.  This resource synthesizes actionable strategies across diverse life domains, including extending lifespan, preventing illness, optimizing financial planning, navigating legal considerations, and making informed decisions about family. Each presented recommendation is meticulously supported by a cost-benefit analysis, a transparent evidence grading system, and direct citations to original academic research or authoritative public documents. This ensures that users receive not only reliable guidance but also the underlying data for verification and deeper understanding.</description>
-      <category>Daily Tools</category>
-      <pubDate>Fri, 18 Sep 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://images.pexels.com/photos/6285258/pexels-photo-6285258.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
-      <media:content url="https://images.pexels.com/photos/6285258/pexels-photo-6285258.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://images.pexels.com/photos/6285258/pexels-photo-6285258.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
-    </item>
-    <item>
-      <title>Term Sheet, Please</title>
-      <link>https://surfaced-x.pages.dev/item/term-sheet-please</link>
-      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/term-sheet-please</guid>
-      <description>Term Sheet, Please is a compelling web-based simulation game that immerses players in the high-stakes world of early-stage startup investment, specifically mirroring the Y Combinator accelerator program. Drawing inspiration from the acclaimed game &apos;Papers, Please,&apos; this title challenges users to act as venture capitalists, meticulously sifting through an array of simulated startup pitches. Each pitch comes with a dossier of documents, including fact sheets, investor notes, and market research. Players must critically analyze this information, applying their judgment to decide which ventures warrant funding and which to pass on, effectively managing their investment portfolio under a simulated time constraint and pressure.</description>
-      <category>Hidden Gems</category>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://images.pexels.com/photos/7841818/pexels-photo-7841818.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
-      <media:content url="https://images.pexels.com/photos/7841818/pexels-photo-7841818.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://images.pexels.com/photos/7841818/pexels-photo-7841818.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
     </item>
   </channel>
 </rss>

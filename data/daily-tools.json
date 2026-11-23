@@ -1,53 +1,5 @@
 [
   {
-    "id": 842,
-    "slug": "libreoffice-office-suite",
-    "toolName": "LibreOffice",
-    "seoTitle": "LibreOffice — Free Office Productivity Suite",
-    "whatItDoes": "LibreOffice is a comprehensive, free, and open-source office productivity suite that provides powerful alternatives to proprietary software. It includes applications for word processing (Writer), spreadsheets (Calc), presentations (Impress), vector graphics and flowcharts (Draw), database management (Base), and formula editing (Math). LibreOffice is compatible with a wide range of document formats, including Microsoft Office files, ensuring seamless collaboration. It offers a robust set of features suitable for both personal and professional use, without any cost or licensing fees.",
-    "category": "Productivity",
-    "whyItIsUseful": "LibreOffice offers a complete, cost-free solution for essential office tasks, making it incredibly useful for individuals, students, and organizations looking to reduce software expenses. Its applications are feature-rich and performant, rivaling paid alternatives for most common workflows. For instance, Calc provides advanced spreadsheet functions that can handle complex data analysis and financial modeling, while Writer offers extensive formatting and layout tools for professional document creation. The broad compatibility with popular file formats means you can easily share documents with users of other office suites, eliminating potential workflow disruptions. Its open-source nature also means it benefits from continuous development and community support, ensuring it remains a reliable and evolving productivity tool.",
-    "imageIdea": "computer screen office software",
-    "websiteLink": "https://www.libreoffice.org/",
-    "type": "tool",
-    "dateAdded": "2026-05-15",
-    "screenshotUrl": "/screenshots/libreoffice-office-suite.webp",
-    "everydayUse": "You might use LibreOffice to create a budget spreadsheet for your household finances or to draft a letter to your landlord. It's also useful for putting together a simple presentation for your book club or organizing notes from articles you've saved.",
-    "signals": {
-      "checkedAt": "2026-10-28",
-      "video": {
-        "id": "FZIANCv1W5c",
-        "title": "LibreOffice Review: The Cost of Free Software",
-        "channel": "Jono Finds",
-        "durationSec": 558
-      }
-    }
-  },
-  {
-    "id": 843,
-    "slug": "retool-app-builder",
-    "toolName": "Retool",
-    "seoTitle": "Retool — Internal Tools Builder",
-    "whatItDoes": "Retool is a low-code platform that allows you to build custom internal tools and applications quickly. You can drag and drop pre-built components like tables, forms, and charts, and connect them to your databases and APIs with minimal coding. Retool offers a free tier for individuals and small teams, with paid plans scaling based on usage and features. It's exceptionally good at creating dashboards and data management interfaces that would otherwise require significant development time.",
-    "category": "Developer",
-    "whyItIsUseful": "For businesses that rely on data but lack extensive development resources, Retool is a game-changer. It empowers non-developers or those with limited coding experience to create sophisticated internal applications, such as customer support portals, inventory management systems, and sales dashboards, in a fraction of the time it would take with traditional development. The platform's extensive library of UI components and its ability to connect to virtually any data source (SQL databases, REST APIs, GraphQL) makes it incredibly versatile. Retool significantly reduces the cost and time associated with building and maintaining internal tools, freeing up engineering teams to focus on core product development. Its visual interface and JavaScript integration strike a powerful balance between speed and customization, making it a favorite for operational efficiency.",
-    "imageIdea": "user interface builder software on a laptop",
-    "websiteLink": "https://retool.com/",
-    "type": "tool",
-    "dateAdded": "2026-05-15",
-    "screenshotUrl": "/screenshots/retool-app-builder.webp",
-    "everydayUse": "You might build a quick dashboard to track your personal finances for the month. Or perhaps you need to organize details for an upcoming group trip. It's also useful for creating a clear overview of project statuses to hand off before going on vacation.",
-    "signals": {
-      "checkedAt": "2026-10-28",
-      "video": {
-        "id": "NExdgX3pydw",
-        "title": "What is Retool? Low-Code Internal App Builder Review & Tutorial",
-        "channel": "Automation Helpers",
-        "durationSec": 1418
-      }
-    }
-  },
-  {
     "id": 844,
     "slug": "davinci-resolve-editing",
     "toolName": "DaVinci Resolve",
@@ -8499,7 +8451,8 @@
         "channel": "Better Stack",
         "durationSec": 433
       }
-    }
+    },
+    "screenshotUrl": "/screenshots/kiri.webp"
   },
   {
     "id": 1281,
@@ -8523,7 +8476,8 @@
         "archived": false,
         "pushedAt": "2026-11-18"
       }
-    }
+    },
+    "screenshotUrl": "/screenshots/hghub.webp"
   },
   {
     "id": 1282,
@@ -8565,6 +8519,63 @@
         "pushedAt": "2026-11-20",
         "license": "MIT"
       }
-    }
+    },
+    "screenshotUrl": "/screenshots/beacon.webp"
+  },
+  {
+    "id": 1284,
+    "slug": "projectleonida-leonida",
+    "toolName": "Leonida",
+    "seoTitle": "Leonida — GTA VI PC native port",
+    "whatItDoes": "Leonida is a native PC recompilation project for the Xbox version of Grand Theft Auto VI. It allows players to run the game on their Windows PCs by building it from their own copy of the game files. The project is open-source and available on GitHub, with detailed instructions on how to build and run it. While not a full game release itself, it aims to bring the experience of GTA VI to PC players who might otherwise not have access.",
+    "category": "Entertainment",
+    "whyItIsUseful": "For dedicated PC gamers who are eagerly awaiting a native Grand Theft Auto VI release, Leonida offers a way to experience the game sooner, albeit through a community-driven recompilation. It appeals to the technically inclined who enjoy tinkering with game files and understanding how games are ported. The project fosters a community of enthusiasts contributing to its development and improvement. It represents a fascinating intersection of fan passion and technical ingenuity in the gaming world, offering a unique pathway to playing a highly anticipated title.",
+    "everydayUse": "You're a huge Grand Theft Auto fan and have been itching to play the latest installment. You've acquired the Xbox version and, using the Leonida project's detailed instructions, you're building a native PC version on your rig, ready for when the game officially releases on PC.",
+    "imageIdea": "gta vi xbox controller pc build",
+    "websiteLink": "https://github.com/ProjectLeonida/Leonida",
+    "type": "tool",
+    "dateAdded": "2026-11-23",
+    "signals": {
+      "checkedAt": "2026-11-23",
+      "github": {
+        "repo": "ProjectLeonida/Leonida",
+        "stars": 32969,
+        "forks": 2984,
+        "archived": false,
+        "pushedAt": "2026-11-23",
+        "license": "GPL-3.0"
+      },
+      "video": {
+        "id": "siNYXaL6m18",
+        "title": "How Devs Are Recompiling Xbox GTA 6 for PC (Leonida explained)",
+        "channel": "PEXT",
+        "durationSec": 109
+      }
+    },
+    "screenshotUrl": "/screenshots/projectleonida-leonida.webp"
+  },
+  {
+    "id": 1285,
+    "slug": "cloudstream",
+    "toolName": "CloudStream",
+    "seoTitle": "CloudStream — Watch Movies & TV Streams",
+    "whatItDoes": "CloudStream is an open-source application designed to stream movies and TV shows from various online sources directly to your device. It aggregates content from numerous providers, allowing you to browse, search, and watch without needing multiple subscriptions. The app supports a wide range of devices and offers a clean, user-friendly interface. It is entirely free to use, with no hidden costs or premium tiers.",
+    "category": "Entertainment",
+    "whyItIsUseful": "For film and series enthusiasts, CloudStream offers an unparalleled way to discover and access content that might otherwise be scattered across numerous streaming platforms or unavailable in your region. Its strength lies in its extensibility; users can add new sources via plugins, keeping the content library fresh and diverse. This decentralized approach means you're not reliant on the whims of a single company's content library. It's particularly useful for finding niche content or international films that are hard to locate. The community actively develops and maintains the plugins, ensuring a robust and evolving viewing experience, making it a go-to for those who want a comprehensive entertainment hub.",
+    "everydayUse": "Imagine you're looking for that obscure indie film your friend recommended but can't find it on your usual streaming services. You can quickly search for it in CloudStream, and if it's available online, you can start watching in minutes. It’s perfect for those nights when you want to explore beyond mainstream hits and discover something new without the hassle of searching multiple sites.",
+    "imageIdea": "streaming app interface phone",
+    "websiteLink": "https://cloudstream.me/",
+    "type": "tool",
+    "dateAdded": "2026-11-23",
+    "signals": {
+      "checkedAt": "2026-11-23",
+      "video": {
+        "id": "zH7ed-cte6Q",
+        "title": "How To Add Extension Repositories To Cloudstream",
+        "channel": "App Mentor",
+        "durationSec": 86
+      }
+    },
+    "screenshotUrl": "/screenshots/cloudstream.webp"
   }
 ]

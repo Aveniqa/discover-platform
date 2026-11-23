@@ -47926,5 +47926,93 @@
       }
     },
     "archivedAt": "2026-11-20"
+  },
+  {
+    "id": 780,
+    "slug": "zen-writing-app",
+    "name": "FocusWriter",
+    "seoTitle": "FocusWriter — Distraction-Free Writing",
+    "whatItDoes": "FocusWriter is a free and open-source word processor designed to minimize distractions and help you concentrate on writing. It features a simple, uncluttered interface that hides menus and toolbars until you move your mouse to the edge of the screen. Developed by the GYV Software team, it aims to replicate the experience of writing on a typewriter in a digital age. Writers can use it to draft essays, novels, or any long-form content without the temptation of internet browsing or other application notifications.",
+    "category": "Writing",
+    "whyItIsUseful": "In a world saturated with feature-rich, often overwhelming, word processors, FocusWriter offers a refreshing return to the core act of writing. Its minimalist design is its greatest strength, forcing users to focus solely on their text. Unlike some other distraction-free editors that might still have subtle UI elements, FocusWriter's approach is more absolute, making it ideal for deep work sessions. It supports basic formatting, spell checking, and allows users to set goals for word count or time spent writing. Many authors and students find its portable nature (it can run from a USB drive) and its plain-text compatibility invaluable for ensuring their work is always accessible and future-proof.",
+    "imageIdea": "antique typewriter keys",
+    "websiteLink": "https://focuswriter.sourceforge.io/",
+    "type": "hidden-gem",
+    "dateAdded": "2026-05-12",
+    "screenshotUrl": "/screenshots/zen-writing-app.webp",
+    "everydayUse": "You might use FocusWriter to finally draft that blog post you've been meaning to write all week, or to quickly jot down notes for a meeting without getting sidetracked by other browser tabs. It's also handy for composing a heartfelt email or a thoughtful thank-you note when you want your words to take center stage.",
+    "signals": {
+      "checkedAt": "2026-10-28"
+    },
+    "archivedAt": "2026-11-23"
+  },
+  {
+    "id": 781,
+    "slug": "color-contrast-checker",
+    "name": "Contrast Ratio",
+    "seoTitle": "Contrast Ratio — Accessibility Color Checker",
+    "whatItDoes": "Contrast Ratio is a simple, web-based tool that calculates the color contrast ratio between two selected colors. It's built by Accessibility, a platform focused on digital inclusion. The tool helps designers and developers ensure their web content meets accessibility standards, specifically WCAG (Web Content Accessibility Guidelines) for text readability. For example, a designer could use it to test if the chosen font color on a particular background color provides sufficient contrast for visually impaired users to read easily.",
+    "category": "Design",
+    "whyItIsUseful": "Ensuring web accessibility is crucial, and tools like Contrast Ratio make this task straightforward. While many design suites have built-in contrast checkers, this standalone web tool is incredibly accessible and easy to use, requiring no software installation. It provides immediate feedback on whether a color combination meets AA or AAA contrast requirements, a key factor for WCAG compliance. It's invaluable for anyone creating websites, user interfaces, or digital documents who wants to avoid common accessibility pitfalls. Developers often use it as a quick reference during mock-up stages, and content creators can verify their choice of text and background colors for blog posts or presentations.",
+    "imageIdea": "magnifying glass over color swatches",
+    "websiteLink": "https://contrast-ratio.com/",
+    "type": "hidden-gem",
+    "dateAdded": "2026-05-12",
+    "screenshotUrl": "/screenshots/color-contrast-checker.webp",
+    "everydayUse": "You're finalizing a presentation slide and want to make sure the text is easy to read against the background. Later, you're updating your personal blog's color scheme and want to ensure visitors can comfortably read your posts.",
+    "signals": {
+      "checkedAt": "2026-10-28"
+    },
+    "archivedAt": "2026-11-23"
+  },
+  {
+    "id": 842,
+    "slug": "libreoffice-office-suite",
+    "toolName": "LibreOffice",
+    "seoTitle": "LibreOffice — Free Office Productivity Suite",
+    "whatItDoes": "LibreOffice is a comprehensive, free, and open-source office productivity suite that provides powerful alternatives to proprietary software. It includes applications for word processing (Writer), spreadsheets (Calc), presentations (Impress), vector graphics and flowcharts (Draw), database management (Base), and formula editing (Math). LibreOffice is compatible with a wide range of document formats, including Microsoft Office files, ensuring seamless collaboration. It offers a robust set of features suitable for both personal and professional use, without any cost or licensing fees.",
+    "category": "Productivity",
+    "whyItIsUseful": "LibreOffice offers a complete, cost-free solution for essential office tasks, making it incredibly useful for individuals, students, and organizations looking to reduce software expenses. Its applications are feature-rich and performant, rivaling paid alternatives for most common workflows. For instance, Calc provides advanced spreadsheet functions that can handle complex data analysis and financial modeling, while Writer offers extensive formatting and layout tools for professional document creation. The broad compatibility with popular file formats means you can easily share documents with users of other office suites, eliminating potential workflow disruptions. Its open-source nature also means it benefits from continuous development and community support, ensuring it remains a reliable and evolving productivity tool.",
+    "imageIdea": "computer screen office software",
+    "websiteLink": "https://www.libreoffice.org/",
+    "type": "tool",
+    "dateAdded": "2026-05-15",
+    "screenshotUrl": "/screenshots/libreoffice-office-suite.webp",
+    "everydayUse": "You might use LibreOffice to create a budget spreadsheet for your household finances or to draft a letter to your landlord. It's also useful for putting together a simple presentation for your book club or organizing notes from articles you've saved.",
+    "signals": {
+      "checkedAt": "2026-10-28",
+      "video": {
+        "id": "FZIANCv1W5c",
+        "title": "LibreOffice Review: The Cost of Free Software",
+        "channel": "Jono Finds",
+        "durationSec": 558
+      }
+    },
+    "archivedAt": "2026-11-23"
+  },
+  {
+    "id": 843,
+    "slug": "retool-app-builder",
+    "toolName": "Retool",
+    "seoTitle": "Retool — Internal Tools Builder",
+    "whatItDoes": "Retool is a low-code platform that allows you to build custom internal tools and applications quickly. You can drag and drop pre-built components like tables, forms, and charts, and connect them to your databases and APIs with minimal coding. Retool offers a free tier for individuals and small teams, with paid plans scaling based on usage and features. It's exceptionally good at creating dashboards and data management interfaces that would otherwise require significant development time.",
+    "category": "Developer",
+    "whyItIsUseful": "For businesses that rely on data but lack extensive development resources, Retool is a game-changer. It empowers non-developers or those with limited coding experience to create sophisticated internal applications, such as customer support portals, inventory management systems, and sales dashboards, in a fraction of the time it would take with traditional development. The platform's extensive library of UI components and its ability to connect to virtually any data source (SQL databases, REST APIs, GraphQL) makes it incredibly versatile. Retool significantly reduces the cost and time associated with building and maintaining internal tools, freeing up engineering teams to focus on core product development. Its visual interface and JavaScript integration strike a powerful balance between speed and customization, making it a favorite for operational efficiency.",
+    "imageIdea": "user interface builder software on a laptop",
+    "websiteLink": "https://retool.com/",
+    "type": "tool",
+    "dateAdded": "2026-05-15",
+    "screenshotUrl": "/screenshots/retool-app-builder.webp",
+    "everydayUse": "You might build a quick dashboard to track your personal finances for the month. Or perhaps you need to organize details for an upcoming group trip. It's also useful for creating a clear overview of project statuses to hand off before going on vacation.",
+    "signals": {
+      "checkedAt": "2026-10-28",
+      "video": {
+        "id": "NExdgX3pydw",
+        "title": "What is Retool? Low-Code Internal App Builder Review & Tutorial",
+        "channel": "Automation Helpers",
+        "durationSec": 1418
+      }
+    },
+    "archivedAt": "2026-11-23"
   }
 ]

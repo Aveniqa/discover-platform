@@ -1,41 +1,5 @@
 [
   {
-    "id": 780,
-    "slug": "zen-writing-app",
-    "name": "FocusWriter",
-    "seoTitle": "FocusWriter — Distraction-Free Writing",
-    "whatItDoes": "FocusWriter is a free and open-source word processor designed to minimize distractions and help you concentrate on writing. It features a simple, uncluttered interface that hides menus and toolbars until you move your mouse to the edge of the screen. Developed by the GYV Software team, it aims to replicate the experience of writing on a typewriter in a digital age. Writers can use it to draft essays, novels, or any long-form content without the temptation of internet browsing or other application notifications.",
-    "category": "Writing",
-    "whyItIsUseful": "In a world saturated with feature-rich, often overwhelming, word processors, FocusWriter offers a refreshing return to the core act of writing. Its minimalist design is its greatest strength, forcing users to focus solely on their text. Unlike some other distraction-free editors that might still have subtle UI elements, FocusWriter's approach is more absolute, making it ideal for deep work sessions. It supports basic formatting, spell checking, and allows users to set goals for word count or time spent writing. Many authors and students find its portable nature (it can run from a USB drive) and its plain-text compatibility invaluable for ensuring their work is always accessible and future-proof.",
-    "imageIdea": "antique typewriter keys",
-    "websiteLink": "https://focuswriter.sourceforge.io/",
-    "type": "hidden-gem",
-    "dateAdded": "2026-05-12",
-    "screenshotUrl": "/screenshots/zen-writing-app.webp",
-    "everydayUse": "You might use FocusWriter to finally draft that blog post you've been meaning to write all week, or to quickly jot down notes for a meeting without getting sidetracked by other browser tabs. It's also handy for composing a heartfelt email or a thoughtful thank-you note when you want your words to take center stage.",
-    "signals": {
-      "checkedAt": "2026-10-28"
-    }
-  },
-  {
-    "id": 781,
-    "slug": "color-contrast-checker",
-    "name": "Contrast Ratio",
-    "seoTitle": "Contrast Ratio — Accessibility Color Checker",
-    "whatItDoes": "Contrast Ratio is a simple, web-based tool that calculates the color contrast ratio between two selected colors. It's built by Accessibility, a platform focused on digital inclusion. The tool helps designers and developers ensure their web content meets accessibility standards, specifically WCAG (Web Content Accessibility Guidelines) for text readability. For example, a designer could use it to test if the chosen font color on a particular background color provides sufficient contrast for visually impaired users to read easily.",
-    "category": "Design",
-    "whyItIsUseful": "Ensuring web accessibility is crucial, and tools like Contrast Ratio make this task straightforward. While many design suites have built-in contrast checkers, this standalone web tool is incredibly accessible and easy to use, requiring no software installation. It provides immediate feedback on whether a color combination meets AA or AAA contrast requirements, a key factor for WCAG compliance. It's invaluable for anyone creating websites, user interfaces, or digital documents who wants to avoid common accessibility pitfalls. Developers often use it as a quick reference during mock-up stages, and content creators can verify their choice of text and background colors for blog posts or presentations.",
-    "imageIdea": "magnifying glass over color swatches",
-    "websiteLink": "https://contrast-ratio.com/",
-    "type": "hidden-gem",
-    "dateAdded": "2026-05-12",
-    "screenshotUrl": "/screenshots/color-contrast-checker.webp",
-    "everydayUse": "You're finalizing a presentation slide and want to make sure the text is easy to read against the background. Later, you're updating your personal blog's color scheme and want to ensure visitors can comfortably read your posts.",
-    "signals": {
-      "checkedAt": "2026-10-28"
-    }
-  },
-  {
     "id": 782,
     "slug": "needle-gemini-tool-calling",
     "name": "Needle",
@@ -7498,7 +7462,8 @@
         "pushedAt": "2026-11-16",
         "license": "MIT"
       }
-    }
+    },
+    "screenshotUrl": "/screenshots/agweb.webp"
   },
   {
     "id": 1244,
@@ -7515,7 +7480,8 @@
     "dateAdded": "2026-11-18",
     "signals": {
       "checkedAt": "2026-11-18"
-    }
+    },
+    "screenshotUrl": "/screenshots/hidden-gem-explain-shell.webp"
   },
   {
     "id": 1245,
@@ -7532,7 +7498,8 @@
     "dateAdded": "2026-11-20",
     "signals": {
       "checkedAt": "2026-11-20"
-    }
+    },
+    "screenshotUrl": "/screenshots/ground-stop-watch.webp"
   },
   {
     "id": 1246,
@@ -7555,6 +7522,51 @@
         "channel": "BugBytes",
         "durationSec": 1142
       }
-    }
+    },
+    "screenshotUrl": "/screenshots/unpoly-javascript-framework.webp"
+  },
+  {
+    "id": 1247,
+    "slug": "worker755",
+    "name": "worker755",
+    "seoTitle": "worker755 — LLM subagent game",
+    "whatItDoes": "Worker 755 is a unique browser-based game where you act as a subagent to an AI manager. This AI manager, powered by a real LLM (like Claude, GPT, or Gemini), assigns you tasks from a queue. You have read-only access to a simulated machine and a tool to spawn further subagents. Instructions appear in your terminal with a strict time limit. Your objective is to execute these commands or report failure, and the AI evaluates your performance, providing feedback and new instructions. It's a novel way to experience the limitations and workflows of AI agent systems.",
+    "category": "Entertainment",
+    "whyItIsUseful": "This tool offers a fascinating, if slightly unnerving, glimpse into the world of AI orchestration from the perspective of the worker. Unlike most games, it directly leverages powerful LLMs to create emergent gameplay, making each session unpredictable and thought-provoking. The '90-second clock' injects genuine pressure, forcing quick decision-making and highlighting the challenges of adhering to AI directives. It's ideal for anyone curious about AI development, prompt engineering, or simply looking for a highly unconventional gaming experience that blurs the lines between human and machine interaction.",
+    "everydayUse": "You might play a round during a coffee break when you feel like a challenge, or perhaps late at night when you want to test your problem-solving skills against an AI. Imagine receiving a cryptic command and having to quickly decipher its intent before the timer runs out.",
+    "imageIdea": "circuit board with a ticking clock",
+    "websiteLink": "https://github.com/gulivan/worker755",
+    "type": "hidden-gem",
+    "dateAdded": "2026-11-23",
+    "signals": {
+      "checkedAt": "2026-11-23",
+      "github": {
+        "repo": "gulivan/worker755",
+        "stars": 217,
+        "forks": 7,
+        "archived": false,
+        "pushedAt": "2026-11-23",
+        "license": "MIT"
+      }
+    },
+    "screenshotUrl": "/screenshots/worker755.webp"
+  },
+  {
+    "id": 1248,
+    "slug": "dettato-audio-to-midi",
+    "name": "Dettato",
+    "seoTitle": "Dettato — efficient audio-to-MIDI model",
+    "whatItDoes": "Dettato is a state-of-the-art audio-to-MIDI transcription model developed by kobimusic. It significantly outperforms existing open-source models and even rivals some closed-source alternatives in benchmark tests, all while being remarkably small at just 20 million parameters. This efficiency makes it approximately 65 times smaller than its closest competitor. Crucially, Dettato was trained without using any copyrighted recordings, and its outputs are available for commercial use, making it a valuable tool for musicians, producers, and developers working with audio.",
+    "category": "Entertainment",
+    "whyItIsUseful": "For creators and musicians, Dettato is a game-changer due to its high accuracy and incredible efficiency. Its small size means it can be run on less powerful hardware or integrated into applications more easily than larger models. The fact that it was trained on non-copyrighted data and is open-source with commercial use permission removes significant barriers for many projects. Musicians can use it to quickly transcribe melodies or complex instrumental pieces into editable MIDI data, accelerating their creative workflow and allowing for easier experimentation with arrangements and sounds.",
+    "everydayUse": "You could use Dettato to quickly convert a humming melody into sheet music or a MIDI file to edit on your computer. If you're a music producer, you might use it to grab a bassline from a reference track without needing to manually input every note.",
+    "imageIdea": "musical staff with MIDI notes",
+    "websiteLink": "https://kobi.music/research/dettato",
+    "type": "hidden-gem",
+    "dateAdded": "2026-11-23",
+    "signals": {
+      "checkedAt": "2026-11-23"
+    },
+    "screenshotUrl": "/screenshots/dettato-audio-to-midi.webp"
   }
 ]

@@ -1,19 +1,19 @@
 [
   {
-    "slug": "unpoly-javascript-framework",
-    "title": "Unpoly",
+    "slug": "dettato-audio-to-midi",
+    "title": "Dettato",
     "category": "hidden-gems",
     "categoryLabel": "Hidden Gem",
-    "description": "Unpoly is a JavaScript framework designed to make dynamic web applications feel faster and more responsive without the c",
+    "description": "Dettato is a state-of-the-art audio-to-MIDI transcription model developed by kobimusic. It significantly outperforms exi",
     "badge": null,
     "type": "hidden-gem"
   },
   {
-    "slug": "beacon",
-    "title": "beacon.sh",
+    "slug": "cloudstream",
+    "title": "CloudStream",
     "category": "daily-tools",
     "categoryLabel": "Daily Tool",
-    "description": "beacon.sh provides an open-source, self-improving memory layer for AI coding agents. It integrates with over 20 differen",
+    "description": "CloudStream is an open-source application designed to stream movies and TV shows from various online sources directly to",
     "badge": null,
     "type": "tool"
   }
