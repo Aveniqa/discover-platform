@@ -1,57 +1,5 @@
 [
   {
-    "id": 782,
-    "slug": "needle-gemini-tool-calling",
-    "name": "Needle",
-    "seoTitle": "Needle — Gemini Tool Calling Model",
-    "whatItDoes": "Needle is a highly efficient and compact model that distills Gemini's powerful tool-calling capabilities into a remarkably small 26 million parameter size. This means developers can integrate advanced AI function-calling abilities into applications with significantly reduced computational overhead and memory footprint. It's designed for scenarios where large, resource-intensive models are impractical but sophisticated AI interaction is still desired. For example, a developer could use Needle to enable a mobile chatbot to reliably trigger specific device functions like setting a timer or sending a pre-written SMS based on natural language commands, all without draining the user's battery or requiring a constant cloud connection for basic operations.",
-    "category": "Developer",
-    "whyItIsUseful": "What makes Needle genuinely useful is its ability to democratize advanced AI features. Most AI models capable of sophisticated tool calling are massive, requiring substantial server resources. Needle breaks this barrier by offering this functionality in a lightweight package, making it feasible for edge devices, embedded systems, or even performance-sensitive desktop applications. This opens up possibilities for truly intelligent offline assistants or highly responsive AI-powered tools that were previously out of reach. Developers who need precise, reliable AI interactions without the bloat will find Needle an invaluable asset, offering a compelling balance between AI power and resource efficiency. It's a testament to clever engineering that such a small model can achieve complex task delegation.",
-    "imageIdea": "a small sewing needle piercing a complex circuit board",
-    "websiteLink": "https://github.com/cactus-compute/needle",
-    "type": "hidden-gem",
-    "dateAdded": "2026-05-13",
-    "screenshotUrl": "/screenshots/needle-gemini-tool-calling.webp",
-    "everydayUse": "You might use Needle to quickly summarize a long article you saved for later, or to generate a concise meeting agenda from scattered notes before handing off your work. It's helpful when you need to extract key information from a document without waiting for a larger AI to process it.",
-    "signals": {
-      "checkedAt": "2026-10-28",
-      "github": {
-        "repo": "cactus-compute/needle",
-        "stars": 14380,
-        "forks": 1005,
-        "archived": false,
-        "pushedAt": "2026-10-19",
-        "license": "Apache-2.0"
-      }
-    }
-  },
-  {
-    "id": 784,
-    "slug": "orcaslicer-bambulab-printer-support",
-    "name": "OrcaSlicer",
-    "seoTitle": "OrcaSlicer — Bambu Lab Printer Support",
-    "whatItDoes": "OrcaSlicer is an open-source 3D slicing software that provides comprehensive and enhanced support for Bambu Lab printers. It aims to offer a superior slicing experience by incorporating advanced features, improved user interface, and robust performance optimizations tailored specifically for Bambu Lab hardware. The project is a fork of Bambu Studio, with the goal of adding new functionalities and fixing issues not addressed by the official release, fostering a community-driven development approach. It allows users to fine-tune print settings, enhance model preparation, and achieve higher quality prints with their Bambu Lab machines.",
-    "category": "Developer",
-    "whyItIsUseful": "For the significant and growing community of Bambu Lab 3D printer owners, OrcaSlicer represents a vital upgrade over the standard software. It's a testament to what community-driven development can achieve, offering features and bug fixes that often outpace official releases. Power users appreciate the granular control it provides over slicing parameters, enabling them to push the limits of their printers for intricate models or challenging materials. Features like advanced ironing, customizable supports, and improved calibration tools make it indispensable for those serious about achieving professional-grade prints. Anyone looking to maximize the potential of their Bambu Lab printer will find OrcaSlicer an essential, and often overlooked, tool in their workflow.",
-    "imageIdea": "a stylized 3D printer nozzle ejecting a rainbow filament",
-    "websiteLink": "https://github.com/FULU-Foundation/OrcaSlicer-bambulab",
-    "type": "hidden-gem",
-    "dateAdded": "2026-05-13",
-    "screenshotUrl": "/screenshots/orcaslicer-bambulab-printer-support.webp",
-    "everydayUse": "You need to print a replacement part for a broken kitchen gadget before dinner. You're also preparing to send a custom-designed model to a friend who just got a Bambu Lab printer.",
-    "signals": {
-      "checkedAt": "2026-10-28",
-      "github": {
-        "repo": "FULU-Foundation/OrcaSlicer-bambulab",
-        "stars": 7200,
-        "forks": 5156,
-        "archived": false,
-        "pushedAt": "2026-08-01",
-        "license": "AGPL-3.0"
-      }
-    }
-  },
-  {
     "id": 786,
     "slug": "webgl-path-tracing",
     "name": "WebGL Path Tracing",
@@ -7568,5 +7516,39 @@
       "checkedAt": "2026-11-23"
     },
     "screenshotUrl": "/screenshots/dettato-audio-to-midi.webp"
+  },
+  {
+    "id": 1249,
+    "slug": "gpu-demos",
+    "name": "GPU demos, 1998 to 2006",
+    "seoTitle": "GPU Demos — Retro graphics card tech showcased",
+    "whatItDoes": "This website allows you to experience historical graphics card technology demos directly in your browser. It showcases iconic visual demonstrations from the late 1990s and early 2000s, highlighting the capabilities of early 3D accelerators like the 3dfx Voodoo2 and NVIDIA GeForce 256. You can interact with these demos, seeing firsthand how visual effects like textured cubes, reflective spheres, and dynamic lighting were rendered in an era when real-time 3D graphics were rapidly evolving.",
+    "category": "Reference",
+    "whyItIsUseful": "For anyone interested in the history of computer graphics, gaming, or hardware, this site is a treasure trove. It's far more engaging than reading about old tech; you can directly witness its capabilities. It’s an invaluable reference for understanding the monumental leaps made in GPU technology. Unlike static screenshots or videos, these are interactive demonstrations that give a tangible sense of the era's graphical prowess. Developers, historians, and retro computing enthusiasts will find immense value in this direct, accessible window into the past.",
+    "everydayUse": "Feeling nostalgic for the early days of 3D gaming? Curious about how your graphics card evolved? Open this site to revisit impressive visual benchmarks from a bygone era, right in your browser, no downloads required.",
+    "imageIdea": "vintage computer monitor showing a 3D wireframe",
+    "websiteLink": "https://gpu-demo-gallery.pages.dev/",
+    "type": "hidden-gem",
+    "dateAdded": "2026-11-25",
+    "signals": {
+      "checkedAt": "2026-11-25"
+    }
+  },
+  {
+    "id": 1250,
+    "slug": "hippomaps",
+    "name": "hippomaps",
+    "seoTitle": "Hippomaps — Natural language OpenStreetMap search",
+    "whatItDoes": "Hippomaps provides a natural language interface for searching OpenStreetMap data. Instead of needing to know complex Overpass API queries, users can simply type in plain English what they are looking for, such as \"restaurants by the Limmat 100m from the lake in Zurich.\" The tool then translates this into an effective map search, displaying relevant locations and information. It's designed to make accessing and visualizing geospatial data more intuitive and accessible for a broader audience.",
+    "category": "Reference",
+    "whyItIsUseful": "This tool democratizes access to OpenStreetMap's vast dataset. Traditional methods require technical expertise, but hippomaps allows anyone to find specific places or features by simply describing them. Its power lies in its intuitive query system, which saves time and reduces the learning curve for geospatial exploration. It's perfect for researchers, travelers, or local enthusiasts who need to quickly pinpoint information on a map without wrestling with complex syntax. The ability to download data in various formats further enhances its utility for analysis and integration.",
+    "everydayUse": "Planning a trip and want to find bakeries within a 5-minute walk of your hotel? Or maybe you need to locate all the public parks near a specific landmark in your city. Just type your request into hippomaps, and it shows you on the map.",
+    "imageIdea": "magnifying glass over a stylized world map",
+    "websiteLink": "https://hippomaps.ch/",
+    "type": "hidden-gem",
+    "dateAdded": "2026-11-25",
+    "signals": {
+      "checkedAt": "2026-11-25"
+    }
   }
 ]

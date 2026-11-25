@@ -1,19 +1,19 @@
 [
   {
-    "slug": "dettato-audio-to-midi",
-    "title": "Dettato",
+    "slug": "hippomaps",
+    "title": "hippomaps",
     "category": "hidden-gems",
     "categoryLabel": "Hidden Gem",
-    "description": "Dettato is a state-of-the-art audio-to-MIDI transcription model developed by kobimusic. It significantly outperforms exi",
+    "description": "Hippomaps provides a natural language interface for searching OpenStreetMap data. Instead of needing to know complex Ove",
     "badge": null,
     "type": "hidden-gem"
   },
   {
-    "slug": "cloudstream",
-    "title": "CloudStream",
+    "slug": "wikiwand",
+    "title": "Wikiwand",
     "category": "daily-tools",
     "categoryLabel": "Daily Tool",
-    "description": "CloudStream is an open-source application designed to stream movies and TV shows from various online sources directly to",
+    "description": "Wikiwand is a beautiful, modern interface for Wikipedia that significantly improves the reading experience on any device",
     "badge": null,
     "type": "tool"
   }

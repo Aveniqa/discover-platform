@@ -48014,5 +48014,105 @@
       }
     },
     "archivedAt": "2026-11-23"
+  },
+  {
+    "id": 782,
+    "slug": "needle-gemini-tool-calling",
+    "name": "Needle",
+    "seoTitle": "Needle — Gemini Tool Calling Model",
+    "whatItDoes": "Needle is a highly efficient and compact model that distills Gemini's powerful tool-calling capabilities into a remarkably small 26 million parameter size. This means developers can integrate advanced AI function-calling abilities into applications with significantly reduced computational overhead and memory footprint. It's designed for scenarios where large, resource-intensive models are impractical but sophisticated AI interaction is still desired. For example, a developer could use Needle to enable a mobile chatbot to reliably trigger specific device functions like setting a timer or sending a pre-written SMS based on natural language commands, all without draining the user's battery or requiring a constant cloud connection for basic operations.",
+    "category": "Developer",
+    "whyItIsUseful": "What makes Needle genuinely useful is its ability to democratize advanced AI features. Most AI models capable of sophisticated tool calling are massive, requiring substantial server resources. Needle breaks this barrier by offering this functionality in a lightweight package, making it feasible for edge devices, embedded systems, or even performance-sensitive desktop applications. This opens up possibilities for truly intelligent offline assistants or highly responsive AI-powered tools that were previously out of reach. Developers who need precise, reliable AI interactions without the bloat will find Needle an invaluable asset, offering a compelling balance between AI power and resource efficiency. It's a testament to clever engineering that such a small model can achieve complex task delegation.",
+    "imageIdea": "a small sewing needle piercing a complex circuit board",
+    "websiteLink": "https://github.com/cactus-compute/needle",
+    "type": "hidden-gem",
+    "dateAdded": "2026-05-13",
+    "screenshotUrl": "/screenshots/needle-gemini-tool-calling.webp",
+    "everydayUse": "You might use Needle to quickly summarize a long article you saved for later, or to generate a concise meeting agenda from scattered notes before handing off your work. It's helpful when you need to extract key information from a document without waiting for a larger AI to process it.",
+    "signals": {
+      "checkedAt": "2026-10-28",
+      "github": {
+        "repo": "cactus-compute/needle",
+        "stars": 14380,
+        "forks": 1005,
+        "archived": false,
+        "pushedAt": "2026-10-19",
+        "license": "Apache-2.0"
+      }
+    },
+    "archivedAt": "2026-11-25"
+  },
+  {
+    "id": 784,
+    "slug": "orcaslicer-bambulab-printer-support",
+    "name": "OrcaSlicer",
+    "seoTitle": "OrcaSlicer — Bambu Lab Printer Support",
+    "whatItDoes": "OrcaSlicer is an open-source 3D slicing software that provides comprehensive and enhanced support for Bambu Lab printers. It aims to offer a superior slicing experience by incorporating advanced features, improved user interface, and robust performance optimizations tailored specifically for Bambu Lab hardware. The project is a fork of Bambu Studio, with the goal of adding new functionalities and fixing issues not addressed by the official release, fostering a community-driven development approach. It allows users to fine-tune print settings, enhance model preparation, and achieve higher quality prints with their Bambu Lab machines.",
+    "category": "Developer",
+    "whyItIsUseful": "For the significant and growing community of Bambu Lab 3D printer owners, OrcaSlicer represents a vital upgrade over the standard software. It's a testament to what community-driven development can achieve, offering features and bug fixes that often outpace official releases. Power users appreciate the granular control it provides over slicing parameters, enabling them to push the limits of their printers for intricate models or challenging materials. Features like advanced ironing, customizable supports, and improved calibration tools make it indispensable for those serious about achieving professional-grade prints. Anyone looking to maximize the potential of their Bambu Lab printer will find OrcaSlicer an essential, and often overlooked, tool in their workflow.",
+    "imageIdea": "a stylized 3D printer nozzle ejecting a rainbow filament",
+    "websiteLink": "https://github.com/FULU-Foundation/OrcaSlicer-bambulab",
+    "type": "hidden-gem",
+    "dateAdded": "2026-05-13",
+    "screenshotUrl": "/screenshots/orcaslicer-bambulab-printer-support.webp",
+    "everydayUse": "You need to print a replacement part for a broken kitchen gadget before dinner. You're also preparing to send a custom-designed model to a friend who just got a Bambu Lab printer.",
+    "signals": {
+      "checkedAt": "2026-10-28",
+      "github": {
+        "repo": "FULU-Foundation/OrcaSlicer-bambulab",
+        "stars": 7200,
+        "forks": 5156,
+        "archived": false,
+        "pushedAt": "2026-08-01",
+        "license": "AGPL-3.0"
+      }
+    },
+    "archivedAt": "2026-11-25"
+  },
+  {
+    "id": 844,
+    "slug": "davinci-resolve-editing",
+    "toolName": "DaVinci Resolve",
+    "seoTitle": "DaVinci Resolve — Video Editing Software",
+    "whatItDoes": "DaVinci Resolve is a professional, all-in-one video editing, color correction, visual effects, and audio post-production software. It offers an incredibly powerful free version that many professionals use, with an optional paid Studio version for advanced features. The software's industry-leading color grading tools are particularly renowned, allowing for precise and cinematic color manipulation that is difficult to achieve elsewhere.",
+    "category": "Creative",
+    "whyItIsUseful": "DaVinci Resolve democratizes professional-grade video production. Its free version is so feature-rich that it rivals many paid competitors, making it an accessible yet powerful tool for aspiring filmmakers, content creators, and even established professionals. The integrated nature of its modules—editing, color, fusion (VFX), and fairlight (audio)—creates a seamless workflow, eliminating the need to bounce between multiple applications. The advanced color correction and grading capabilities are a standout, enabling users to achieve cinematic looks and precise emotional tones in their projects. This is invaluable for anyone looking to elevate their video content beyond basic cuts. Whether you're editing a YouTube video, a short film, or a corporate presentation, Resolve offers the depth and control to produce polished, professional results.",
+    "imageIdea": "film editing suite computer setup",
+    "websiteLink": "https://www.blackmagicdesign.com/products/davinciresolve/",
+    "type": "tool",
+    "dateAdded": "2026-05-15",
+    "screenshotUrl": "/screenshots/davinci-resolve-editing.webp",
+    "everydayUse": "You might use DaVinci Resolve to edit together clips from your weekend getaway for your friends. Or perhaps you want to polish a short tutorial you're making to share online. It's also useful for cleaning up audio on a podcast episode before you publish it.",
+    "signals": {
+      "checkedAt": "2026-10-28"
+    },
+    "archivedAt": "2026-11-25"
+  },
+  {
+    "id": 845,
+    "slug": "claude-for-legal",
+    "toolName": "claude-for-legal",
+    "seoTitle": "Claude for Legal — AI tools for law",
+    "whatItDoes": "claude-for-legal is a curated suite of plugins and extensions designed to integrate Anthropic's Claude AI into existing legal workflows. It focuses on automating repetitive tasks, enhancing legal research, and improving document analysis for legal professionals. The project aims to leverage the power of large language models to streamline processes that traditionally require significant human effort and time. It is an open-source project, with contributions and improvements encouraged from the legal tech community. A key strength is its ability to process and summarize lengthy legal documents with remarkable accuracy, identifying key clauses and potential risks.",
+    "category": "Productivity",
+    "whyItIsUseful": "For legal professionals, claude-for-legal offers a significant productivity boost by automating time-consuming tasks. Imagine reducing hours spent reviewing contracts to mere minutes, or instantly summarizing complex case law. This tool empowers lawyers, paralegals, and legal researchers to focus on higher-value strategic work rather than getting bogged down in manual data processing. Its integration with Claude's advanced AI capabilities means it can understand nuanced legal language and provide contextually relevant insights. The open-source nature also suggests a future of continuous improvement driven by community expertise, making it an adaptable and evolving asset for any legal department or firm looking to modernize its operations. Users can expect faster turnaround times on casework and more efficient client service.",
+    "imageIdea": "lawyer at desk with ai interface",
+    "websiteLink": "https://github.com/anthropics/claude-for-legal",
+    "type": "tool",
+    "dateAdded": "2026-05-16",
+    "screenshotUrl": "/screenshots/claude-for-legal.webp",
+    "everydayUse": "When you need to quickly summarize a lengthy case brief for a client meeting, or if you're trying to extract key clauses from a stack of vendor contracts before a deadline, this tool can help. It's also useful for drafting initial responses to discovery requests or identifying relevant precedents for a new case.",
+    "signals": {
+      "checkedAt": "2026-10-28",
+      "github": {
+        "repo": "anthropics/claude-for-legal",
+        "stars": 9821,
+        "forks": 1920,
+        "archived": false,
+        "pushedAt": "2026-10-23",
+        "license": "Apache-2.0"
+      }
+    },
+    "archivedAt": "2026-11-25"
   }
 ]

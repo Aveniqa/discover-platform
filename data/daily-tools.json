@@ -1,49 +1,5 @@
 [
   {
-    "id": 844,
-    "slug": "davinci-resolve-editing",
-    "toolName": "DaVinci Resolve",
-    "seoTitle": "DaVinci Resolve — Video Editing Software",
-    "whatItDoes": "DaVinci Resolve is a professional, all-in-one video editing, color correction, visual effects, and audio post-production software. It offers an incredibly powerful free version that many professionals use, with an optional paid Studio version for advanced features. The software's industry-leading color grading tools are particularly renowned, allowing for precise and cinematic color manipulation that is difficult to achieve elsewhere.",
-    "category": "Creative",
-    "whyItIsUseful": "DaVinci Resolve democratizes professional-grade video production. Its free version is so feature-rich that it rivals many paid competitors, making it an accessible yet powerful tool for aspiring filmmakers, content creators, and even established professionals. The integrated nature of its modules—editing, color, fusion (VFX), and fairlight (audio)—creates a seamless workflow, eliminating the need to bounce between multiple applications. The advanced color correction and grading capabilities are a standout, enabling users to achieve cinematic looks and precise emotional tones in their projects. This is invaluable for anyone looking to elevate their video content beyond basic cuts. Whether you're editing a YouTube video, a short film, or a corporate presentation, Resolve offers the depth and control to produce polished, professional results.",
-    "imageIdea": "film editing suite computer setup",
-    "websiteLink": "https://www.blackmagicdesign.com/products/davinciresolve/",
-    "type": "tool",
-    "dateAdded": "2026-05-15",
-    "screenshotUrl": "/screenshots/davinci-resolve-editing.webp",
-    "everydayUse": "You might use DaVinci Resolve to edit together clips from your weekend getaway for your friends. Or perhaps you want to polish a short tutorial you're making to share online. It's also useful for cleaning up audio on a podcast episode before you publish it.",
-    "signals": {
-      "checkedAt": "2026-10-28"
-    }
-  },
-  {
-    "id": 845,
-    "slug": "claude-for-legal",
-    "toolName": "claude-for-legal",
-    "seoTitle": "Claude for Legal — AI tools for law",
-    "whatItDoes": "claude-for-legal is a curated suite of plugins and extensions designed to integrate Anthropic's Claude AI into existing legal workflows. It focuses on automating repetitive tasks, enhancing legal research, and improving document analysis for legal professionals. The project aims to leverage the power of large language models to streamline processes that traditionally require significant human effort and time. It is an open-source project, with contributions and improvements encouraged from the legal tech community. A key strength is its ability to process and summarize lengthy legal documents with remarkable accuracy, identifying key clauses and potential risks.",
-    "category": "Productivity",
-    "whyItIsUseful": "For legal professionals, claude-for-legal offers a significant productivity boost by automating time-consuming tasks. Imagine reducing hours spent reviewing contracts to mere minutes, or instantly summarizing complex case law. This tool empowers lawyers, paralegals, and legal researchers to focus on higher-value strategic work rather than getting bogged down in manual data processing. Its integration with Claude's advanced AI capabilities means it can understand nuanced legal language and provide contextually relevant insights. The open-source nature also suggests a future of continuous improvement driven by community expertise, making it an adaptable and evolving asset for any legal department or firm looking to modernize its operations. Users can expect faster turnaround times on casework and more efficient client service.",
-    "imageIdea": "lawyer at desk with ai interface",
-    "websiteLink": "https://github.com/anthropics/claude-for-legal",
-    "type": "tool",
-    "dateAdded": "2026-05-16",
-    "screenshotUrl": "/screenshots/claude-for-legal.webp",
-    "everydayUse": "When you need to quickly summarize a lengthy case brief for a client meeting, or if you're trying to extract key clauses from a stack of vendor contracts before a deadline, this tool can help. It's also useful for drafting initial responses to discovery requests or identifying relevant precedents for a new case.",
-    "signals": {
-      "checkedAt": "2026-10-28",
-      "github": {
-        "repo": "anthropics/claude-for-legal",
-        "stars": 9821,
-        "forks": 1920,
-        "archived": false,
-        "pushedAt": "2026-10-23",
-        "license": "Apache-2.0"
-      }
-    }
-  },
-  {
     "id": 846,
     "slug": "bear-writing-app",
     "toolName": "Bear",
@@ -8532,7 +8488,6 @@
     "whyItIsUseful": "For dedicated PC gamers who are eagerly awaiting a native Grand Theft Auto VI release, Leonida offers a way to experience the game sooner, albeit through a community-driven recompilation. It appeals to the technically inclined who enjoy tinkering with game files and understanding how games are ported. The project fosters a community of enthusiasts contributing to its development and improvement. It represents a fascinating intersection of fan passion and technical ingenuity in the gaming world, offering a unique pathway to playing a highly anticipated title.",
     "everydayUse": "You're a huge Grand Theft Auto fan and have been itching to play the latest installment. You've acquired the Xbox version and, using the Leonida project's detailed instructions, you're building a native PC version on your rig, ready for when the game officially releases on PC.",
     "imageIdea": "gta vi xbox controller pc build",
-    "websiteLink": "https://github.com/ProjectLeonida/Leonida",
     "type": "tool",
     "dateAdded": "2026-11-23",
     "signals": {
@@ -8577,5 +8532,28 @@
       }
     },
     "screenshotUrl": "/screenshots/cloudstream.webp"
+  },
+  {
+    "id": 1286,
+    "slug": "wikiwand",
+    "toolName": "Wikiwand",
+    "seoTitle": "Wikiwand — Enhanced Wikipedia browsing experience",
+    "whatItDoes": "Wikiwand is a beautiful, modern interface for Wikipedia that significantly improves the reading experience on any device. It offers a clean, intuitive layout with features like a table of contents that stays visible, a side panel for easy navigation, and improved search functionality. It also allows for customization of fonts, text size, and themes to suit individual preferences. Wikiwand aims to make accessing and consuming information from Wikipedia more enjoyable and efficient, transforming a familiar resource into a more user-friendly platform. It's entirely free to use, funded through optional premium features that offer advanced functionalities like offline access.",
+    "category": "Reference",
+    "whyItIsUseful": "For anyone who frequently uses Wikipedia as a primary source of information, Wikiwand transforms the experience from functional to delightful. Its superior organization and navigation make it much easier to dive deep into complex topics or quickly find specific facts without the cluttered interface of the standard Wikipedia site. The customizable reading options ensure that you can tailor the look and feel to your exact needs, reducing eye strain and improving comprehension. Users who rely on Wikipedia for learning, research, or satisfying their curiosity will find Wikiwand an indispensable tool for a smoother, more engaging journey through knowledge.",
+    "everydayUse": "You're researching a historical event for a school project or curious about a trending topic; open Wikiwand and enjoy a visually appealing and easy-to-navigate layout. Quickly jump between related articles using the improved side panel, making your learning process more fluid and less interrupted.",
+    "imageIdea": "modern tablet wikipedia interface",
+    "websiteLink": "https://www.wikiwand.com/",
+    "type": "tool",
+    "dateAdded": "2026-11-25",
+    "signals": {
+      "checkedAt": "2026-11-25",
+      "video": {
+        "id": "tkDARXJo_5w",
+        "title": "Simple Wikipedia & Extension Wikiwand",
+        "channel": "Google Guidance with Ms. Drescher",
+        "durationSec": 196
+      }
+    }
   }
 ]

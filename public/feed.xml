@@ -5,8 +5,16 @@
     <link>https://surfaced-x.pages.dev</link>
     <description>Fresh discoveries, trending products, hidden gems, future tech, and daily tools — curated every day.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 23 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 25 Nov 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://surfaced-x.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Wikiwand</title>
+      <link>https://surfaced-x.pages.dev/item/wikiwand</link>
+      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/wikiwand</guid>
+      <description>Wikiwand is a beautiful, modern interface for Wikipedia that significantly improves the reading experience on any device. It offers a clean, intuitive layout with features like a table of contents that stays visible, a side panel for easy navigation, and improved search functionality. It also allows for customization of fonts, text size, and themes to suit individual preferences. Wikiwand aims to make accessing and consuming information from Wikipedia more enjoyable and efficient, transforming a familiar resource into a more user-friendly platform. It&apos;s entirely free to use, funded through optional premium features that offer advanced functionalities like offline access.</description>
+      <category>Daily Tools</category>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>CloudStream</title>
       <link>https://surfaced-x.pages.dev/item/cloudstream</link>
@@ -393,6 +401,14 @@
       <media:thumbnail url="https://images.pexels.com/photos/6636117/pexels-photo-6636117.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
     </item>
     <item>
+      <title>hippomaps</title>
+      <link>https://surfaced-x.pages.dev/item/hippomaps</link>
+      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/hippomaps</guid>
+      <description>Hippomaps provides a natural language interface for searching OpenStreetMap data. Instead of needing to know complex Overpass API queries, users can simply type in plain English what they are looking for, such as &quot;restaurants by the Limmat 100m from the lake in Zurich.&quot; The tool then translates this into an effective map search, displaying relevant locations and information. It&apos;s designed to make accessing and visualizing geospatial data more intuitive and accessible for a broader audience.</description>
+      <category>Hidden Gems</category>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Tailscale</title>
       <link>https://surfaced-x.pages.dev/item/tailscale-vpn</link>
       <guid isPermaLink="true">https://surfaced-x.pages.dev/item/tailscale-vpn</guid>
@@ -402,6 +418,14 @@
       <enclosure url="https://images.unsplash.com/photo-1744868562210-fffb7fa882d9?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3w5MTg2MDZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODk4MjY5MDV8&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
       <media:content url="https://images.unsplash.com/photo-1744868562210-fffb7fa882d9?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3w5MTg2MDZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODk4MjY5MDV8&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
       <media:thumbnail url="https://images.unsplash.com/photo-1744868562210-fffb7fa882d9?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3w5MTg2MDZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODk4MjY5MDV8&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
+    </item>
+    <item>
+      <title>GPU demos, 1998 to 2006</title>
+      <link>https://surfaced-x.pages.dev/item/gpu-demos</link>
+      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/gpu-demos</guid>
+      <description>This website allows you to experience historical graphics card technology demos directly in your browser. It showcases iconic visual demonstrations from the late 1990s and early 2000s, highlighting the capabilities of early 3D accelerators like the 3dfx Voodoo2 and NVIDIA GeForce 256. You can interact with these demos, seeing firsthand how visual effects like textured cubes, reflective spheres, and dynamic lighting were rendered in an era when real-time 3D graphics were rapidly evolving.</description>
+      <category>Hidden Gems</category>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Warp</title>
@@ -523,39 +547,6 @@
       <enclosure url="https://images.pexels.com/photos/12696650/pexels-photo-12696650.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
       <media:content url="https://images.pexels.com/photos/12696650/pexels-photo-12696650.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
       <media:thumbnail url="https://images.pexels.com/photos/12696650/pexels-photo-12696650.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
-    </item>
-    <item>
-      <title>agweb</title>
-      <link>https://surfaced-x.pages.dev/item/agweb</link>
-      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/agweb</guid>
-      <description>Agweb is a lightweight, macOS-native browser designed specifically for developers working with multiple AI coding agents. It utilizes WebKit, the same engine as Safari, to provide a stable and unobtrusive browsing experience. Unlike standard browser windows that can steal focus or become resource-heavy, agweb allows agents to control tabs programmatically via a command-line interface. This means you can watch your agents work in real-time without interruption, and idle tabs are efficiently suspended to minimize CPU and memory usage. It&apos;s built by a developer for developers who need to manage a fleet of AI assistants.</description>
-      <category>Hidden Gems</category>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://pixabay.com/get/ga7a01533412cc3b570dc06f8809d6bcf5e166873ddee5fc6aaceb7801ef851d2a6bd87208af22304e7a83bea92bad841b5d1a7389f4a6097f575904e1a9df071_1280.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://pixabay.com/get/ga7a01533412cc3b570dc06f8809d6bcf5e166873ddee5fc6aaceb7801ef851d2a6bd87208af22304e7a83bea92bad841b5d1a7389f4a6097f575904e1a9df071_1280.jpg" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://pixabay.com/get/ga7a01533412cc3b570dc06f8809d6bcf5e166873ddee5fc6aaceb7801ef851d2a6bd87208af22304e7a83bea92bad841b5d1a7389f4a6097f575904e1a9df071_1280.jpg" />
-    </item>
-    <item>
-      <title>Inkscape</title>
-      <link>https://surfaced-x.pages.dev/item/inkscape-vector-graphics</link>
-      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/inkscape-vector-graphics</guid>
-      <description>Inkscape is a free and open-source vector graphics editor for GNU/Linux, Windows, and macOS. It is the premier free and open-source SVG (Scalable Vector Graphics) editor, with sophisticated capabilities. Its primary function is to create and edit vector graphics, making it ideal for illustrations, logos, icons, diagrams, and any design that needs to scale without losing quality. Inkscape supports advanced features like gradient meshes, path effects, and object grouping, offering a professional-grade alternative to proprietary software.</description>
-      <category>Daily Tools</category>
-      <pubDate>Fri, 18 Sep 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://images.pexels.com/photos/39110986/pexels-photo-39110986.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
-      <media:content url="https://images.pexels.com/photos/39110986/pexels-photo-39110986.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://images.pexels.com/photos/39110986/pexels-photo-39110986.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
-    </item>
-    <item>
-      <title>Yogurt</title>
-      <link>https://surfaced-x.pages.dev/item/frigadehq-yogurt</link>
-      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/frigadehq-yogurt</guid>
-      <description>Yogurt is a free, open-source application designed to provide private AI-driven meeting summaries. It records your calls without requiring a bot to join the meeting, addressing privacy concerns often associated with such tools. The output includes concise summaries of discussions, identification of next steps with assigned individuals, and personal reminders. It&apos;s positioned as a more privacy-conscious and cost-effective alternative to services like Granola.</description>
-      <category>Hidden Gems</category>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://images.pexels.com/photos/10060448/pexels-photo-10060448.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
-      <media:content url="https://images.pexels.com/photos/10060448/pexels-photo-10060448.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://images.pexels.com/photos/10060448/pexels-photo-10060448.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
     </item>
   </channel>
 </rss>
