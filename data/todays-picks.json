@@ -1,19 +1,19 @@
 [
   {
-    "slug": "hippomaps",
-    "title": "hippomaps",
+    "slug": "side-by-side",
+    "title": "Side by Side",
     "category": "hidden-gems",
     "categoryLabel": "Hidden Gem",
-    "description": "Hippomaps provides a natural language interface for searching OpenStreetMap data. Instead of needing to know complex Ove",
+    "description": "Side by Side is a web-based tool that allows you to run three separate Linux virtual machines, each with a different bro",
     "badge": null,
     "type": "hidden-gem"
   },
   {
-    "slug": "wikiwand",
-    "title": "Wikiwand",
+    "slug": "hexo-editor",
+    "title": "Hexo Editor",
     "category": "daily-tools",
     "categoryLabel": "Daily Tool",
-    "description": "Wikiwand is a beautiful, modern interface for Wikipedia that significantly improves the reading experience on any device",
+    "description": "Hexo Editor is a professional, browser-based vector graphics editor specifically engineered for creating sophisticated S",
     "badge": null,
     "type": "tool"
   }

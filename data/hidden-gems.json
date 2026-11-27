@@ -1,40 +1,5 @@
 [
   {
-    "id": 786,
-    "slug": "webgl-path-tracing",
-    "name": "WebGL Path Tracing",
-    "seoTitle": "WebGL Path Tracing — Real-time ray tracing in browser",
-    "whatItDoes": "This project demonstrates real-time path tracing directly in the web browser using WebGL. It allows users to load simple 3D scenes and observe photorealistic rendering effects like reflections, refractions, and global illumination updated dynamically as you interact with the scene. The core technology leverages the power of modern GPUs via WebGL, pushing the boundaries of what's possible for interactive 3D graphics on the web. It's a testament to the advancements in web graphics capabilities and offers a glimpse into the future of browser-based rendering for applications ranging from architectural visualization to game development prototyping.",
-    "category": "Developer",
-    "whyItIsUseful": "This is a remarkable showcase of advanced computer graphics running entirely within a web browser. While not a production-ready tool for most users, its utility lies in its demonstration of cutting-edge WebGL capabilities for educational purposes and inspiration for developers. It provides an unparalleled, interactive way to understand the principles of path tracing and real-time ray tracing without any software installation. Developers can inspect the source code to learn how complex rendering algorithms are implemented using web technologies. Its usefulness extends to educators explaining advanced graphics concepts and to 3D artists exploring interactive rendering possibilities for web-based applications. The immediate visual feedback on complex lighting phenomena is its most compelling feature.",
-    "imageIdea": " complex glass prism scattering light",
-    "websiteLink": "https://www.jeremy-an.com/webgl-path-tracing/",
-    "type": "hidden-gem",
-    "dateAdded": "2026-05-13",
-    "everydayUse": "You might use this to quickly visualize how light would hit a product mockup for a small online shop before committing to a full render. It's also useful for checking the visual impact of a new interior design concept you're considering for your living room.",
-    "signals": {
-      "checkedAt": "2026-10-28"
-    }
-  },
-  {
-    "id": 787,
-    "slug": "index-fyi",
-    "name": "The Index",
-    "seoTitle": "The Index — discover indie blogs online",
-    "whatItDoes": "The Index is a curated directory that aggregates and showcases indexes of indie blogs and personal websites. It aims to surface independent content creators and their work, providing a central point for discovering a diverse range of voices and perspectives outside of mainstream social media algorithms. Users can browse through various categories and find links to personal blogs, often featuring unique insights, hobbies, and reflections that might otherwise go unnoticed. It's built to foster a more connected and discoverable web.",
-    "category": "Reference",
-    "whyItIsUseful": "In an era dominated by algorithmic feeds, The Index is a refreshing counter-movement, championing the original spirit of the indie web. It's incredibly useful for anyone seeking genuine, unfiltered content and diverse viewpoints that aren't driven by virality. The value here is in the sheer variety of discoverable content – from deeply personal essays and niche hobbyist blogs to expert analyses in obscure fields. It’s ideal for writers, researchers, and curious individuals who want to escape the echo chambers and find authentic online communities and thought leaders. It helps users rediscover the joy of stumbling upon unexpected gems, promoting a richer, more varied online experience.",
-    "imageIdea": "stack of open books with diverse covers",
-    "websiteLink": "https://theindex.fyi",
-    "type": "hidden-gem",
-    "dateAdded": "2026-05-14",
-    "screenshotUrl": "/screenshots/index-fyi.webp",
-    "everydayUse": "You're looking for a fresh perspective on a hobby, beyond the usual influencers. You have a stack of saved articles you finally want to read and need a starting point for new discoveries. You're trying to find a specific type of personal website for a project.",
-    "signals": {
-      "checkedAt": "2026-10-28"
-    }
-  },
-  {
     "id": 788,
     "slug": "claude-for-small-business",
     "name": "Claude for Small Business",
@@ -49,7 +14,7 @@
     "screenshotUrl": "/screenshots/claude-for-small-business.webp",
     "everydayUse": "You're trying to draft a quick, friendly email to a client about a project update, or perhaps you need to brainstorm social media post ideas for the week. When you're overwhelmed with open browser tabs of articles you meant to read for research, you can use it to summarize them.",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-11-27",
       "video": {
         "id": "ODGszmB-2j4",
         "title": "Anthropic's NEW Claude for Small Business | Absolute Beginner Tutorial",
@@ -73,7 +38,7 @@
     "screenshotUrl": "/screenshots/andreaturchet-website-index-html.webp",
     "everydayUse": "You're trying to quickly get up to speed on a new topic before a team meeting. You're procrastinating on a few articles you saved but can't find the motivation to read them fully. You want to share an interesting new discovery with a friend without overwhelming them.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -91,7 +56,7 @@
     "screenshotUrl": "/screenshots/text-to-diagrams.webp",
     "everydayUse": "You're planning your next group trip and need to outline the different steps involved, from booking flights to confirming accommodations. You also might use it to map out the steps for a complex coding task you're handing off to a colleague before going on vacation.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -109,7 +74,7 @@
     "screenshotUrl": "/screenshots/wikipedia-xp-desktop.webp",
     "everydayUse": "When you're trying to recall a forgotten detail from a past vacation while planning your next group trip, or when you need to quickly find information for a hand-off before annual leave. It's also useful for revisiting those interesting Wikipedia tabs you swore you'd read later.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -126,7 +91,7 @@
     "dateAdded": "2026-05-15",
     "everydayUse": "You might use it to jot down notes for your weekly budget meeting, or quickly draft an email explaining a project handover before vacation. It's also handy for organizing those articles you've bookmarked to read later.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -144,13 +109,13 @@
     "screenshotUrl": "/screenshots/whichllm.webp",
     "everydayUse": "You're trying to build a custom chatbot for your small business and need to run it locally without breaking the bank on cloud services. When you're planning that weekend coding project to automate some repetitive tasks, but your old laptop can't handle the latest AI models. You're preparing to hand off ongoing development work to a colleague before taking some much-needed time off.",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-11-27",
       "github": {
         "repo": "Andyyyy64/whichllm",
-        "stars": 6802,
-        "forks": 375,
+        "stars": 6881,
+        "forks": 380,
         "archived": false,
-        "pushedAt": "2026-10-28",
+        "pushedAt": "2026-11-19",
         "license": "MIT"
       }
     }
@@ -169,7 +134,7 @@
     "dateAdded": "2026-05-16",
     "everydayUse": "You might consult this when reviewing security advisories for your company's mobile device policy. Or perhaps you're investigating a potential data breach and need to understand how a specific device could have been compromised without user action.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -187,7 +152,7 @@
     "screenshotUrl": "/screenshots/font-previewer.webp",
     "everydayUse": "You might use FontDrop! when planning your weekly budget and wanting to make a grocery list look more appealing. It's also handy when drafting an email to friends about an upcoming group trip and trying different fonts for the subject line. When handing off tasks before annual leave, you could use it to quickly preview the font for any important documents.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -205,13 +170,7 @@
     "screenshotUrl": "/screenshots/academic-paper-search-engine.webp",
     "everydayUse": "You're trying to settle a friendly debate about a health fad you saw online. You're planning a group trip and need to find credible information on a niche travel topic to convince your friends. You're reviewing a colleague's project before their annual leave and want to quickly grasp the foundational research.",
     "signals": {
-      "checkedAt": "2026-10-28",
-      "video": {
-        "id": "51XoD7XwAwI",
-        "title": "Semantic Scholar | AI for Researchers",
-        "channel": "Research Masterminds",
-        "durationSec": 204
-      }
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -229,13 +188,7 @@
     "screenshotUrl": "/screenshots/ethical-ad-blocker-manager.webp",
     "everydayUse": "When you're researching a big purchase like a new car or planning a group trip and don't want prices to inflate based on your interest, you can use it. You might also reach for it when you're trying to clear out those dozens of tabs you bookmarked for later, or when handing off work before annual leave.",
     "signals": {
-      "checkedAt": "2026-10-28",
-      "video": {
-        "id": "-5maxHO1haA",
-        "title": "Try AdNauseam! A Guide on How to Install for Chrome-based Browsers",
-        "channel": "YeehawItsJake",
-        "durationSec": 374
-      }
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -253,13 +206,13 @@
     "screenshotUrl": "/screenshots/statewright-visual-state-machines-for-ai.webp",
     "everydayUse": "You're trying to figure out how that chatbot should respond when a user asks for a refund, or when you need to decide what your smart home system does if the smoke alarm goes off. You're also looking at how your smart garden sensors should react to different weather patterns.",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-11-27",
       "github": {
         "repo": "statewright/statewright",
-        "stars": 510,
-        "forks": 24,
+        "stars": 512,
+        "forks": 23,
         "archived": false,
-        "pushedAt": "2026-10-14"
+        "pushedAt": "2026-11-25"
       }
     }
   },
@@ -278,7 +231,7 @@
     "screenshotUrl": "/screenshots/zerostack-unix-inspired-coding-agent.webp",
     "everydayUse": "When you're stuck on a tricky bug and need a fresh perspective on the code. When you're about to hand off a project before vacation and want to ensure the next person can easily understand and continue the work. When you've opened a dozen tabs of articles you meant to read and want help summarizing them.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -296,7 +249,7 @@
     "screenshotUrl": "/screenshots/neural-net-snake-game-visualization.webp",
     "everydayUse": "You have a few minutes free while waiting for a download to finish. You're curious about AI and want to see a simple, visual example of how it learns. You're procrastinating on a task and want a quick, engaging distraction that feels educational.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -314,20 +267,14 @@
     "screenshotUrl": "/screenshots/semble-code-search.webp",
     "everydayUse": "You're trying to quickly find a specific function across your company's vast internal documentation before a client call. Or perhaps you're sifting through a coworker's messy project before they go on vacation, needing to grasp the core logic without drowning in details.",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-11-27",
       "github": {
         "repo": "MinishLab/semble",
-        "stars": 6317,
-        "forks": 282,
+        "stars": 6500,
+        "forks": 296,
         "archived": false,
-        "pushedAt": "2026-10-27",
+        "pushedAt": "2026-11-27",
         "license": "MIT"
-      },
-      "video": {
-        "id": "PUI-WsHIsfo",
-        "title": "Revolutionising Healthcare Booking: Top Doctors & Semble's Seamless Appointment Integration",
-        "channel": "Top Doctors UK",
-        "durationSec": 117
       }
     }
   },
@@ -346,13 +293,13 @@
     "screenshotUrl": "/screenshots/auto-identity-remove.webp",
     "everydayUse": "You might start running auto-identity-remove after a stressful tax season to clean up your digital footprint. It's also a good tool to use before a major life event, like moving to a new city.",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-11-27",
       "github": {
         "repo": "stephenlthorn/auto-identity-remove",
-        "stars": 893,
+        "stars": 910,
         "forks": 58,
         "archived": false,
-        "pushedAt": "2026-10-28",
+        "pushedAt": "2026-11-23",
         "license": "MIT"
       }
     }
@@ -372,7 +319,7 @@
     "screenshotUrl": "/screenshots/gencad.webp",
     "everydayUse": "You might use GenCAD when trying to find the most material-efficient bracket design for a standard shelf you're building. It's also helpful when you need to generate several variations of a custom furniture leg to fit different table heights for your workshop.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -390,10 +337,10 @@
     "screenshotUrl": "/screenshots/burn-baby-burn.webp",
     "everydayUse": "You're trying to keep your AI chatbot costs down while planning a group trip itinerary. You're also looking for ways to summarize those endless articles you saved for later without running up a big bill.",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-11-27",
       "github": {
         "repo": "dtnewman/burn-baby-burn",
-        "stars": 917,
+        "stars": 918,
         "forks": 15,
         "archived": false,
         "pushedAt": "2026-06-09",
@@ -416,12 +363,12 @@
     "screenshotUrl": "/screenshots/hidden-gem-taskade.webp",
     "everydayUse": "You might use Taskade to plan out your weekly grocery list and budget, or to coordinate who's bringing what for a friend's potluck dinner. It's also a good place to jot down those articles you've bookmarked and meant to read later.",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-11-27",
       "video": {
-        "id": "4QthmgcsylI",
-        "title": "Taskade Review 2026: The Only AI Productivity Tool You Need?",
-        "channel": "AI Captain",
-        "durationSec": 548
+        "id": "MBu2D4FoG-8",
+        "title": "Taskade for Projects: How to Get Started",
+        "channel": "Tool Finder",
+        "durationSec": 447
       }
     }
   },
@@ -440,7 +387,7 @@
     "screenshotUrl": "/screenshots/gaussian-splat-strawberry.webp",
     "everydayUse": "You might use this while planning your week's grocery budget, trying to visualize the fresh ingredients for a healthy meal. Or perhaps you're showing a friend the vibrant colors of a summer fruit before you head out for a walk.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -458,7 +405,7 @@
     "screenshotUrl": "/screenshots/peter-neumann-obituary.webp",
     "everydayUse": "You might reach for this when a colleague mentions Peter Neumann's foundational work and you want to understand the impact. It's also relevant if you're researching historical figures in computer security for a project or a presentation.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-11-27"
     }
   },
   {
@@ -7549,6 +7496,40 @@
     "dateAdded": "2026-11-25",
     "signals": {
       "checkedAt": "2026-11-25"
+    }
+  },
+  {
+    "id": 1251,
+    "slug": "synth-patch-hero",
+    "name": "Synth Patch Hero",
+    "seoTitle": "Synth Patch Hero — Modular synth sound matching game",
+    "whatItDoes": "Synth Patch Hero is a browser-based game that challenges you to recreate synthesizer patches by ear and by visual analysis. Developed by Swarkentin, it serves as an interactive learning tool for understanding the fundamentals of modular synthesis. Each 'gig' presents a target sound and a set of available modules; you then connect modules, adjust their parameters, and strive to match the reference sound and its accompanying graph. It's designed to teach synthesis concepts incrementally, from basic filters to complex LFOs.",
+    "category": "Design",
+    "whyItIsUseful": "This game is an exceptionally rare and effective way to demystify subtractive and modular synthesis for designers, musicians, and sound engineers. Unlike dry manuals or abstract theory, Synth Patch Hero offers hands-on, gamified learning. The progressive difficulty ensures that users build a solid foundation, while the visual feedback via the graph helps bridge the gap between auditory perception and technical parameters. Power users can leverage it to rapidly hone their patching skills, experimenting with creative combinations in a low-stakes environment. It's perfect for anyone intimidated by hardware synths or complex digital audio workstations.",
+    "everydayUse": "Imagine you're exploring new sound design avenues for a project, or perhaps you're a musician wanting to deepen your understanding of synthesis. You might fire up Synth Patch Hero during a coffee break to match a unique synth lead, or spend an evening learning how to craft a specific atmospheric pad, enjoying the challenge of hitting that perfect match.",
+    "imageIdea": "modular synthesizer rack with colorful patch cables",
+    "websiteLink": "https://swarkentin.github.io/synth-patch-hero/",
+    "type": "hidden-gem",
+    "dateAdded": "2026-11-27",
+    "signals": {
+      "checkedAt": "2026-11-27"
+    }
+  },
+  {
+    "id": 1252,
+    "slug": "side-by-side",
+    "name": "Side by Side",
+    "seoTitle": "Side by Side — Three Linux VMs in browser",
+    "whatItDoes": "Side by Side is a web-based tool that allows you to run three separate Linux virtual machines, each with a different browser, directly within your browser tab. Developed by michidk, this allows for isolated testing of web applications or comparison of browser behaviors across different environments without the need for local installations or complex configurations. You can switch between the VMs and interact with each browser as if they were separate windows on your desktop.",
+    "category": "Design",
+    "whyItIsUseful": "For web developers and designers, testing cross-browser compatibility and isolating development environments can be a persistent headache. Mainstream solutions often involve installing multiple operating systems or complex virtualization software. Side by Side offers an elegantly simple, instantly accessible alternative. Its key differentiator is the sheer ease of use: no downloads, no setup. You get three distinct browser environments ready to go, making it invaluable for quick sanity checks on layouts, JavaScript behavior, or performance differences between Chrome, Firefox, and potentially a less common browser, all within a single browser window.",
+    "everydayUse": "You're a front-end developer and need to quickly see how a new button style renders across Chrome, Firefox, and Safari. You open Side by Side, check your site in each of the three VMs, and confirm it looks as expected before pushing your code. Or perhaps you're a UX researcher needing to test a prototype in a clean, isolated browser environment for a user study.",
+    "imageIdea": "three computer monitors side by side displaying different browser windows",
+    "websiteLink": "https://michidk.github.io/sidebyside/",
+    "type": "hidden-gem",
+    "dateAdded": "2026-11-27",
+    "signals": {
+      "checkedAt": "2026-11-27"
     }
   }
 ]

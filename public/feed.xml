@@ -5,8 +5,24 @@
     <link>https://surfaced-x.pages.dev</link>
     <description>Fresh discoveries, trending products, hidden gems, future tech, and daily tools — curated every day.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 25 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 27 Nov 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://surfaced-x.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Hexo Editor</title>
+      <link>https://surfaced-x.pages.dev/item/hexo-editor</link>
+      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/hexo-editor</guid>
+      <description>Hexo Editor is a professional, browser-based vector graphics editor specifically engineered for creating sophisticated SVG animations. It provides an intuitive timeline interface, allowing designers to animate shapes, paths, text, and other SVG elements with fine-grained control over timing, easing, and motion. The tool supports complex animation techniques and offers a robust set of features for manipulating vector properties directly. Hexo Editor is a freemium product, offering powerful core functionality for free with premium features available through subscription tiers.</description>
+      <category>Daily Tools</category>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>rust-anything</title>
+      <link>https://surfaced-x.pages.dev/item/rust-anything</link>
+      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/rust-anything</guid>
+      <description>Rust Anything is a groundbreaking tool designed to facilitate the migration of existing applications to the Rust programming language. It allows developers to rewrite their code piece by piece, providing a safety net by continuously checking the rewritten Rust code against the original version at every step. This ensures that the application&apos;s behavior remains consistent throughout the migration process. It supports a wide array of popular languages, including TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, and PowerShell, making it a versatile solution for many development teams. The tool operates on a free and open-source model, hosted on GitHub.</description>
+      <category>Daily Tools</category>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Wikiwand</title>
       <link>https://surfaced-x.pages.dev/item/wikiwand</link>
@@ -379,6 +395,14 @@
       <media:thumbnail url="https://images.pexels.com/photos/16229745/pexels-photo-16229745.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
     </item>
     <item>
+      <title>Side by Side</title>
+      <link>https://surfaced-x.pages.dev/item/side-by-side</link>
+      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/side-by-side</guid>
+      <description>Side by Side is a web-based tool that allows you to run three separate Linux virtual machines, each with a different browser, directly within your browser tab. Developed by michidk, this allows for isolated testing of web applications or comparison of browser behaviors across different environments without the need for local installations or complex configurations. You can switch between the VMs and interact with each browser as if they were separate windows on your desktop.</description>
+      <category>Hidden Gems</category>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Notion</title>
       <link>https://surfaced-x.pages.dev/item/daily-tool-notion</link>
       <guid isPermaLink="true">https://surfaced-x.pages.dev/item/daily-tool-notion</guid>
@@ -388,6 +412,14 @@
       <enclosure url="https://images.pexels.com/photos/17754375/pexels-photo-17754375.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
       <media:content url="https://images.pexels.com/photos/17754375/pexels-photo-17754375.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
       <media:thumbnail url="https://images.pexels.com/photos/17754375/pexels-photo-17754375.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
+    </item>
+    <item>
+      <title>Synth Patch Hero</title>
+      <link>https://surfaced-x.pages.dev/item/synth-patch-hero</link>
+      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/synth-patch-hero</guid>
+      <description>Synth Patch Hero is a browser-based game that challenges you to recreate synthesizer patches by ear and by visual analysis. Developed by Swarkentin, it serves as an interactive learning tool for understanding the fundamentals of modular synthesis. Each &apos;gig&apos; presents a target sound and a set of available modules; you then connect modules, adjust their parameters, and strive to match the reference sound and its accompanying graph. It&apos;s designed to teach synthesis concepts incrementally, from basic filters to complex LFOs.</description>
+      <category>Hidden Gems</category>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Grammarly</title>
@@ -503,50 +535,6 @@
       <enclosure url="https://images.unsplash.com/photo-1765445774015-da30988cd25f?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3w5MTg2MDZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODk4MjY5MDB8&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
       <media:content url="https://images.unsplash.com/photo-1765445774015-da30988cd25f?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3w5MTg2MDZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODk4MjY5MDB8&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
       <media:thumbnail url="https://images.unsplash.com/photo-1765445774015-da30988cd25f?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3w5MTg2MDZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODk4MjY5MDB8&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
-    </item>
-    <item>
-      <title>Ground Stop Watch</title>
-      <link>https://surfaced-x.pages.dev/item/ground-stop-watch</link>
-      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/ground-stop-watch</guid>
-      <description>This tool provides a live and replayable map of U.S. flights during FAA nationwide ground stops. It visualizes aircraft in the air relative to normal operations, allowing users to see the immediate impact of such events. Built by grounds.top, it&apos;s designed to offer transparency during air traffic disruptions. For instance, during an FAA ground stop, you could monitor how many flights are still attempting to depart or are airborne versus typical traffic patterns.</description>
-      <category>Hidden Gems</category>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://images.pexels.com/photos/9592034/pexels-photo-9592034.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
-      <media:content url="https://images.pexels.com/photos/9592034/pexels-photo-9592034.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://images.pexels.com/photos/9592034/pexels-photo-9592034.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
-    </item>
-    <item>
-      <title>Arktype</title>
-      <link>https://surfaced-x.pages.dev/item/arktype-app</link>
-      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/arktype-app</guid>
-      <description>Arktype is a comprehensive starter kit for building design systems, offering pre-built components, foundational styles, and a structured approach to maintain consistency across digital products. It&apos;s designed to accelerate the creation of robust and scalable design systems for teams of any size. The tool provides a solid foundation that can be customized to fit specific brand guidelines and project needs, operating on a freemium model with generous core offerings. Arktype excels at providing a well-organized structure for design tokens and component documentation.</description>
-      <category>Daily Tools</category>
-      <pubDate>Fri, 18 Sep 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://images.pexels.com/photos/33475289/pexels-photo-33475289.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
-      <media:content url="https://images.pexels.com/photos/33475289/pexels-photo-33475289.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://images.pexels.com/photos/33475289/pexels-photo-33475289.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
-    </item>
-    <item>
-      <title>Explain Shell</title>
-      <link>https://surfaced-x.pages.dev/item/hidden-gem-explain-shell</link>
-      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/hidden-gem-explain-shell</guid>
-      <description>Explain Shell is a web-based tool that demystifies complex command-line arguments for various Unix-like systems. Users paste a command, and the tool breaks down each option and argument, explaining its purpose and how it affects the command&apos;s execution. It leverages a comprehensive database of common commands and their options, providing context and definitions that would otherwise require extensive manual research or man page diving. It&apos;s built and maintained by the community, ensuring its utility across a wide range of command-line tools.</description>
-      <category>Hidden Gems</category>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://images.pexels.com/photos/31327942/pexels-photo-31327942.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
-      <media:content url="https://images.pexels.com/photos/31327942/pexels-photo-31327942.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://images.pexels.com/photos/31327942/pexels-photo-31327942.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
-    </item>
-    <item>
-      <title>jev-ultrafast</title>
-      <link>https://surfaced-x.pages.dev/item/jev-ultrafast-python-script</link>
-      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/jev-ultrafast-python-script</guid>
-      <description>jev-ultrafast is a Python script designed for extreme speed in data processing tasks. Its core promise is to deliver unparalleled performance, likely through highly optimized algorithms and efficient use of system resources. While the exact nature of the data processing isn&apos;t detailed, its significant popularity on GitHub suggests it addresses a common need for faster execution in data-intensive applications. It operates as a standalone script, implying it&apos;s intended for developers looking to accelerate specific processing bottlenecks.</description>
-      <category>Daily Tools</category>
-      <pubDate>Fri, 18 Sep 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://images.pexels.com/photos/12696650/pexels-photo-12696650.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
-      <media:content url="https://images.pexels.com/photos/12696650/pexels-photo-12696650.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://images.pexels.com/photos/12696650/pexels-photo-12696650.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
     </item>
   </channel>
 </rss>

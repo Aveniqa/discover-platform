@@ -1,41 +1,5 @@
 [
   {
-    "id": 846,
-    "slug": "bear-writing-app",
-    "toolName": "Bear",
-    "seoTitle": "Bear — Markdown notes, writing app",
-    "whatItDoes": "Bear is a beautifully designed note-taking and writing app that focuses on speed, simplicity, and Markdown. It allows you to craft beautiful prose and organize your thoughts using tags and a hierarchical structure, all while enjoying a distraction-free writing environment. Bear is available on Apple devices (Mac, iPhone, iPad) and operates on a freemium model, with a subscription unlocking advanced features like sync across devices and more themes. Its elegant interface makes writing enjoyable, and its robust tagging system ensures you can easily retrieve notes when you need them, making it perfect for everything from quick notes to longer essays and journaling.",
-    "category": "Writing",
-    "whyItIsUseful": "Bear stands out for its exquisite user interface and its commitment to a clean, Markdown-based writing experience. It strikes an ideal balance between being a powerful note-taking tool and a delightful writing environment, reducing friction for capturing ideas and drafting content. The tag-based organization is incredibly intuitive and powerful, allowing for flexible categorization without rigid folder structures. Enthusiastic users often highlight how Bear has improved their writing habits and made managing their digital notes a pleasure rather than a chore. Its integration with Apple's ecosystem ensures a seamless experience for users of Macs and iOS devices. Whether you're drafting a novel, keeping a personal journal, or managing project notes, Bear provides a serene and efficient space to do so.",
-    "imageIdea": "minimalist writing app laptop screen",
-    "websiteLink": "https://bearblog.dev/",
-    "type": "tool",
-    "dateAdded": "2026-05-16",
-    "screenshotUrl": "/screenshots/bear-writing-app.webp",
-    "everydayUse": "You need to quickly jot down an idea for a blog post while commuting. You're planning a weekend getaway and want to keep track of all the shared expenses and packing lists. You're about to go on vacation and need to leave clear instructions for your colleague about ongoing projects.",
-    "signals": {
-      "checkedAt": "2026-10-28"
-    }
-  },
-  {
-    "id": 847,
-    "slug": "visual-studio-code",
-    "toolName": "Visual Studio Code",
-    "seoTitle": "Visual Studio Code — Code Editor",
-    "whatItDoes": "Visual Studio Code (VS Code) is a free, powerful, and versatile source-code editor developed by Microsoft. It supports a wide range of programming languages and offers intelligent code completion, debugging capabilities, and built-in Git control. Its extensive marketplace of extensions allows for customization to suit virtually any development workflow. VS Code is renowned for its performance, extensive feature set, and user-friendly interface, making it a top choice for developers of all skill levels.",
-    "category": "Developer",
-    "whyItIsUseful": "VS Code is an indispensable tool for anyone involved in software development. Its intuitive interface, coupled with lightning-fast performance, makes coding a more efficient and enjoyable experience. The integrated debugger streamlines the process of finding and fixing errors, saving countless hours. The sheer volume and quality of extensions available, from language support and linters to Git integration and Docker management, mean you can tailor VS Code precisely to your needs. It's particularly useful for its seamless Git integration, allowing for easy version control directly within the editor. From beginners learning to code to seasoned professionals building complex applications, VS Code is a cornerstone of modern development.",
-    "imageIdea": "computer screen with code editor interface",
-    "websiteLink": "https://code.visualstudio.com/",
-    "type": "tool",
-    "dateAdded": "2026-05-16",
-    "screenshotUrl": "/screenshots/visual-studio-code.webp",
-    "everydayUse": "You might open VS Code to quickly edit a small configuration file for a home automation project. Or perhaps you're looking up that article you saved last week about a new JavaScript framework. It's also the go-to for tweaking your personal website's HTML.",
-    "signals": {
-      "checkedAt": "2026-10-28"
-    }
-  },
-  {
     "id": 848,
     "slug": "webflow-website-builder",
     "toolName": "Webflow",
@@ -8554,6 +8518,47 @@
         "channel": "Google Guidance with Ms. Drescher",
         "durationSec": 196
       }
+    }
+  },
+  {
+    "id": 1287,
+    "slug": "rust-anything",
+    "toolName": "rust-anything",
+    "seoTitle": "Rust Anything — Migrate apps to Rust safely",
+    "whatItDoes": "Rust Anything is a groundbreaking tool designed to facilitate the migration of existing applications to the Rust programming language. It allows developers to rewrite their code piece by piece, providing a safety net by continuously checking the rewritten Rust code against the original version at every step. This ensures that the application's behavior remains consistent throughout the migration process. It supports a wide array of popular languages, including TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, and PowerShell, making it a versatile solution for many development teams. The tool operates on a free and open-source model, hosted on GitHub.",
+    "category": "Developer",
+    "whyItIsUseful": "For development teams looking to leverage Rust's performance, safety, and concurrency benefits without the risk of breaking their existing codebase, Rust Anything is an invaluable asset. Its step-by-step migration and verification process significantly reduces the fear and complexity typically associated with large-scale language migrations. By ensuring functional equivalence at each stage, it provides confidence and allows for a more gradual, manageable transition. This approach is particularly beneficial for critical applications where downtime or unexpected behavior is unacceptable. Enthusiastic users highlight the tool's ability to foster incremental adoption of Rust, allowing teams to learn and adapt as they go, ultimately leading to more robust and efficient software.",
+    "everydayUse": "When undertaking a large project rewrite or seeking to modernize a legacy application, you'd use Rust Anything. It acts as a vigilant co-pilot, ensuring each translated module behaves exactly as the original did before moving to the next. This methodical approach minimizes risk during the lengthy process of adopting a new, performant language.",
+    "imageIdea": "computer code migration process",
+    "websiteLink": "https://github.com/erkamyaman/rust-anything",
+    "type": "tool",
+    "dateAdded": "2026-11-27",
+    "signals": {
+      "checkedAt": "2026-11-27",
+      "github": {
+        "repo": "erkamyaman/rust-anything",
+        "stars": 10722,
+        "forks": 878,
+        "archived": false,
+        "pushedAt": "2026-11-27",
+        "license": "Apache-2.0"
+      }
+    }
+  },
+  {
+    "id": 1288,
+    "slug": "hexo-editor",
+    "toolName": "Hexo Editor",
+    "seoTitle": "Hexo Editor — Visual SVG animation tool",
+    "whatItDoes": "Hexo Editor is a professional, browser-based vector graphics editor specifically engineered for creating sophisticated SVG animations. It provides an intuitive timeline interface, allowing designers to animate shapes, paths, text, and other SVG elements with fine-grained control over timing, easing, and motion. The tool supports complex animation techniques and offers a robust set of features for manipulating vector properties directly. Hexo Editor is a freemium product, offering powerful core functionality for free with premium features available through subscription tiers.",
+    "category": "Design",
+    "whyItIsUseful": "For designers and animators who need to produce high-quality, interactive SVG animations for web and application interfaces, Hexo Editor stands out. Its dedicated focus on SVG animation, combined with its visual timeline and direct manipulation of vector properties, streamlines a workflow that can be cumbersome in general-purpose animation software. It excels at creating smooth, performant animations that scale seamlessly across different devices and resolutions, a critical advantage for modern digital design. Users praise its ability to generate clean, optimized SVG code, which is essential for web performance. It's particularly beneficial for creating animated logos, interactive infographics, UI elements, and engaging explainer videos.",
+    "everydayUse": "You'd reach for Hexo Editor when you need to bring a static SVG logo to life for a website banner or animate a series of icons for a user interface. It allows you to meticulously craft the movement and timing of each vector element, ensuring a polished and engaging visual experience for your audience.",
+    "imageIdea": "vector graphics editor animation timeline",
+    "type": "tool",
+    "dateAdded": "2026-11-27",
+    "signals": {
+      "checkedAt": "2026-11-27"
     }
   }
 ]
