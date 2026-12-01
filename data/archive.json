@@ -48189,5 +48189,92 @@
       "checkedAt": "2026-10-28"
     },
     "archivedAt": "2026-11-27"
+  },
+  {
+    "id": 788,
+    "slug": "claude-for-small-business",
+    "name": "Claude for Small Business",
+    "seoTitle": "Claude for Small Business — AI assistant",
+    "whatItDoes": "Claude for Small Business is a tailored offering from Anthropic, making their advanced AI assistant accessible and practical for small business operations. It provides tools and features designed to assist with common business tasks such as customer service, content creation, market research, and internal communications. The goal is to empower small enterprises with powerful AI capabilities that were previously more accessible to larger corporations, helping them streamline operations, improve efficiency, and enhance customer engagement without requiring extensive technical expertise.",
+    "category": "Productivity",
+    "whyItIsUseful": "This initiative is significant because it democratizes access to cutting-edge AI for the segment of the economy that often lacks dedicated tech departments. Claude's strengths in natural language understanding, summarization, and creative generation are directly applicable to the day-to-day challenges of small businesses. For instance, a small retailer could use it to draft personalized marketing emails, generate product descriptions, or analyze customer feedback for trends. It’s particularly useful for solopreneurs or small teams looking to punch above their weight in terms of output and customer responsiveness, offering a competitive edge without the hefty price tag or complexity of enterprise solutions.",
+    "imageIdea": "small storefront with AI chatbot icon",
+    "websiteLink": "https://www.anthropic.com/news/claude-for-small-business",
+    "type": "hidden-gem",
+    "dateAdded": "2026-05-14",
+    "screenshotUrl": "/screenshots/claude-for-small-business.webp",
+    "everydayUse": "You're trying to draft a quick, friendly email to a client about a project update, or perhaps you need to brainstorm social media post ideas for the week. When you're overwhelmed with open browser tabs of articles you meant to read for research, you can use it to summarize them.",
+    "signals": {
+      "checkedAt": "2026-11-27",
+      "video": {
+        "id": "ODGszmB-2j4",
+        "title": "Anthropic's NEW Claude for Small Business | Absolute Beginner Tutorial",
+        "channel": "Automate with Marc | AI Automation ",
+        "durationSec": 1208
+      }
+    },
+    "archivedAt": "2026-11-30"
+  },
+  {
+    "id": 789,
+    "slug": "andreaturchet-website-index-html",
+    "name": "TikTok but for scientific papers",
+    "seoTitle": "Sci-Tok — science papers as short videos",
+    "whatItDoes": "This tool, 'TikTok but for scientific papers,' is an experimental project that visualizes and presents scientific research papers in a format akin to short-form video platforms. It aims to break down complex research into digestible, engaging visual summaries, making scientific findings more accessible to a broader audience. By transforming dense academic content into a dynamic, scrollable feed, it offers a novel way to explore and understand scientific breakthroughs, from theoretical concepts to experimental results.",
+    "category": "Education",
+    "whyItIsUseful": "The inherent complexity and accessibility barriers of scientific literature often deter the general public and even researchers outside specific fields from engaging with cutting-edge discoveries. This project tackles that by leveraging a familiar and highly engaging format. It's a powerful tool for science communication, allowing researchers to share their work more broadly and for students or enthusiasts to grasp key findings quickly. The short, visual nature makes it ideal for understanding the core concepts of a paper at a glance, potentially sparking deeper interest and understanding in complex scientific topics that might otherwise remain obscure. It's a bridge between academic silos and public curiosity.",
+    "imageIdea": "magnifying glass over a smartphone screen displaying scientific graphs",
+    "websiteLink": "https://andreaturchet.github.io/website/index.html",
+    "type": "hidden-gem",
+    "dateAdded": "2026-05-14",
+    "screenshotUrl": "/screenshots/andreaturchet-website-index-html.webp",
+    "everydayUse": "You're trying to quickly get up to speed on a new topic before a team meeting. You're procrastinating on a few articles you saved but can't find the motivation to read them fully. You want to share an interesting new discovery with a friend without overwhelming them.",
+    "signals": {
+      "checkedAt": "2026-11-27"
+    },
+    "archivedAt": "2026-11-30"
+  },
+  {
+    "id": 848,
+    "slug": "webflow-website-builder",
+    "toolName": "Webflow",
+    "seoTitle": "Webflow — Design professional websites visually",
+    "whatItDoes": "Webflow is a visual web design tool that allows users to create professional, responsive websites without writing code. It offers a robust set of design controls, similar to graphic design software, combined with powerful CMS capabilities and hosting. Webflow operates on a freemium model, offering a free tier for learning and small projects, with paid plans for custom domains, e-commerce, and increased site performance. It stands out for giving designers complete creative control over every aspect of their website's look and feel, from animations to layouts, all while generating clean, semantic code.",
+    "category": "Design",
+    "whyItIsUseful": "For designers and entrepreneurs, Webflow is a game-changer, bridging the gap between design and development. It empowers individuals to build stunning, custom websites that truly reflect their brand, without needing to hire a developer or learn complex coding languages. Its visual interface is intuitive yet powerful, offering fine-grained control over responsive design, interactions, and animations. The integrated CMS makes managing content a breeze, perfect for blogs, portfolios, and marketing sites. Many small businesses and freelancers leverage Webflow to create high-quality online presences efficiently and affordably, saving significant time and money compared to traditional web development workflows. Its exportable code also appeals to developers looking for a faster prototyping tool.",
+    "imageIdea": "website design interface laptop",
+    "websiteLink": "https://webflow.com/",
+    "type": "tool",
+    "dateAdded": "2026-05-17",
+    "screenshotUrl": "/screenshots/webflow-website-builder.webp",
+    "everydayUse": "You need to quickly build a landing page for a bake sale you're organizing. When a friend asks for a simple portfolio site to showcase their photography, you can help them get it started. You want to set up a personal blog to share those articles you've been bookmarking.",
+    "signals": {
+      "checkedAt": "2026-10-28",
+      "video": {
+        "id": "GqeQ3AoaQ70",
+        "title": "Everyone is Leaving Webflow... Here's Why",
+        "channel": "Cmd+AI",
+        "durationSec": 547
+      }
+    },
+    "archivedAt": "2026-11-30"
+  },
+  {
+    "id": 849,
+    "slug": "reshot-com",
+    "toolName": "Reshot",
+    "seoTitle": "Reshot — Free Stock Photos",
+    "whatItDoes": "Reshot provides a curated collection of high-quality, free-to-use stock photos, icons, and illustrations that are not found on larger, more crowded stock photo sites. Their focus is on authentic, non-stocky imagery that stands out. You can download and use their assets for commercial and non-commercial projects without attribution, making it a reliable resource for designers and creators on a budget. The entire collection is free to use.",
+    "category": "Design",
+    "whyItIsUseful": "In the world of content creation, visuals are paramount, but licensing fees for premium stock imagery can be prohibitive. Reshot offers a refreshing alternative by providing a large library of unique and modern assets that feel more authentic than typical stock photos. This saves creators significant money and time that would otherwise be spent searching through generic libraries or negotiating licenses. The curated nature of Reshot means you're more likely to find something distinctive that elevates your project, whether it's a website, social media post, or presentation. Designers, marketers, and small business owners particularly benefit from the ability to access professional-grade visuals without any cost or complex licensing, allowing them to maintain a high aesthetic standard even with limited resources. The 'no attribution required' policy further simplifies the workflow.",
+    "imageIdea": "modern graphic design assets catalog",
+    "websiteLink": "https://www.res-hot.com/",
+    "type": "tool",
+    "dateAdded": "2026-05-17",
+    "everydayUse": "You need a compelling hero image for your blog post about planning a weekend getaway on a tight budget. When you're quickly putting together a presentation for a client and need an icon that perfectly captures a team collaboration. Or perhaps you're designing a social media graphic for a friend's upcoming group trip and want something unique.",
+    "signals": {
+      "checkedAt": "2026-10-28"
+    },
+    "archivedAt": "2026-11-30"
   }
 ]

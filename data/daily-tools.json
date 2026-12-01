@@ -1,46 +1,5 @@
 [
   {
-    "id": 848,
-    "slug": "webflow-website-builder",
-    "toolName": "Webflow",
-    "seoTitle": "Webflow — Design professional websites visually",
-    "whatItDoes": "Webflow is a visual web design tool that allows users to create professional, responsive websites without writing code. It offers a robust set of design controls, similar to graphic design software, combined with powerful CMS capabilities and hosting. Webflow operates on a freemium model, offering a free tier for learning and small projects, with paid plans for custom domains, e-commerce, and increased site performance. It stands out for giving designers complete creative control over every aspect of their website's look and feel, from animations to layouts, all while generating clean, semantic code.",
-    "category": "Design",
-    "whyItIsUseful": "For designers and entrepreneurs, Webflow is a game-changer, bridging the gap between design and development. It empowers individuals to build stunning, custom websites that truly reflect their brand, without needing to hire a developer or learn complex coding languages. Its visual interface is intuitive yet powerful, offering fine-grained control over responsive design, interactions, and animations. The integrated CMS makes managing content a breeze, perfect for blogs, portfolios, and marketing sites. Many small businesses and freelancers leverage Webflow to create high-quality online presences efficiently and affordably, saving significant time and money compared to traditional web development workflows. Its exportable code also appeals to developers looking for a faster prototyping tool.",
-    "imageIdea": "website design interface laptop",
-    "websiteLink": "https://webflow.com/",
-    "type": "tool",
-    "dateAdded": "2026-05-17",
-    "screenshotUrl": "/screenshots/webflow-website-builder.webp",
-    "everydayUse": "You need to quickly build a landing page for a bake sale you're organizing. When a friend asks for a simple portfolio site to showcase their photography, you can help them get it started. You want to set up a personal blog to share those articles you've been bookmarking.",
-    "signals": {
-      "checkedAt": "2026-10-28",
-      "video": {
-        "id": "GqeQ3AoaQ70",
-        "title": "Everyone is Leaving Webflow... Here's Why",
-        "channel": "Cmd+AI",
-        "durationSec": 547
-      }
-    }
-  },
-  {
-    "id": 849,
-    "slug": "reshot-com",
-    "toolName": "Reshot",
-    "seoTitle": "Reshot — Free Stock Photos",
-    "whatItDoes": "Reshot provides a curated collection of high-quality, free-to-use stock photos, icons, and illustrations that are not found on larger, more crowded stock photo sites. Their focus is on authentic, non-stocky imagery that stands out. You can download and use their assets for commercial and non-commercial projects without attribution, making it a reliable resource for designers and creators on a budget. The entire collection is free to use.",
-    "category": "Design",
-    "whyItIsUseful": "In the world of content creation, visuals are paramount, but licensing fees for premium stock imagery can be prohibitive. Reshot offers a refreshing alternative by providing a large library of unique and modern assets that feel more authentic than typical stock photos. This saves creators significant money and time that would otherwise be spent searching through generic libraries or negotiating licenses. The curated nature of Reshot means you're more likely to find something distinctive that elevates your project, whether it's a website, social media post, or presentation. Designers, marketers, and small business owners particularly benefit from the ability to access professional-grade visuals without any cost or complex licensing, allowing them to maintain a high aesthetic standard even with limited resources. The 'no attribution required' policy further simplifies the workflow.",
-    "imageIdea": "modern graphic design assets catalog",
-    "websiteLink": "https://www.res-hot.com/",
-    "type": "tool",
-    "dateAdded": "2026-05-17",
-    "everydayUse": "You need a compelling hero image for your blog post about planning a weekend getaway on a tight budget. When you're quickly putting together a presentation for a client and need an icon that perfectly captures a team collaboration. Or perhaps you're designing a social media graphic for a friend's upcoming group trip and want something unique.",
-    "signals": {
-      "checkedAt": "2026-10-28"
-    }
-  },
-  {
     "id": 850,
     "slug": "calibre-ebook-manager",
     "toolName": "Calibre",
@@ -8518,7 +8477,8 @@
         "channel": "Google Guidance with Ms. Drescher",
         "durationSec": 196
       }
-    }
+    },
+    "screenshotUrl": "/screenshots/wikiwand.webp"
   },
   {
     "id": 1287,
@@ -8543,7 +8503,8 @@
         "pushedAt": "2026-11-27",
         "license": "Apache-2.0"
       }
-    }
+    },
+    "screenshotUrl": "/screenshots/rust-anything.webp"
   },
   {
     "id": 1288,
@@ -8560,5 +8521,48 @@
     "signals": {
       "checkedAt": "2026-11-27"
     }
+  },
+  {
+    "id": 1289,
+    "slug": "portwatch-vi",
+    "toolName": "portwatch-vi",
+    "seoTitle": "portwatch-vi — Tracks GTA VI PC Port Efforts",
+    "whatItDoes": "PortWatch VI is a live tracker that monitors community efforts to get Grand Theft Auto VI running on PC. It aggregates information from various recompilation, emulation, and porting projects, scoring them on a single ladder to show overall progress. The site is updated automatically every three hours, providing a consolidated view of the most promising developments. It highlights the closest effort to a playable PC version and pins top projects for easy access. PortWatch VI is a free, community-driven resource.",
+    "category": "Productivity",
+    "whyItIsUseful": "For dedicated fans eagerly awaiting Grand Theft Auto VI on PC, PortWatch VI offers a single, reliable source of truth amidst a sea of speculative posts and unverified claims. It cuts through the noise by consolidating and scoring the actual technical progress made by various community groups. Its automated updates and clear visualization of milestones and blockers save users significant time and effort in tracking developments. Whether you're a gamer hoping for an official release or a tech enthusiast following community innovation, this tool provides a concise, data-driven overview of the PC porting landscape.",
+    "everydayUse": "You're curious about the latest progress on the GTA VI PC port. Instead of sifting through countless forums and social media posts, you visit PortWatch VI to see the most advanced projects at a glance and check how close the community is to a playable version. It's your quick, reliable check-in for the latest news.",
+    "imageIdea": "live tracker dashboard gaming",
+    "websiteLink": "https://github.com/4lwayz/portwatch-vi",
+    "type": "tool",
+    "dateAdded": "2026-11-30",
+    "signals": {
+      "checkedAt": "2026-11-30",
+      "github": {
+        "repo": "4lwayz/portwatch-vi",
+        "stars": 7929,
+        "forks": 238,
+        "archived": false,
+        "pushedAt": "2026-11-30"
+      }
+    },
+    "screenshotUrl": "/screenshots/portwatch-vi.webp"
+  },
+  {
+    "id": 1290,
+    "slug": "monarch-money-personal-finance",
+    "toolName": "Monarch Money",
+    "seoTitle": "Monarch Money — Unified Financial Management",
+    "whatItDoes": "Monarch Money is a modern, beautifully designed personal finance app focused on aggregating all your financial accounts, tracking spending, setting budgets, and planning for the future. It offers a clean interface that makes managing money less of a chore. Key features include smart budgeting, subscription tracking, net worth monitoring, and goal setting for savings and investments. Monarch Money operates on a paid subscription model, offering a premium experience for users who want a robust, ad-free, and deeply integrated financial hub.",
+    "category": "Finance",
+    "whyItIsUseful": "For individuals overwhelmed by scattered financial data, Monarch Money provides an elegant solution. Its intuitive design and powerful features simplify complex financial tasks. The ability to customize budgets and get intelligent alerts about potential overspending is particularly helpful. The subscription tracking feature alone can save users money by highlighting forgotten recurring charges. It’s ideal for couples or individuals who want to collaborate on finances or simply have a centralized, easy-to-understand overview. The emphasis on privacy and a commitment to no ads further enhances its appeal to users seeking a clean financial experience.",
+    "everydayUse": "You might open Monarch Money to categorize your recent credit card purchases, adjust your grocery budget mid-month, or see how close you are to your down payment savings goal. It’s your go-to for a quick financial health check.",
+    "imageIdea": "budgeting app mobile phone",
+    "websiteLink": "https://www.monarchmoney.com/",
+    "type": "tool",
+    "dateAdded": "2026-11-30",
+    "signals": {
+      "checkedAt": "2026-11-30"
+    },
+    "screenshotUrl": "/screenshots/monarch-money-personal-finance.webp"
   }
 ]
