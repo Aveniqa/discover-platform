@@ -1,41 +1,5 @@
 [
   {
-    "id": 791,
-    "slug": "text-to-diagrams",
-    "name": "Text-to-Diagrams",
-    "seoTitle": "Text-to-Diagrams — Generate diagrams from text",
-    "whatItDoes": "Text-to-Diagrams is a web-based tool that allows you to generate various types of diagrams, including flowcharts, sequence diagrams, and state diagrams, simply by writing plain text descriptions. It leverages Mermaid syntax, a popular markdown-like scripting language for generating diagrams. This tool is perfect for developers, technical writers, or anyone who needs to quickly visualize processes or systems without wrestling with complex graphical interfaces. You can easily embed these diagrams into markdown documents or share them directly.",
-    "category": "Developer",
-    "whyItIsUseful": "This tool is a hidden gem for anyone who finds graphical diagramming tools cumbersome. The power lies in its simplicity and speed; you can iterate on a diagram's logic and structure just by editing text, which is far more efficient for complex systems. Unlike visual editors where you might spend time aligning boxes and arrows, Text-to-Diagrams lets you focus solely on the logical flow. Developers appreciate its integration with markdown and its ability to version control diagram changes alongside code. It's ideal for technical documentation, API documentation, or even quick brainstorming sessions where visualizing a process is key.",
-    "imageIdea": "open book with flowing arrows",
-    "websiteLink": "https://text-to-diagrams.com/",
-    "type": "hidden-gem",
-    "dateAdded": "2026-05-14",
-    "screenshotUrl": "/screenshots/text-to-diagrams.webp",
-    "everydayUse": "You're planning your next group trip and need to outline the different steps involved, from booking flights to confirming accommodations. You also might use it to map out the steps for a complex coding task you're handing off to a colleague before going on vacation.",
-    "signals": {
-      "checkedAt": "2026-11-27"
-    }
-  },
-  {
-    "id": 792,
-    "slug": "wikipedia-xp-desktop",
-    "name": "Explore Wikipedia Like a Windows XP Desktop",
-    "seoTitle": "Wikipedia Explorer XP — Browse Wikipedia Like XP",
-    "whatItDoes": "This is a nostalgic and interactive way to explore Wikipedia content, mimicking the visual interface and navigation style of a Windows XP desktop environment. Instead of a standard web page, articles are presented as windows on a desktop, with a taskbar, start menu, and folders for organization. It's built by Sam Smith. The primary goal is to offer a playful and unique browsing experience for Wikipedia's vast knowledge base, making information discovery feel like a trip back in time.",
-    "category": "Reference",
-    "whyItIsUseful": "This tool is a delightful departure from the sterile, modern interfaces of typical web browsing. It appeals to those who appreciate retro aesthetics and find joy in familiar, yet reimagined, digital experiences. Its usefulness lies not in speed or efficiency for research, but in its ability to make learning and exploration more engaging and memorable, especially for users who grew up with Windows XP. Power users might use it for light-hearted exploration or as a conversation starter, while casual users will enjoy the novel way to access information they might already know.",
-    "imageIdea": "computer desktop with windows open",
-    "websiteLink": "https://explorer.samismith.com/",
-    "type": "hidden-gem",
-    "dateAdded": "2026-05-15",
-    "screenshotUrl": "/screenshots/wikipedia-xp-desktop.webp",
-    "everydayUse": "When you're trying to recall a forgotten detail from a past vacation while planning your next group trip, or when you need to quickly find information for a hand-off before annual leave. It's also useful for revisiting those interesting Wikipedia tabs you swore you'd read later.",
-    "signals": {
-      "checkedAt": "2026-11-27"
-    }
-  },
-  {
     "id": 794,
     "slug": "simple-markdown-editor",
     "name": "Simple Markdown Editor",
@@ -764,7 +728,7 @@
     "screenshotUrl": "/screenshots/uncommonapps-castro-podcasts-support.webp",
     "everydayUse": "You're feeling overwhelmed by customer requests and questioning your product decisions. You're about to hand off project management before your vacation and want to ensure a smooth transition. You're trying to make sense of a flood of user feedback and need to understand how to manage it effectively.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-03"
     }
   },
   {
@@ -781,7 +745,7 @@
     "dateAdded": "2026-07-06",
     "everydayUse": "You're jotting down the details for a group trip, needing to quickly save flight numbers and hotel addresses. Later, you're working on a report and need to paste a client's email address you saved earlier without digging through your inbox. When you finally get a moment to yourself, you can access those interesting articles you bookmarked weeks ago.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-03"
     }
   },
   {
@@ -799,7 +763,7 @@
     "screenshotUrl": "/screenshots/streetcomplete-openstreetmap.webp",
     "everydayUse": "While planning a group trip and trying to confirm the accessibility of a local park, you might use it. Or perhaps you're curious about the exact type of lighting on your usual commute and decide to quickly add that detail to OpenStreetMap.",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-03",
       "video": {
         "id": "kjciqzv3Mwg",
         "title": "Mapping with StreetComplete",
@@ -823,7 +787,7 @@
     "screenshotUrl": "/screenshots/fight-chat-control-overview.webp",
     "everydayUse": "You're discussing upcoming privacy regulations with a friend over coffee and want to understand the potential impact of the EU's Chat Control proposals. Later, you're researching digital rights for a personal project and need to grasp the core arguments against mass scanning of private communications.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-03"
     }
   },
   {
@@ -841,7 +805,7 @@
     "screenshotUrl": "/screenshots/social-thread-reader.webp",
     "everydayUse": "You're trying to catch up on industry news during your commute but don't want to scroll endlessly through tweets. Later, you need to share a detailed explanation from a Twitter thread with a colleague before you leave for vacation.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-03"
     }
   },
   {
@@ -859,7 +823,7 @@
     "screenshotUrl": "/screenshots/connect-social-media-sync.webp",
     "everydayUse": "You're planning a weekend of events and want to share updates on your personal and hobby accounts without switching apps. Before heading out on vacation, you schedule posts to keep your professional pages active. You're finally getting to those articles you saved and can share them across your networks with a few clicks.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-03"
     }
   },
   {
@@ -877,7 +841,7 @@
     "screenshotUrl": "/screenshots/tenda-firmware-backdoor-vuln.webp",
     "everydayUse": "You might discover this if you're troubleshooting why your home Wi-Fi suddenly stopped working after a power outage. It could also come up if you're reviewing your network security settings before leaving for a long vacation and notice unusual login attempts.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-03"
     }
   },
   {
@@ -895,7 +859,7 @@
     "screenshotUrl": "/screenshots/linguagpt.webp",
     "everydayUse": "You're planning a trip to Italy and want to practice ordering food at a trattoria before you go. Or perhaps you're preparing for a video call with international colleagues and want to feel more confident discussing project updates. You might also want to review a foreign language article before a meeting and need to check your understanding.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-03"
     }
   },
   {
@@ -912,7 +876,7 @@
     "dateAdded": "2026-07-09",
     "everydayUse": "You need a place to share code for a personal project you're building with a friend. When you're handing off a feature to a colleague before going on vacation, you'll want to ensure they have access to the latest code and bug reports. You might also use it to store that open-source library you bookmarked weeks ago.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-03"
     }
   },
   {
@@ -929,7 +893,7 @@
     "dateAdded": "2026-07-09",
     "everydayUse": "You might reach for this when you notice a few mites on a returning bee. Consider it when you are reviewing your beekeeping management plan before the summer swarm season. It's a good option to explore if you're looking for alternatives to current mite treatments.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-03"
     },
     "badge": "editors-pick"
   },
@@ -948,7 +912,7 @@
     "screenshotUrl": "/screenshots/logseq.webp",
     "everydayUse": "You need to quickly jot down notes during a meeting or capture an idea before you forget it. You want to organize your reading list of articles and plan out your grocery shopping for the week. You need a place to dump thoughts for a project and track tasks you promised to follow up on.",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-03",
       "video": {
         "id": "lkL2leJsPUI",
         "title": "Logseq Tutorial – How to Use Logseq to Take Amazing Notes",
@@ -972,7 +936,7 @@
     "screenshotUrl": "/screenshots/typetherapy.webp",
     "everydayUse": "You're trying to get through a pile of emails before heading out for the evening. You're also planning a group trip and need to quickly draft a shared itinerary.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-03"
     }
   },
   {
@@ -990,13 +954,13 @@
     "screenshotUrl": "/screenshots/bumblebee-supply-chain-scanner.webp",
     "everydayUse": "Before sharing that open-source project you've been working on, you might run Bumblebee to ensure you're not accidentally including any risky code. When onboarding a new team member to a critical codebase, you can use it to quickly verify the integrity of existing dependencies.",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-03",
       "github": {
         "repo": "perplexityai/bumblebee",
-        "stars": 5129,
-        "forks": 462,
+        "stars": 5179,
+        "forks": 472,
         "archived": false,
-        "pushedAt": "2026-10-27",
+        "pushedAt": "2026-12-02",
         "license": "Apache-2.0"
       }
     }
@@ -1016,7 +980,7 @@
     "screenshotUrl": "/screenshots/futuretools-ai-tool-directory.webp",
     "everydayUse": "When you're trying to brainstorm creative ways to present a project update at work or when you need a quick way to summarize those articles you saved for later. You might also use it to find a tool that can help you organize your family's upcoming vacation plans.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-03"
     }
   },
   {
@@ -1034,7 +998,7 @@
     "screenshotUrl": "/screenshots/18-words.webp",
     "everydayUse": "You might use this to quickly brainstorm a concise, memorable tagline for a small side project, or to distill the core idea of a blog post you're planning to write. It's also handy for summarizing a complex concept for a quick team update when you need to get straight to the point.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-03"
     }
   },
   {
@@ -1052,20 +1016,20 @@
     "screenshotUrl": "/screenshots/colibri-glm.webp",
     "everydayUse": "You need to quickly summarize a long research paper before a meeting, or you want to draft a personalized email to a client without relying on cloud services. You might also use it to analyze personal finance data for your weekly budget.",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-03",
       "github": {
         "repo": "JustVugg/colibri",
-        "stars": 44692,
-        "forks": 5079,
+        "stars": 54445,
+        "forks": 6557,
         "archived": false,
-        "pushedAt": "2026-10-28",
+        "pushedAt": "2026-12-03",
         "license": "Apache-2.0"
       },
       "video": {
-        "id": "0lsENDNZbjE",
-        "title": "This Tool Lets You Run LLMs Locally at Scale | Colibri",
-        "channel": "AI Everday",
-        "durationSec": 466
+        "id": "TRWgBxVAb1M",
+        "title": "Colibri Tested Locally! Run DeepSeek V4 (284B), GLM-5.3, Kimi K3 & More on 24GB RAM!",
+        "channel": "AI WITH Rithesh",
+        "durationSec": 249
       }
     }
   },
@@ -1084,7 +1048,7 @@
     "screenshotUrl": "/screenshots/davit-app.webp",
     "everydayUse": "When you need to quickly check the status of a Docker container running a local development server for a project, or when a colleague needs to take over your development environment before you go on vacation.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-03"
     }
   },
   {
@@ -1102,7 +1066,7 @@
     "screenshotUrl": "/screenshots/yamanote-fun.webp",
     "everydayUse": "You might put this on while you're planning your next trip to Tokyo and want to get a feel for the city. It's also a great way to create a calming background noise while you're trying to focus on a task.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-03"
     }
   },
   {
@@ -1120,7 +1084,7 @@
     "screenshotUrl": "/screenshots/homegames-io.webp",
     "everydayUse": "You want to quickly test a small game idea you had while waiting for dinner. You're looking for a simple way to share a project with a collaborator before a vacation.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-03"
     }
   },
   {
@@ -1138,7 +1102,7 @@
     "screenshotUrl": "/screenshots/quadrf-drone-wifi-detection.webp",
     "everydayUse": "You might use QuadRF to discreetly check for unauthorized drones near a private event. It could also help you map out hidden WiFi interference in your home before a major tech upgrade.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-03"
     }
   },
   {
@@ -7537,5 +7501,39 @@
       "checkedAt": "2026-11-30"
     },
     "screenshotUrl": "/screenshots/bouncemarket.webp"
+  },
+  {
+    "id": 1255,
+    "slug": "tiny-sfo",
+    "name": "Tiny SFO",
+    "seoTitle": "Tiny SFO — Live miniature airport model",
+    "whatItDoes": "Tiny SFO is a remarkably detailed, live, miniature digital replica of San Francisco International Airport. Created by Eliot Hertenstein, it meticulously simulates the real-time movements of planes, trains, and air traffic control operations. You can observe aircraft taking off and landing, monitor ground vehicles, and even view occupied gates and docked bridges. The tool also displays live ATIS information, offering a fascinating glimpse into the operational dynamics of a busy airport.",
+    "category": "Entertainment",
+    "whyItIsUseful": "This is a truly unique and unexpectedly engaging tool for anyone with even a casual interest in aviation, logistics, or simulation. Unlike typical flight trackers, Tiny SFO offers a charming, almost diorama-like experience that's both educational and entertaining. The sheer level of detail, from runway configurations to ATIS broadcasts, is impressive. It's a testament to a passion project that brings a complex system to life in a delightful and accessible way, perfect for curious minds who enjoy exploring intricate systems without a steep learning curve.",
+    "everydayUse": "On a rainy afternoon, you might find yourself exploring Tiny SFO, tracking planes as they navigate the digital tarmac. If you're curious about the real-time activity at SFO or just want to marvel at a detailed simulation, it's a captivating way to spend a few minutes.",
+    "imageIdea": "miniature airport diorama with tiny planes",
+    "websiteLink": "https://tinysfo.com/",
+    "type": "hidden-gem",
+    "dateAdded": "2026-12-03",
+    "signals": {
+      "checkedAt": "2026-12-03"
+    }
+  },
+  {
+    "id": 1256,
+    "slug": "archive95",
+    "name": "Archive95",
+    "seoTitle": "Archive95 — Early web material archive",
+    "whatItDoes": "Archive95 is a dedicated, independent archive focused on preserving early web content that might have been overlooked by larger, more mainstream digital archives. It actively collects and makes accessible material predating or evading common archival efforts. You can search by title, content, or URL, and it includes various formats like text, media, and even 'orphans' and broken links, aiming for a comprehensive snapshot of a specific era of the internet.",
+    "category": "Entertainment",
+    "whyItIsUseful": "For digital archaeologists, historians of technology, or anyone nostalgic for the early days of the internet, Archive95 is an invaluable resource. It goes beyond simple website snapshots, offering a deep dive into the aesthetics, functionality, and spirit of the pre-millennium web. Its focus on often-neglected content makes it a treasure trove for researchers and enthusiasts alike. If you've ever wondered what niche websites or forgotten digital artifacts existed before the dominance of social media and corporate platforms, this is the place to look.",
+    "everydayUse": "If you're researching a project on early web design or simply feeling nostalgic, you might spend an hour browsing Archive95, stumbling upon forgotten Geocities pages or defunct software company sites from the 90s.",
+    "imageIdea": "pixelated 90s computer screen",
+    "websiteLink": "https://archive95.net/",
+    "type": "hidden-gem",
+    "dateAdded": "2026-12-03",
+    "signals": {
+      "checkedAt": "2026-12-03"
+    }
   }
 ]

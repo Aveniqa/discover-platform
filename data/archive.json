@@ -48276,5 +48276,89 @@
       "checkedAt": "2026-10-28"
     },
     "archivedAt": "2026-11-30"
+  },
+  {
+    "id": 791,
+    "slug": "text-to-diagrams",
+    "name": "Text-to-Diagrams",
+    "seoTitle": "Text-to-Diagrams — Generate diagrams from text",
+    "whatItDoes": "Text-to-Diagrams is a web-based tool that allows you to generate various types of diagrams, including flowcharts, sequence diagrams, and state diagrams, simply by writing plain text descriptions. It leverages Mermaid syntax, a popular markdown-like scripting language for generating diagrams. This tool is perfect for developers, technical writers, or anyone who needs to quickly visualize processes or systems without wrestling with complex graphical interfaces. You can easily embed these diagrams into markdown documents or share them directly.",
+    "category": "Developer",
+    "whyItIsUseful": "This tool is a hidden gem for anyone who finds graphical diagramming tools cumbersome. The power lies in its simplicity and speed; you can iterate on a diagram's logic and structure just by editing text, which is far more efficient for complex systems. Unlike visual editors where you might spend time aligning boxes and arrows, Text-to-Diagrams lets you focus solely on the logical flow. Developers appreciate its integration with markdown and its ability to version control diagram changes alongside code. It's ideal for technical documentation, API documentation, or even quick brainstorming sessions where visualizing a process is key.",
+    "imageIdea": "open book with flowing arrows",
+    "websiteLink": "https://text-to-diagrams.com/",
+    "type": "hidden-gem",
+    "dateAdded": "2026-05-14",
+    "screenshotUrl": "/screenshots/text-to-diagrams.webp",
+    "everydayUse": "You're planning your next group trip and need to outline the different steps involved, from booking flights to confirming accommodations. You also might use it to map out the steps for a complex coding task you're handing off to a colleague before going on vacation.",
+    "signals": {
+      "checkedAt": "2026-11-27"
+    },
+    "archivedAt": "2026-12-03"
+  },
+  {
+    "id": 792,
+    "slug": "wikipedia-xp-desktop",
+    "name": "Explore Wikipedia Like a Windows XP Desktop",
+    "seoTitle": "Wikipedia Explorer XP — Browse Wikipedia Like XP",
+    "whatItDoes": "This is a nostalgic and interactive way to explore Wikipedia content, mimicking the visual interface and navigation style of a Windows XP desktop environment. Instead of a standard web page, articles are presented as windows on a desktop, with a taskbar, start menu, and folders for organization. It's built by Sam Smith. The primary goal is to offer a playful and unique browsing experience for Wikipedia's vast knowledge base, making information discovery feel like a trip back in time.",
+    "category": "Reference",
+    "whyItIsUseful": "This tool is a delightful departure from the sterile, modern interfaces of typical web browsing. It appeals to those who appreciate retro aesthetics and find joy in familiar, yet reimagined, digital experiences. Its usefulness lies not in speed or efficiency for research, but in its ability to make learning and exploration more engaging and memorable, especially for users who grew up with Windows XP. Power users might use it for light-hearted exploration or as a conversation starter, while casual users will enjoy the novel way to access information they might already know.",
+    "imageIdea": "computer desktop with windows open",
+    "websiteLink": "https://explorer.samismith.com/",
+    "type": "hidden-gem",
+    "dateAdded": "2026-05-15",
+    "screenshotUrl": "/screenshots/wikipedia-xp-desktop.webp",
+    "everydayUse": "When you're trying to recall a forgotten detail from a past vacation while planning your next group trip, or when you need to quickly find information for a hand-off before annual leave. It's also useful for revisiting those interesting Wikipedia tabs you swore you'd read later.",
+    "signals": {
+      "checkedAt": "2026-11-27"
+    },
+    "archivedAt": "2026-12-03"
+  },
+  {
+    "id": 850,
+    "slug": "calibre-ebook-manager",
+    "toolName": "Calibre",
+    "seoTitle": "Calibre — E-book management software",
+    "whatItDoes": "Calibre is a free and open-source e-book management application. It allows users to organize, convert, and manage their e-book collection across various devices and formats. You can use it to edit metadata, convert between formats like EPUB, MOBI, and PDF, and even download news from the web to read on your e-reader. Calibre is entirely free to use, with a vibrant community contributing to its ongoing development. It stands out for its comprehensive format conversion capabilities and its ability to handle very large libraries efficiently.",
+    "category": "Reference",
+    "whyItIsUseful": "For anyone who owns multiple e-readers or collects digital books, Calibre is an indispensable tool. It bridges the gap between different e-book formats, ensuring you can read your books on any device without hassle. Its metadata editing features allow for perfect library organization, making searching and browsing a pleasure. The news download feature is a unique bonus, transforming online articles into e-book format for comfortable reading. It saves users from the frustration of incompatible file types and the limitations of device-specific ecosystems, making it a cornerstone for digital book enthusiasts.",
+    "imageIdea": "digital library bookshelf organized",
+    "websiteLink": "https://calibre-ebook.com/",
+    "type": "tool",
+    "dateAdded": "2026-05-17",
+    "screenshotUrl": "/screenshots/calibre-ebook-manager.webp",
+    "everydayUse": "You have a stack of articles saved for a quiet Sunday afternoon but want to read them on your e-reader. When planning a group trip and needing to share a collection of travel guides, you can easily consolidate them. Before heading out for a week of vacation, you convert those saved articles into a format compatible with your e-reader.",
+    "signals": {
+      "checkedAt": "2026-10-28"
+    },
+    "archivedAt": "2026-12-03"
+  },
+  {
+    "id": 851,
+    "slug": "deepseek-reasonix",
+    "toolName": "DeepSeek-Reasonix",
+    "seoTitle": "DeepSeek-Reasonix — AI coding agent terminal",
+    "whatItDoes": "DeepSeek-Reasonix is a cutting-edge AI coding agent designed to operate directly within your terminal. It leverages the power of DeepSeek models, engineered for exceptional stability through prefix-cache management, allowing you to leave it running continuously. This tool excels at understanding and generating code, assisting developers in tasks like code completion, debugging suggestions, and even generating boilerplate code, significantly speeding up the development cycle. It's a free, open-source project available on GitHub, empowering individual developers and teams to integrate advanced AI into their command-line workflows.",
+    "category": "Developer",
+    "whyItIsUseful": "For developers who live in their terminals, DeepSeek-Reasonix offers a powerful, always-on AI assistant. Its core strength lies in its ability to maintain context over long coding sessions, a common pain point with other AI tools. This persistent state allows it to offer more relevant and nuanced suggestions as you work. It's particularly useful for complex projects where understanding the broader codebase is crucial. The seamless integration into the terminal environment means no context switching, saving valuable time and mental energy. Users can expect a significant boost in coding speed and code quality, as the agent can help identify potential errors or suggest more efficient implementations. Its open-source nature also fosters community contributions and rapid evolution, making it a compelling tool for any modern development stack.",
+    "imageIdea": "terminal screen with glowing code",
+    "websiteLink": "https://github.com/esengine/DeepSeek-Reasonix",
+    "type": "tool",
+    "dateAdded": "2026-05-18",
+    "screenshotUrl": "/screenshots/deepseek-reasonix.webp",
+    "everydayUse": "You're trying to quickly add a small feature to a personal project before heading out and need to remember how a specific function works. Or perhaps you're stuck on a tricky bug late at night and want a fresh perspective on what might be going wrong.",
+    "signals": {
+      "checkedAt": "2026-10-28",
+      "github": {
+        "repo": "esengine/DeepSeek-Reasonix",
+        "stars": 35990,
+        "forks": 2491,
+        "archived": false,
+        "pushedAt": "2026-10-28",
+        "license": "MIT"
+      }
+    },
+    "archivedAt": "2026-12-03"
   }
 ]

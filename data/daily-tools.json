@@ -1,49 +1,5 @@
 [
   {
-    "id": 850,
-    "slug": "calibre-ebook-manager",
-    "toolName": "Calibre",
-    "seoTitle": "Calibre — E-book management software",
-    "whatItDoes": "Calibre is a free and open-source e-book management application. It allows users to organize, convert, and manage their e-book collection across various devices and formats. You can use it to edit metadata, convert between formats like EPUB, MOBI, and PDF, and even download news from the web to read on your e-reader. Calibre is entirely free to use, with a vibrant community contributing to its ongoing development. It stands out for its comprehensive format conversion capabilities and its ability to handle very large libraries efficiently.",
-    "category": "Reference",
-    "whyItIsUseful": "For anyone who owns multiple e-readers or collects digital books, Calibre is an indispensable tool. It bridges the gap between different e-book formats, ensuring you can read your books on any device without hassle. Its metadata editing features allow for perfect library organization, making searching and browsing a pleasure. The news download feature is a unique bonus, transforming online articles into e-book format for comfortable reading. It saves users from the frustration of incompatible file types and the limitations of device-specific ecosystems, making it a cornerstone for digital book enthusiasts.",
-    "imageIdea": "digital library bookshelf organized",
-    "websiteLink": "https://calibre-ebook.com/",
-    "type": "tool",
-    "dateAdded": "2026-05-17",
-    "screenshotUrl": "/screenshots/calibre-ebook-manager.webp",
-    "everydayUse": "You have a stack of articles saved for a quiet Sunday afternoon but want to read them on your e-reader. When planning a group trip and needing to share a collection of travel guides, you can easily consolidate them. Before heading out for a week of vacation, you convert those saved articles into a format compatible with your e-reader.",
-    "signals": {
-      "checkedAt": "2026-10-28"
-    }
-  },
-  {
-    "id": 851,
-    "slug": "deepseek-reasonix",
-    "toolName": "DeepSeek-Reasonix",
-    "seoTitle": "DeepSeek-Reasonix — AI coding agent terminal",
-    "whatItDoes": "DeepSeek-Reasonix is a cutting-edge AI coding agent designed to operate directly within your terminal. It leverages the power of DeepSeek models, engineered for exceptional stability through prefix-cache management, allowing you to leave it running continuously. This tool excels at understanding and generating code, assisting developers in tasks like code completion, debugging suggestions, and even generating boilerplate code, significantly speeding up the development cycle. It's a free, open-source project available on GitHub, empowering individual developers and teams to integrate advanced AI into their command-line workflows.",
-    "category": "Developer",
-    "whyItIsUseful": "For developers who live in their terminals, DeepSeek-Reasonix offers a powerful, always-on AI assistant. Its core strength lies in its ability to maintain context over long coding sessions, a common pain point with other AI tools. This persistent state allows it to offer more relevant and nuanced suggestions as you work. It's particularly useful for complex projects where understanding the broader codebase is crucial. The seamless integration into the terminal environment means no context switching, saving valuable time and mental energy. Users can expect a significant boost in coding speed and code quality, as the agent can help identify potential errors or suggest more efficient implementations. Its open-source nature also fosters community contributions and rapid evolution, making it a compelling tool for any modern development stack.",
-    "imageIdea": "terminal screen with glowing code",
-    "websiteLink": "https://github.com/esengine/DeepSeek-Reasonix",
-    "type": "tool",
-    "dateAdded": "2026-05-18",
-    "screenshotUrl": "/screenshots/deepseek-reasonix.webp",
-    "everydayUse": "You're trying to quickly add a small feature to a personal project before heading out and need to remember how a specific function works. Or perhaps you're stuck on a tricky bug late at night and want a fresh perspective on what might be going wrong.",
-    "signals": {
-      "checkedAt": "2026-10-28",
-      "github": {
-        "repo": "esengine/DeepSeek-Reasonix",
-        "stars": 35990,
-        "forks": 2491,
-        "archived": false,
-        "pushedAt": "2026-10-28",
-        "license": "MIT"
-      }
-    }
-  },
-  {
     "id": 852,
     "slug": "daily-tool-trello",
     "toolName": "Trello",
@@ -8564,5 +8520,53 @@
       "checkedAt": "2026-11-30"
     },
     "screenshotUrl": "/screenshots/monarch-money-personal-finance.webp"
+  },
+  {
+    "id": 1291,
+    "slug": "phonebox",
+    "toolName": "phonebox",
+    "seoTitle": "phonebox — Turn old phone into PC control",
+    "whatItDoes": "Phonebox transforms an old Android phone into a powerful, customizable touch control panel for your Windows, Linux, or macOS computer. It offers over 124 widgets and 30 templates for managing system statistics, AI coding tools, media playback, and automation tasks. This free, open-source tool is perfect for creating a dedicated command center that reduces the need to constantly switch between applications or use your mouse and keyboard for repetitive actions.",
+    "category": "Developer",
+    "whyItIsUseful": "Phonebox offers a unique way to repurpose old hardware, giving it a new lease on life as a highly functional extension of your desktop. Its extensive widget library covers everything from system monitoring to media controls, and the ability to create custom templates means you can tailor it precisely to your workflow. This tool is particularly valuable for developers, content creators, and anyone who performs a consistent set of actions repeatedly, as it streamlines these tasks significantly. The multi-language support further enhances its accessibility for a global user base.",
+    "everydayUse": "Imagine your old Android tablet sitting on your desk, displaying your code's compile status and offering one-tap access to frequently used commands. You could also use it to control your music playback while you're working, or manage smart home devices directly from your workstation, keeping your main screen clear and focused.",
+    "imageIdea": "old android phone desk control panel",
+    "websiteLink": "https://github.com/ersinkoc/phonebox",
+    "type": "tool",
+    "dateAdded": "2026-12-03",
+    "signals": {
+      "checkedAt": "2026-12-03",
+      "github": {
+        "repo": "ersinkoc/phonebox",
+        "stars": 11068,
+        "forks": 1108,
+        "archived": false,
+        "pushedAt": "2026-12-03",
+        "license": "MIT"
+      },
+      "video": {
+        "id": "TjpO_xb4-00",
+        "title": "PhoneBox Tutorial: Turn an Old Android Phone into a Desk Panel, Step by Step (Linux, free)",
+        "channel": "Tech On Cue",
+        "durationSec": 449
+      }
+    }
+  },
+  {
+    "id": 1292,
+    "slug": "wanaka-studio",
+    "toolName": "Wanaka Studio",
+    "seoTitle": "Wanaka Studio — AI 3D game engine",
+    "whatItDoes": "Wanaka Studio is the first all-in-one, AI-native game engine designed to let you create and publish 3D games without writing a single line of code. Its AI agent builds AAA-style 3D games based on your descriptions, which you can then directly edit in a synchronized visual editor. The engine handles complex tasks like auto-rigging, multiplayer functionality, and one-click publishing, offering a streamlined and accessible path to game development. Pricing is not explicitly stated but typically platforms like this offer free tiers with paid upgrades for advanced features.",
+    "category": "Entertainment",
+    "whyItIsUseful": "For aspiring game developers or hobbyists, Wanaka Studio democratizes game creation by removing the steep learning curve associated with traditional coding and complex engines. Its AI-powered generation significantly accelerates the initial development process, allowing users to focus on creative design and gameplay mechanics. Features like auto-rigging and one-click publishing address common pain points, while the visual editor ensures intuitive control. This makes it incredibly efficient for quickly prototyping game ideas or even developing full playable experiences for sharing with friends.",
+    "everydayUse": "You have a quirky idea for a simple 3D game and want to bring it to life this weekend. You describe the core concept, characters, and environment to Wanaka Studio, and within minutes, a playable prototype appears, which you can then tweak with its visual editor before sharing a link with friends to try out.",
+    "imageIdea": "ai game engine 3d character",
+    "websiteLink": "https://wanakastudio.com/",
+    "type": "tool",
+    "dateAdded": "2026-12-03",
+    "signals": {
+      "checkedAt": "2026-12-03"
+    }
   }
 ]
