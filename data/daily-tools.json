@@ -1,53 +1,5 @@
 [
   {
-    "id": 852,
-    "slug": "daily-tool-trello",
-    "toolName": "Trello",
-    "seoTitle": "Trello — project management boards",
-    "whatItDoes": "Trello is a visual collaboration tool that uses a board, list, and card system to help individuals and teams organize projects and tasks. Users can create boards for different projects, set up lists to represent stages of a workflow (e.g., To Do, Doing, Done), and create cards for individual tasks. These cards can hold details like descriptions, checklists, due dates, attachments, and comments. Trello offers a generous free tier, making it accessible for personal use and small teams, with paid plans for advanced features and larger organizations. It's particularly effective for managing workflows that benefit from a clear, visual representation.",
-    "category": "Productivity",
-    "whyItIsUseful": "Trello's intuitive visual interface makes project management incredibly accessible and engaging. Its drag-and-drop functionality allows for effortless task management and workflow adjustments, making it easy to see at a glance where every project stands. This visual clarity is a significant advantage for teams trying to coordinate efforts and for individuals looking to keep track of personal goals. Integrations with numerous other popular productivity tools, like Google Drive, Slack, and Calendar, further streamline workflows. Trello is exceptionally useful for anyone who benefits from seeing their tasks laid out clearly, from managing a complex event, to tracking a content calendar, or simply organizing household chores. It transforms daunting projects into manageable steps.",
-    "imageIdea": "kanban board with colorful cards",
-    "websiteLink": "https://trello.com/",
-    "type": "tool",
-    "dateAdded": "2026-05-18",
-    "screenshotUrl": "/screenshots/daily-tool-trello.webp",
-    "everydayUse": "You might use Trello to track progress on your personal finance goals or plan a complex group vacation. It's also helpful for managing tasks for a hobby project or remembering articles you want to read later.",
-    "signals": {
-      "checkedAt": "2026-10-28",
-      "video": {
-        "id": "xky48zyL9iA",
-        "title": "Getting Started With Trello (Demo)",
-        "channel": "Trello",
-        "durationSec": 296
-      }
-    }
-  },
-  {
-    "id": 853,
-    "slug": "vlc-media-player",
-    "toolName": "VLC Media Player",
-    "seoTitle": "VLC Media Player — play any media",
-    "whatItDoes": "VLC Media Player is a free and open-source, cross-platform multimedia player that plays most multimedia files as well as DVDs, Audio CDs, VCDs, and various streaming protocols. Its primary advantage is its remarkable codec support, meaning it can play virtually any audio or video file format without requiring additional downloads or plugins. VLC is available for Windows, macOS, Linux, Android, and iOS, making it a universal solution for media playback across devices. It's completely free to use with no ads or user tracking.",
-    "category": "Entertainment",
-    "whyItIsUseful": "In a world saturated with countless media file formats, VLC Media Player stands out as the ultimate 'it just works' solution. Its unparalleled ability to play almost any audio or video file out-of-the-box eliminates the frustration of encountering incompatible formats. This means you can stop searching for specific codecs or converters and simply enjoy your content. For anyone who downloads videos, streams from various sources, or works with diverse media types, VLC is an essential tool that saves time and hassle. Its cross-platform availability ensures a consistent experience whether you're on your desktop, laptop, or mobile device. As a free, ad-free, and privacy-respecting application, it's a no-brainer for anyone who consumes digital media.",
-    "imageIdea": "media player interface with play button",
-    "websiteLink": "https://www.videolan.org/vlc/",
-    "type": "tool",
-    "dateAdded": "2026-05-18",
-    "screenshotUrl": "/screenshots/vlc-media-player.webp",
-    "everydayUse": "You're on a Sunday budget and want to rewatch that old concert DVD. When planning a group trip, you need to quickly play a video someone sent to confirm a detail. Before annual leave, you hand off a presentation file knowing your colleague can play it.",
-    "signals": {
-      "checkedAt": "2026-10-28",
-      "video": {
-        "id": "nVeFQ5MHLOs",
-        "title": "Windows 10 11 Must have software VLC media player for audio and video playback",
-        "channel": "Windows, computers and Technology",
-        "durationSec": 190
-      }
-    }
-  },
-  {
     "id": 854,
     "slug": "cyberduck-ftp-sftp-client",
     "toolName": "Cyberduck",
@@ -8567,6 +8519,47 @@
     "dateAdded": "2026-12-03",
     "signals": {
       "checkedAt": "2026-12-03"
+    }
+  },
+  {
+    "id": 1293,
+    "slug": "hi-creator",
+    "toolName": "hiCreator",
+    "seoTitle": "hiCreator — AI Influencer Campaign Generator",
+    "whatItDoes": "hiCreator is an AI-powered agent designed to streamline influencer marketing campaigns. It automates the process by taking a product link and generating a fully signed influencer campaign, eliminating the manual effort of searching creator databases, filtering lists, and chasing individual replies. This tool is ideal for founders, brand teams, and agencies looking to efficiently scale their influencer outreach and collaborations. Its primary function is to identify relevant influencers, manage outreach, and facilitate campaign agreements, all driven by AI.",
+    "category": "Social",
+    "whyItIsUseful": "For businesses aiming to leverage influencer marketing without the significant time investment, hiCreator offers a revolutionary approach. Instead of spending hours sifting through profiles and sending personalized messages, founders can simply provide a product link and let the AI handle the heavy lifting. This means faster campaign launches, potentially broader reach through AI-identified micro-influencers, and a more data-driven selection process. It's particularly valuable for agile startups and marketing teams with limited resources who need to maximize their impact. Users report that it significantly reduces the operational overhead associated with influencer management, allowing them to focus on strategy and creative content.",
+    "everydayUse": "When launching a new product, you can use hiCreator to instantly find influencers who align with your brand. It’s also perfect for planning a seasonal promotion by quickly generating a diverse campaign to boost visibility across multiple social platforms, saving valuable time in outreach.",
+    "imageIdea": "AI agent influencer marketing campaign",
+    "websiteLink": "https://www.producthunt.com/r/FHFSWDXZV7XNBF",
+    "type": "tool",
+    "dateAdded": "2026-12-04",
+    "signals": {
+      "checkedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": 1294,
+    "slug": "linger",
+    "toolName": "linger",
+    "seoTitle": "linger — Local Personal AI Agent",
+    "whatItDoes": "Linger is an open-source personal AI agent designed to run entirely on your local PC, aiming to democratize access to powerful AI capabilities without relying on cloud services. It utilizes efficient model-hardware co-design to bring Claude-class AI performance to everyday computers. This ensures your data remains private while providing advanced AI assistance. Linger operates on consumer Macs and PCs, offering a decentralized alternative to mainstream AI platforms, and is available for free under an open-source license.",
+    "category": "Productivity",
+    "whyItIsUseful": "In an era where AI is increasingly integrated into daily tasks, Linger offers a compelling solution for privacy-conscious users and those seeking to avoid vendor lock-in. By running locally, it guarantees that your personal data and conversations are not uploaded to third-party servers, providing a secure and trustworthy AI companion. Its ability to perform at a high level, comparable to leading cloud-based models, on standard hardware is a significant technical achievement. This empowers individuals to leverage advanced AI for tasks like writing, coding assistance, research, and creative exploration without incurring ongoing subscription fees or compromising on data security. Enthusiastic users highlight its potential for offline AI use and its contribution to a more open AI ecosystem.",
+    "everydayUse": "You can use Linger to draft an email without ever sending your sensitive thoughts to the cloud. It's also ideal for brainstorming creative ideas for a personal project or getting help with complex coding problems in a secure, offline environment.",
+    "imageIdea": "personal AI agent laptop",
+    "websiteLink": "https://github.com/simplexai-labs/linger",
+    "type": "tool",
+    "dateAdded": "2026-12-04",
+    "signals": {
+      "checkedAt": "2026-12-04",
+      "github": {
+        "repo": "simplexai-labs/linger",
+        "stars": 6095,
+        "forks": 550,
+        "archived": false,
+        "pushedAt": "2026-12-04"
+      }
     }
   }
 ]

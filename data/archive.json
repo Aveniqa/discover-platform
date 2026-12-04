@@ -48360,5 +48360,100 @@
       }
     },
     "archivedAt": "2026-12-03"
+  },
+  {
+    "id": 794,
+    "slug": "simple-markdown-editor",
+    "name": "Simple Markdown Editor",
+    "seoTitle": "Simple Markdown Editor — Clean Writing",
+    "whatItDoes": "This is a minimalist, distraction-free web-based editor designed for writing in Markdown. It offers a clean interface with a live preview pane that updates as you type, allowing for seamless composition of Markdown documents. The tool focuses on core Markdown functionality, providing a straightforward writing experience without unnecessary bells and whistles. It's ideal for bloggers, technical writers, or anyone who prefers the simplicity and efficiency of Markdown for content creation.",
+    "category": "Writing",
+    "whyItIsUseful": "In an era of feature-rich but often bloated writing applications, this simple Markdown editor stands out for its elegance and focus. It solves the problem of complex interfaces that can hinder creative flow. Its underrated aspect is its sheer simplicity, which allows users to concentrate solely on their content. Power users appreciate the speed and directness for quick note-taking or drafting, while new users find it an accessible entry point to Markdown. The live preview is particularly useful for immediate visual feedback.",
+    "imageIdea": "feather quill pen on paper",
+    "websiteLink": "https://simple-markdown.com/",
+    "type": "hidden-gem",
+    "dateAdded": "2026-05-15",
+    "everydayUse": "You might use it to jot down notes for your weekly budget meeting, or quickly draft an email explaining a project handover before vacation. It's also handy for organizing those articles you've bookmarked to read later.",
+    "signals": {
+      "checkedAt": "2026-11-27"
+    },
+    "archivedAt": "2026-12-04"
+  },
+  {
+    "id": 797,
+    "slug": "whichllm",
+    "name": "WhichLLM",
+    "seoTitle": "WhichLLM — Find Best Local LLM",
+    "whatItDoes": "This tool helps you identify the most suitable local Large Language Model (LLM) for your specific hardware, prioritizing performance and benchmark-driven results. It provides a ranked list of LLMs, allowing users to make informed decisions about which model to download and run on their own machines. This is particularly useful for individuals or organizations looking to leverage powerful AI without relying on cloud-based services or facing unknown performance characteristics. For example, a developer wanting to experiment with a locally hosted chatbot could use this to quickly find an LLM that will run smoothly on their gaming PC.",
+    "category": "Developer",
+    "whyItIsUseful": "In the rapidly evolving landscape of local LLMs, discerning the best option for your hardware can be a daunting task. WhichLLM cuts through the noise by providing objective, benchmark-based rankings, removing the guesswork involved in model selection. It's a valuable resource for anyone who wants to run LLMs offline, whether for privacy, cost savings, or to avoid internet dependency. Power users appreciate its focus on raw performance data, allowing them to optimize their hardware for specific AI tasks. For instance, someone with a high-end GPU can easily see which LLMs will offer the fastest inference speeds. This tool is a must-have for those serious about deploying or experimenting with local AI.",
+    "imageIdea": "computer monitor displaying benchmark graphs",
+    "websiteLink": "https://github.com/Andyyyy64/whichllm",
+    "type": "hidden-gem",
+    "dateAdded": "2026-05-16",
+    "screenshotUrl": "/screenshots/whichllm.webp",
+    "everydayUse": "You're trying to build a custom chatbot for your small business and need to run it locally without breaking the bank on cloud services. When you're planning that weekend coding project to automate some repetitive tasks, but your old laptop can't handle the latest AI models. You're preparing to hand off ongoing development work to a colleague before taking some much-needed time off.",
+    "signals": {
+      "checkedAt": "2026-11-27",
+      "github": {
+        "repo": "Andyyyy64/whichllm",
+        "stars": 6881,
+        "forks": 380,
+        "archived": false,
+        "pushedAt": "2026-11-19",
+        "license": "MIT"
+      }
+    },
+    "archivedAt": "2026-12-04"
+  },
+  {
+    "id": 852,
+    "slug": "daily-tool-trello",
+    "toolName": "Trello",
+    "seoTitle": "Trello — project management boards",
+    "whatItDoes": "Trello is a visual collaboration tool that uses a board, list, and card system to help individuals and teams organize projects and tasks. Users can create boards for different projects, set up lists to represent stages of a workflow (e.g., To Do, Doing, Done), and create cards for individual tasks. These cards can hold details like descriptions, checklists, due dates, attachments, and comments. Trello offers a generous free tier, making it accessible for personal use and small teams, with paid plans for advanced features and larger organizations. It's particularly effective for managing workflows that benefit from a clear, visual representation.",
+    "category": "Productivity",
+    "whyItIsUseful": "Trello's intuitive visual interface makes project management incredibly accessible and engaging. Its drag-and-drop functionality allows for effortless task management and workflow adjustments, making it easy to see at a glance where every project stands. This visual clarity is a significant advantage for teams trying to coordinate efforts and for individuals looking to keep track of personal goals. Integrations with numerous other popular productivity tools, like Google Drive, Slack, and Calendar, further streamline workflows. Trello is exceptionally useful for anyone who benefits from seeing their tasks laid out clearly, from managing a complex event, to tracking a content calendar, or simply organizing household chores. It transforms daunting projects into manageable steps.",
+    "imageIdea": "kanban board with colorful cards",
+    "websiteLink": "https://trello.com/",
+    "type": "tool",
+    "dateAdded": "2026-05-18",
+    "screenshotUrl": "/screenshots/daily-tool-trello.webp",
+    "everydayUse": "You might use Trello to track progress on your personal finance goals or plan a complex group vacation. It's also helpful for managing tasks for a hobby project or remembering articles you want to read later.",
+    "signals": {
+      "checkedAt": "2026-10-28",
+      "video": {
+        "id": "xky48zyL9iA",
+        "title": "Getting Started With Trello (Demo)",
+        "channel": "Trello",
+        "durationSec": 296
+      }
+    },
+    "archivedAt": "2026-12-04"
+  },
+  {
+    "id": 853,
+    "slug": "vlc-media-player",
+    "toolName": "VLC Media Player",
+    "seoTitle": "VLC Media Player — play any media",
+    "whatItDoes": "VLC Media Player is a free and open-source, cross-platform multimedia player that plays most multimedia files as well as DVDs, Audio CDs, VCDs, and various streaming protocols. Its primary advantage is its remarkable codec support, meaning it can play virtually any audio or video file format without requiring additional downloads or plugins. VLC is available for Windows, macOS, Linux, Android, and iOS, making it a universal solution for media playback across devices. It's completely free to use with no ads or user tracking.",
+    "category": "Entertainment",
+    "whyItIsUseful": "In a world saturated with countless media file formats, VLC Media Player stands out as the ultimate 'it just works' solution. Its unparalleled ability to play almost any audio or video file out-of-the-box eliminates the frustration of encountering incompatible formats. This means you can stop searching for specific codecs or converters and simply enjoy your content. For anyone who downloads videos, streams from various sources, or works with diverse media types, VLC is an essential tool that saves time and hassle. Its cross-platform availability ensures a consistent experience whether you're on your desktop, laptop, or mobile device. As a free, ad-free, and privacy-respecting application, it's a no-brainer for anyone who consumes digital media.",
+    "imageIdea": "media player interface with play button",
+    "websiteLink": "https://www.videolan.org/vlc/",
+    "type": "tool",
+    "dateAdded": "2026-05-18",
+    "screenshotUrl": "/screenshots/vlc-media-player.webp",
+    "everydayUse": "You're on a Sunday budget and want to rewatch that old concert DVD. When planning a group trip, you need to quickly play a video someone sent to confirm a detail. Before annual leave, you hand off a presentation file knowing your colleague can play it.",
+    "signals": {
+      "checkedAt": "2026-10-28",
+      "video": {
+        "id": "nVeFQ5MHLOs",
+        "title": "Windows 10 11 Must have software VLC media player for audio and video playback",
+        "channel": "Windows, computers and Technology",
+        "durationSec": 190
+      }
+    },
+    "archivedAt": "2026-12-04"
   }
 ]

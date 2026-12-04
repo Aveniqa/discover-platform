@@ -1,48 +1,5 @@
 [
   {
-    "id": 794,
-    "slug": "simple-markdown-editor",
-    "name": "Simple Markdown Editor",
-    "seoTitle": "Simple Markdown Editor — Clean Writing",
-    "whatItDoes": "This is a minimalist, distraction-free web-based editor designed for writing in Markdown. It offers a clean interface with a live preview pane that updates as you type, allowing for seamless composition of Markdown documents. The tool focuses on core Markdown functionality, providing a straightforward writing experience without unnecessary bells and whistles. It's ideal for bloggers, technical writers, or anyone who prefers the simplicity and efficiency of Markdown for content creation.",
-    "category": "Writing",
-    "whyItIsUseful": "In an era of feature-rich but often bloated writing applications, this simple Markdown editor stands out for its elegance and focus. It solves the problem of complex interfaces that can hinder creative flow. Its underrated aspect is its sheer simplicity, which allows users to concentrate solely on their content. Power users appreciate the speed and directness for quick note-taking or drafting, while new users find it an accessible entry point to Markdown. The live preview is particularly useful for immediate visual feedback.",
-    "imageIdea": "feather quill pen on paper",
-    "websiteLink": "https://simple-markdown.com/",
-    "type": "hidden-gem",
-    "dateAdded": "2026-05-15",
-    "everydayUse": "You might use it to jot down notes for your weekly budget meeting, or quickly draft an email explaining a project handover before vacation. It's also handy for organizing those articles you've bookmarked to read later.",
-    "signals": {
-      "checkedAt": "2026-11-27"
-    }
-  },
-  {
-    "id": 797,
-    "slug": "whichllm",
-    "name": "WhichLLM",
-    "seoTitle": "WhichLLM — Find Best Local LLM",
-    "whatItDoes": "This tool helps you identify the most suitable local Large Language Model (LLM) for your specific hardware, prioritizing performance and benchmark-driven results. It provides a ranked list of LLMs, allowing users to make informed decisions about which model to download and run on their own machines. This is particularly useful for individuals or organizations looking to leverage powerful AI without relying on cloud-based services or facing unknown performance characteristics. For example, a developer wanting to experiment with a locally hosted chatbot could use this to quickly find an LLM that will run smoothly on their gaming PC.",
-    "category": "Developer",
-    "whyItIsUseful": "In the rapidly evolving landscape of local LLMs, discerning the best option for your hardware can be a daunting task. WhichLLM cuts through the noise by providing objective, benchmark-based rankings, removing the guesswork involved in model selection. It's a valuable resource for anyone who wants to run LLMs offline, whether for privacy, cost savings, or to avoid internet dependency. Power users appreciate its focus on raw performance data, allowing them to optimize their hardware for specific AI tasks. For instance, someone with a high-end GPU can easily see which LLMs will offer the fastest inference speeds. This tool is a must-have for those serious about deploying or experimenting with local AI.",
-    "imageIdea": "computer monitor displaying benchmark graphs",
-    "websiteLink": "https://github.com/Andyyyy64/whichllm",
-    "type": "hidden-gem",
-    "dateAdded": "2026-05-16",
-    "screenshotUrl": "/screenshots/whichllm.webp",
-    "everydayUse": "You're trying to build a custom chatbot for your small business and need to run it locally without breaking the bank on cloud services. When you're planning that weekend coding project to automate some repetitive tasks, but your old laptop can't handle the latest AI models. You're preparing to hand off ongoing development work to a colleague before taking some much-needed time off.",
-    "signals": {
-      "checkedAt": "2026-11-27",
-      "github": {
-        "repo": "Andyyyy64/whichllm",
-        "stars": 6881,
-        "forks": 380,
-        "archived": false,
-        "pushedAt": "2026-11-19",
-        "license": "MIT"
-      }
-    }
-  },
-  {
     "id": 798,
     "slug": "pixel-10-exploit-chain",
     "name": "Pixel 10 0-Click Exploit Chain",
@@ -1120,7 +1077,7 @@
     "screenshotUrl": "/screenshots/chemical-bonds-relativity-heavy-elements.webp",
     "everydayUse": "You're trying to understand why mercury is liquid at room temperature, or why gold is so inert. When you're curious about the unusual properties of elements that seem to defy simpler chemical rules, this information helps explain it.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-04"
     }
   },
   {
@@ -1137,7 +1094,7 @@
     "dateAdded": "2026-07-11",
     "everydayUse": "You're trying to find that one article about sustainable gardening you bookmarked months ago, but can't recall the exact title. Or perhaps you're planning a family vacation and need to quickly find information on accessible activities for everyone.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-04"
     }
   },
   {
@@ -1155,7 +1112,7 @@
     "screenshotUrl": "/screenshots/ant-js-runtime.webp",
     "everydayUse": "You might use Ant when you need to quickly process a large batch of data for your personal finance tracker before payday. It's also useful for automating the organization of photos from your last vacation before you share them with friends.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-04"
     }
   },
   {
@@ -1173,7 +1130,7 @@
     "screenshotUrl": "/screenshots/mesh-llm-distributed-ai.webp",
     "everydayUse": "When you need to quickly generate summaries for a stack of articles you saved for later, or when you're trying to break down a complex project proposal with colleagues before a big meeting. You might also use it to process a large dataset for a personal research project without bogging down your main computer.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-04"
     }
   },
   {
@@ -1191,7 +1148,7 @@
     "screenshotUrl": "/screenshots/writer-zen.webp",
     "everydayUse": "You're staring at a blank screen trying to draft that blog post for your side hustle before your vacation starts. You need to quickly find relevant keywords for your company's new product launch. You're trying to turn those dozens of saved articles into a cohesive summary for your book club.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-04"
     }
   },
   {
@@ -1209,7 +1166,7 @@
     "screenshotUrl": "/screenshots/script-editor.webp",
     "everydayUse": "You might use Script Editor to add a vintage feel to a personal journal entry about your weekend plans. It's also great for creating a fun, old-school welcome message for a shared family recipe collection.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-04"
     }
   },
   {
@@ -1227,7 +1184,7 @@
     "screenshotUrl": "/screenshots/deepstash.webp",
     "everydayUse": "You're trying to remember that great article you saved about starting a side hustle, or the perfect recipe you saw for a dinner party. When you're planning a vacation and need to pull together all those travel tips you've collected, Deepstash helps you find them instantly.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-04"
     }
   },
   {
@@ -1245,7 +1202,7 @@
     "screenshotUrl": "/screenshots/super-dario.webp",
     "everydayUse": "You're jotting down ideas for a blog post while waiting in line. You need to quickly capture a recipe someone shared during a casual conversation. You want to remember the key points from an article you bookmarked to read later.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-04"
     }
   },
   {
@@ -1263,7 +1220,7 @@
     "screenshotUrl": "/screenshots/git-history-command.webp",
     "everydayUse": "You're trying to remember why a specific change was made a few months ago, or perhaps you need to figure out which branch introduced a bug before handing off work for annual leave. It's also useful when you're reviewing a colleague's pull request and want to see the context of their recent commits.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-04"
     }
   },
   {
@@ -1281,7 +1238,7 @@
     "screenshotUrl": "/screenshots/quantified-self-project.webp",
     "everydayUse": "You might use it to track how much sleep you're getting before a big work week, or to see if your new exercise routine is actually making a difference in your energy levels. It could help you understand patterns in your mood based on diet and activity.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-04"
     }
   },
   {
@@ -1298,7 +1255,7 @@
     "dateAdded": "2026-07-14",
     "everydayUse": "You might use this after a family dinner where you felt unusually unwell, or when planning a potluck where you need to be mindful of specific ingredients. It's also helpful when you're trying to pinpoint why you feel sluggish after eating out with friends.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-04"
     }
   },
   {
@@ -1316,13 +1273,13 @@
     "screenshotUrl": "/screenshots/juggler-ai.webp",
     "everydayUse": "You're stuck on a tricky bug late on a Friday and want to quickly brainstorm potential solutions with an AI without switching contexts. Later, you're planning a weekend project and want to explore different approaches to a common coding problem.",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-04",
       "github": {
         "repo": "juggler-ai/juggler",
-        "stars": 809,
-        "forks": 55,
+        "stars": 881,
+        "forks": 59,
         "archived": false,
-        "pushedAt": "2026-10-28",
+        "pushedAt": "2026-12-04",
         "license": "AGPL-3.0"
       }
     }
@@ -1342,7 +1299,7 @@
     "screenshotUrl": "/screenshots/jurassic-park-computers.webp",
     "everydayUse": "You're planning a retro-themed movie night and want to impress friends with trivia about the computers in Jurassic Park. You're browsing old tech forums and stumble upon this as you recall the iconic scene with the blinking amber text. You're researching the history of early computer graphics and want to see how they were depicted in popular culture.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-04"
     }
   },
   {
@@ -1360,7 +1317,7 @@
     "screenshotUrl": "/screenshots/vancouver-pd-quick-escape.webp",
     "everydayUse": "You might use this if you're researching sensitive topics during a lunch break at work, or if you're quickly looking up information while a partner is nearby. It offers a way to maintain privacy when browsing potentially vulnerable situations.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-04"
     }
   },
   {
@@ -1378,7 +1335,7 @@
     "screenshotUrl": "/screenshots/archaeology-data-service.webp",
     "everydayUse": "You might use it to research local history for a community project or to find details about a historic site you're planning to visit. It's also a great resource if you're curious about the archaeology behind a particular place you've seen in the news.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-04"
     }
   },
   {
@@ -1395,7 +1352,7 @@
     "dateAdded": "2026-07-15",
     "everydayUse": "When you're looking for a specific aria for your choir's next performance but can't find it anywhere, you'll use this. Or perhaps you're teaching a music theory class and want to introduce students to a challenging, obscure piece for analysis.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-04"
     }
   },
   {
@@ -1413,7 +1370,7 @@
     "screenshotUrl": "/screenshots/firefox-in-webassembly.webp",
     "everydayUse": "You might use this to quickly check how a website behaves in a clean Firefox instance before a client hand-off. It's also a way to revisit those articles you saved for later without cluttering your main browsing session. You could even use it to manage a separate Firefox profile for a personal project.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-04"
     }
   },
   {
@@ -1431,11 +1388,11 @@
     "screenshotUrl": "/screenshots/clawk-coding-agents-vm.webp",
     "everydayUse": "You need to test a script from a stranger or run an untrusted code snippet without risking your own system. You're trying out a new library or framework and want to avoid cluttering your main development environment. You're collaborating on a project and need to ensure everyone is working with a consistent, clean setup.",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-04",
       "github": {
         "repo": "clawkwork/clawk",
-        "stars": 1035,
-        "forks": 41,
+        "stars": 1056,
+        "forks": 43,
         "archived": false,
         "pushedAt": "2026-08-13",
         "license": "Apache-2.0"
@@ -1457,7 +1414,7 @@
     "screenshotUrl": "/screenshots/inkling-open-weights-model.webp",
     "everydayUse": "You might use Inkling to help draft an email summarizing your team's project status for a hand-off before your annual leave. It could also assist in generating ideas for a blog post about those interesting articles you've bookmarked but haven't had time to read yet.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-04"
     }
   },
   {
@@ -1475,7 +1432,7 @@
     "screenshotUrl": "/screenshots/letter-boxd-community.webp",
     "everydayUse": "After a movie night with friends, you can add it to your digital diary and see what they thought. When planning a trip and looking for movie recommendations from your travel buddies, you might check their lists. You also use it to keep track of film suggestions you meant to watch later.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-04"
     }
   },
   {
@@ -7534,6 +7491,40 @@
     "dateAdded": "2026-12-03",
     "signals": {
       "checkedAt": "2026-12-03"
+    }
+  },
+  {
+    "id": 1257,
+    "slug": "draftmux",
+    "name": "Draftmux",
+    "seoTitle": "Draftmux — Polish AI agent output",
+    "whatItDoes": "Draftmux is a tool designed to help refine the text generated by AI coding agents. It addresses the common problem of awkward or imprecise language in automated outputs like PR descriptions, issue summaries, or Slack updates.  You can edit the AI's draft directly within Draftmux while seeing a live preview of how it will appear in its final destination, such as GitHub or Slack. This iterative process allows for smoother and more professional communication.",
+    "category": "Productivity",
+    "whyItIsUseful": "Draftmux offers a more sophisticated approach to managing AI-generated communication than standard chat interfaces. By providing a dedicated editing environment with live previews, it ensures that messages are polished and contextually appropriate before being shared. This is particularly valuable for teams relying on AI assistants for documentation and communication, as it bridges the gap between raw AI output and professional human-readable content. Power users appreciate the ability to quickly iterate and ensure brand voice or technical accuracy.",
+    "everydayUse": "You've just finished a coding task and your AI assistant drafted a PR description. Use Draftmux to review and polish that description, ensuring clarity and conciseness before submitting. If you need to post an update on a project in Slack, Draftmux helps you refine the AI's draft into a clear, actionable message for your team.",
+    "imageIdea": "desk with dual screens showing code and formatted text",
+    "websiteLink": "https://draftmux.raine.dev/",
+    "type": "hidden-gem",
+    "dateAdded": "2026-12-04",
+    "signals": {
+      "checkedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": 1258,
+    "slug": "kanly",
+    "name": "Kanly",
+    "seoTitle": "Kanly — Learn kanji from components",
+    "whatItDoes": "Kanly is a specialized web application designed to enhance the Japanese kanji learning experience by deconstructing characters into their fundamental components. Moving beyond rote memorization, Kanly employs a method that emphasizes understanding the meaning and phonetic contributions of radicals and constituent parts. This approach allows learners to build a more intuitive grasp of kanji by recognizing patterns and relationships between characters. The platform offers interactive learning modules and incorporates mnemonic strategies to aid recall, providing a structured pathway for users to systematically expand their kanji vocabulary.",
+    "category": "Education",
+    "whyItIsUseful": "The challenge of mastering the vast number of Japanese kanji can be daunting for many students. Kanly addresses this directly through its innovative pedagogical framework, which breaks down complex characters into accessible building blocks. This component-centric methodology promotes a deeper understanding and significantly improves long-term retention compared to traditional memorization techniques. It serves as an ideal resource for individuals who have a foundational knowledge of Japanese syllabaries (hiragana and katakana) and are prepared to embark on a systematic journey into kanji acquisition. Both novice and intermediate learners will likely find its focus on constituent parts to be a highly effective strategy for building robust kanji recall.",
+    "everydayUse": "Before your Japanese lesson, spend 10 minutes on Kanly to review the radicals that make up new kanji. If you're preparing for a trip to Japan and want to start reading signs, use Kanly to build a foundational understanding of common kanji components.",
+    "imageIdea": "calligraphy brush drawing complex kanji characters",
+    "websiteLink": "https://p.migdal.pl/kanly/",
+    "type": "hidden-gem",
+    "dateAdded": "2026-12-04",
+    "signals": {
+      "checkedAt": "2026-12-04"
     }
   }
 ]

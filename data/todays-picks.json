@@ -1,19 +1,19 @@
 [
   {
-    "slug": "archive95",
-    "title": "Archive95",
+    "slug": "kanly",
+    "title": "Kanly",
     "category": "hidden-gems",
     "categoryLabel": "Hidden Gem",
-    "description": "Archive95 is a dedicated, independent archive focused on preserving early web content that might have been overlooked by",
+    "description": "Kanly is a specialized web application designed to enhance the Japanese kanji learning experience by deconstructing char",
     "badge": null,
     "type": "hidden-gem"
   },
   {
-    "slug": "wanaka-studio",
-    "title": "Wanaka Studio",
+    "slug": "linger",
+    "title": "linger",
     "category": "daily-tools",
     "categoryLabel": "Daily Tool",
-    "description": "Wanaka Studio is the first all-in-one, AI-native game engine designed to let you create and publish 3D games without wri",
+    "description": "Linger is an open-source personal AI agent designed to run entirely on your local PC, aiming to democratize access to po",
     "badge": null,
     "type": "tool"
   }
