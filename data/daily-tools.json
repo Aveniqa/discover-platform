@@ -1,53 +1,5 @@
 [
   {
-    "id": 854,
-    "slug": "cyberduck-ftp-sftp-client",
-    "toolName": "Cyberduck",
-    "seoTitle": "Cyberduck — FTP/SFTP file transfer",
-    "whatItDoes": "Cyberduck is a free and open-source client for transferring and managing files on remote servers. It supports a wide range of protocols, including FTP, SFTP, WebDAV, Amazon S3, and more, making it a versatile tool for web developers, system administrators, and anyone who needs to interact with cloud storage or web servers. Its user-friendly interface simplifies the process of uploading, downloading, and organizing files, even for those less familiar with command-line interfaces.  It's entirely free to use.",
-    "category": "Developer",
-    "whyItIsUseful": "For anyone who regularly works with websites or cloud storage, Cyberduck is a lifesaver. It streamlines the often-tedious task of file management across different hosting services and cloud platforms. Its ability to connect to various services through a single, intuitive interface saves considerable time and frustration. Features like bookmarking frequently accessed servers, synchronizing local and remote directories, and seamless integration with external editors for direct file modification make it incredibly efficient. It’s particularly valuable for developers deploying websites, designers uploading assets, and users managing backups on services like Amazon S3. The peace of mind from having a reliable, free tool for essential file transfers is immense.",
-    "imageIdea": "ftp client server connection",
-    "websiteLink": "https://cyberduck.io/",
-    "type": "tool",
-    "dateAdded": "2026-05-18",
-    "screenshotUrl": "/screenshots/cyberduck-ftp-sftp-client.webp",
-    "everydayUse": "You might use Cyberduck to upload photos from a shared vacation folder to a cloud drive for everyone to access. It's also handy for pushing website updates to your hosting server after making changes.",
-    "signals": {
-      "checkedAt": "2026-10-28",
-      "video": {
-        "id": "_JycUAoybCg",
-        "title": "How to FTP on Windows and Mac with Cyberduck (an FTP client)",
-        "channel": "Tony Teaches Tech",
-        "durationSec": 431
-      }
-    }
-  },
-  {
-    "id": 855,
-    "slug": "firefly-ai",
-    "toolName": "Adobe Firefly",
-    "seoTitle": "Adobe Firefly — Generative AI for creatives",
-    "whatItDoes": "Adobe Firefly is a family of creative generative AI models designed to be safe for commercial use. It empowers users to generate images, text effects, and other creative assets from simple text prompts, making advanced AI tools accessible to a broader audience. Firefly is integrated into Adobe Creative Cloud applications like Photoshop and Illustrator, and also available as a standalone web app. It operates on a credit-based system, with a generous free tier and subscription plans that offer more credits and features. Firefly is particularly adept at producing high-quality, commercially viable imagery that respects copyright.",
-    "category": "Design",
-    "whyItIsUseful": "Firefly democratizes sophisticated AI-powered content creation. For designers and marketers, it's an invaluable tool for rapid prototyping, generating mood boards, and creating unique visual assets that would otherwise require significant time and resources. Its integration with Photoshop, for instance, allows for seamless inpainting and outpainting, letting you expand images or remove objects with stunning realism using simple text prompts. The focus on commercial safety means creators can use its outputs with confidence, fostering a more ethical approach to AI art. It’s a powerful ally for anyone looking to push creative boundaries and accelerate their design process.",
-    "imageIdea": "ai image generation canvas",
-    "websiteLink": "https://firefly.adobe.com/",
-    "type": "tool",
-    "dateAdded": "2026-05-18",
-    "screenshotUrl": "/screenshots/firefly-ai.webp",
-    "everydayUse": "You need a unique image for a blog post about your weekend gardening project. Trying to find the perfect graphic for a last-minute presentation slide before heading out for annual leave is also a great time to use it.",
-    "signals": {
-      "checkedAt": "2026-10-28",
-      "video": {
-        "id": "lt4k9lVnS1Y",
-        "title": "Learn How to Use Adobe Firefly | 5 Minute Tutorial | Adobe Creative Cloud",
-        "channel": "Adobe Creative Cloud",
-        "durationSec": 245
-      }
-    }
-  },
-  {
     "id": 856,
     "slug": "terax-ai",
     "toolName": "terax-ai",
@@ -8559,6 +8511,62 @@
         "forks": 550,
         "archived": false,
         "pushedAt": "2026-12-04"
+      }
+    }
+  },
+  {
+    "id": 1295,
+    "slug": "sculta",
+    "toolName": "sculta",
+    "seoTitle": "sculta — 3D B-rep modeling engine for AI",
+    "whatItDoes": "Sculta is a highly optimized, 1.7 MB pure-Rust 3D B-rep modeling engine designed for AI agents. It replaces the substantial footprint and scripting complexity of headless Blender with a compact, declarative pipe language and precise semantic selectors. Sculta excels at performing strict-by-default manifold Constructive Solid Geometry (CSG) booleans and offers a semantic studio-preview workflow. It's free and open-source, making advanced 3D modeling accessible for AI-driven applications.",
+    "category": "Developer",
+    "whyItIsUseful": "For developers building AI agents that require 3D modeling capabilities, sculta offers an unprecedented level of efficiency and performance. Its tiny footprint and pure-Rust implementation mean faster compilation times and reduced resource consumption compared to traditional Blender workflows. The declarative pipe language simplifies complex operations, allowing AI agents to generate and manipulate 3D models with greater precision and less overhead. This tool is invaluable for researchers and engineers in fields like generative design, robotics simulation, and virtual content creation who need a robust yet lightweight 3D engine.",
+    "everydayUse": "Imagine an AI generating custom 3D printable parts for a home repair project, or an architectural AI rapidly iterating on building designs based on user feedback. Sculta powers these behind-the-scenes processes, enabling sophisticated 3D creation without the user needing to interact directly with complex modeling software.",
+    "imageIdea": "abstract 3d wireframe model",
+    "websiteLink": "https://github.com/wrong-nebula/sculta",
+    "type": "tool",
+    "dateAdded": "2026-12-08",
+    "signals": {
+      "checkedAt": "2026-12-08",
+      "github": {
+        "repo": "wrong-nebula/sculta",
+        "stars": 12701,
+        "forks": 1020,
+        "archived": false,
+        "pushedAt": "2026-12-07",
+        "license": "GPL-3.0"
+      }
+    }
+  },
+  {
+    "id": 1296,
+    "slug": "unkernel",
+    "toolName": "unkernel",
+    "seoTitle": "unkernel — Linux kernel compiled to WebAssembly",
+    "whatItDoes": "Unkernel is a full Linux kernel, meticulously compiled into a single WebAssembly module that boots to a functional shell in under a second. It's designed to bring the power and familiarity of a Linux environment to the web or other WASM-compatible platforms. This project is open-source and free to use. It allows developers to run a real kernel with a Memory Management Unit (MMU) in environments where traditional OS kernels are not feasible.",
+    "category": "Developer",
+    "whyItIsUseful": "Unkernel revolutionizes how we think about running operating system environments. Its ability to boot a genuine Linux kernel in WebAssembly opens up vast possibilities for sandboxed environments, edge computing, and even interactive web applications that require OS-level functionality. Developers can leverage existing Linux tooling and knowledge within a lightweight, portable WASM module. Its rapid boot time makes it ideal for scenarios requiring quick setup and teardown, such as CI/CD pipelines or interactive learning environments where instantaneous access to a familiar OS is paramount.",
+    "everydayUse": "Picture a developer testing a complex Linux application directly within their web browser without needing a virtual machine. Or imagine educational platforms offering students a full Linux shell to experiment with code and system commands instantly, all accessible through a web link.",
+    "imageIdea": "linux penguin in web browser window",
+    "websiteLink": "https://github.com/pithings/unkernel",
+    "type": "tool",
+    "dateAdded": "2026-12-08",
+    "signals": {
+      "checkedAt": "2026-12-08",
+      "github": {
+        "repo": "pithings/unkernel",
+        "stars": 6791,
+        "forks": 526,
+        "archived": false,
+        "pushedAt": "2026-12-08",
+        "license": "GPL-2.0"
+      },
+      "video": {
+        "id": "jvRifCBxO74",
+        "title": "Linux Boots in Your Browser in Under a Second (unkernel)",
+        "channel": "Better Stack",
+        "durationSec": 634
       }
     }
   }

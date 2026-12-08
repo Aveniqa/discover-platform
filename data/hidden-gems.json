@@ -1,40 +1,5 @@
 [
   {
-    "id": 798,
-    "slug": "pixel-10-exploit-chain",
-    "name": "Pixel 10 0-Click Exploit Chain",
-    "seoTitle": "Pixel 10 Exploit Chain Details",
-    "whatItDoes": "This in-depth report from Google's Project Zero details a sophisticated 0-click exploit chain discovered for the Pixel 10. A '0-click' exploit means that the vulnerability can be triggered without any user interaction, making it particularly dangerous. The report provides a technical breakdown of the multiple vulnerabilities chained together to achieve remote code execution on the device. This information is crucial for security researchers, device manufacturers, and anyone concerned with the state of mobile device security. Understanding such complex exploit chains helps in developing more robust defenses against advanced persistent threats.",
-    "category": "Developer",
-    "whyItIsUseful": "While the topic of exploits can seem niche, the detailed technical analysis provided by Project Zero is invaluable for anyone involved in cybersecurity. It offers a rare glimpse into the cutting edge of mobile exploit development, illustrating techniques that attackers might employ. This information is not about malicious use, but rather about understanding the threat landscape to build better security. For security professionals, developers working on mobile platforms, and even highly security-conscious users, this report is a goldmine of knowledge. It highlights the persistent need for vigilant security research and rapid patching of device vulnerabilities, showcasing the continuous cat-and-mouse game between exploit developers and defenders.",
-    "imageIdea": "abstract network vulnerability graphic",
-    "websiteLink": "https://projectzero.google.com/2026/05/pixel-10-exploit.html",
-    "type": "hidden-gem",
-    "dateAdded": "2026-05-16",
-    "everydayUse": "You might consult this when reviewing security advisories for your company's mobile device policy. Or perhaps you're investigating a potential data breach and need to understand how a specific device could have been compromised without user action.",
-    "signals": {
-      "checkedAt": "2026-11-27"
-    }
-  },
-  {
-    "id": 799,
-    "slug": "font-previewer",
-    "name": "FontDrop!",
-    "seoTitle": "FontDrop! — Preview fonts instantly",
-    "whatItDoes": "FontDrop! is a delightful and incredibly simple web tool that allows you to quickly preview any font you have installed on your system. You paste a snippet of text, choose a font from your local collection, and see it rendered immediately. It's built by a design enthusiast to streamline the often tedious process of font selection for designers, writers, or anyone who needs to visualize text in a specific typeface without opening a full design application.",
-    "category": "Design",
-    "whyItIsUseful": "In a world saturated with font management tools, FontDrop! stands out for its sheer speed and lack of bloat. Unlike complex design software or even some dedicated font managers, it focuses on one core task: showing you what your text looks like in your chosen font, instantly. This is invaluable for quick checks when writing an email, drafting a social media post, or even just exploring the typography available on your machine. Power users appreciate its minimalist interface and the ability to cycle through dozens of fonts rapidly to find the perfect match for their project, saving significant time and mental overhead compared to opening multiple documents or applications.",
-    "imageIdea": "open book with flowing letters",
-    "websiteLink": "https://www.fontdrop.info/",
-    "type": "hidden-gem",
-    "dateAdded": "2026-05-16",
-    "screenshotUrl": "/screenshots/font-previewer.webp",
-    "everydayUse": "You might use FontDrop! when planning your weekly budget and wanting to make a grocery list look more appealing. It's also handy when drafting an email to friends about an upcoming group trip and trying different fonts for the subject line. When handing off tasks before annual leave, you could use it to quickly preview the font for any important documents.",
-    "signals": {
-      "checkedAt": "2026-11-27"
-    }
-  },
-  {
     "id": 800,
     "slug": "academic-paper-search-engine",
     "name": "Semantic Scholar",
@@ -1450,7 +1415,7 @@
     "screenshotUrl": "/screenshots/ship-that-code.webp",
     "everydayUse": "You're curious about how your favorite code editors actually work, or you want a deeper understanding before diving into a complex project. Maybe you're preparing for a technical interview and want to solidify your knowledge of core software principles.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-08"
     }
   },
   {
@@ -1468,7 +1433,7 @@
     "screenshotUrl": "/screenshots/chronosphere-io.webp",
     "everydayUse": "You're debugging a weird slowdown on your website just before a big product launch. Later, you're trying to figure out why your team's new feature isn't performing as expected.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-08"
     }
   },
   {
@@ -1486,7 +1451,7 @@
     "screenshotUrl": "/screenshots/peertube.webp",
     "everydayUse": "You want to share a long video tutorial with a friend without worrying about server limits. You're looking for a privacy-focused alternative to watch documentaries or community content. You need to upload a presentation for your club that might get a lot of views.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-08"
     }
   },
   {
@@ -1503,7 +1468,7 @@
     "dateAdded": "2026-07-17",
     "everydayUse": "After a weekend family gathering, you can easily share all the candid shots with everyone involved. When planning a group trip, you can create a central place for everyone to drop their vacation photos. You want to send your holiday snaps to your parents without them getting lost in a social media feed.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-08"
     }
   },
   {
@@ -1521,7 +1486,7 @@
     "screenshotUrl": "/screenshots/readwise-reader.webp",
     "everydayUse": "You might use it to finally get through that pile of bookmarked articles you've been meaning to read, or to organize all the research for a group trip. It's also perfect for consolidating important documents before handing off responsibilities before annual leave.",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-08",
       "video": {
         "id": "Uipmb5F13Us",
         "title": "Readwise Reader - How I Process EVERYTHING I Read",
@@ -1545,7 +1510,7 @@
     "screenshotUrl": "/screenshots/regressive-jpegs.webp",
     "everydayUse": "You're trying to understand why a particular image on a slow website is taking ages to load. Or perhaps you're curious about the visual steps involved when a low-bandwidth connection gradually reveals a photograph.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-08"
     }
   },
   {
@@ -1563,7 +1528,7 @@
     "screenshotUrl": "/screenshots/retrosynthesis-lab.webp",
     "everydayUse": "When you're stuck on a tricky step in your research project and need to find an alternative way to make a compound. You might also use it when you're preparing for a conference presentation and want to illustrate different synthetic strategies for your audience.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-08"
     }
   },
   {
@@ -1581,7 +1546,7 @@
     "screenshotUrl": "/screenshots/archive-today.webp",
     "everydayUse": "You need to save a recipe you found for a potluck dinner before the website disappears. You want to keep a record of a news article for a discussion with friends later. You are documenting a process for a colleague who will take over your tasks.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-08"
     }
   },
   {
@@ -1600,7 +1565,7 @@
     "screenshotUrl": "/screenshots/the-lens-database.webp",
     "everydayUse": "You're trying to understand if a new invention idea is already patented before investing time in development. Or perhaps you're curious about the scientific papers behind a product you saw advertised. You might also use it to research the patent landscape for a competitor's technology.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-08"
     }
   },
   {
@@ -1617,7 +1582,7 @@
     "dateAdded": "2026-07-18",
     "everydayUse": "You might use it to settle a friendly debate about pronunciation during a family road trip. Or perhaps you're curious about the regional differences in slang you encounter while browsing online forums. It could also help when you're researching a local history project and want to understand historical speech patterns.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-08"
     }
   },
   {
@@ -1635,7 +1600,7 @@
     "screenshotUrl": "/screenshots/transcribe-cpp-speech-recognition.webp",
     "everydayUse": "You could use it to quickly capture notes during a personal project meeting or to transcribe a lecture you missed. It’s also useful for turning voice memos into text to easily share with colleagues.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-08"
     }
   },
   {
@@ -1653,13 +1618,13 @@
     "screenshotUrl": "/screenshots/moonshine-ai-micro-speech-recognition.webp",
     "everydayUse": "You could use it to dictate grocery lists while your hands are full at the market. Or perhaps to read aloud articles you saved for later while commuting on a crowded train. It might also help you quickly take notes during a busy team meeting when typing is impractical.",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-08",
       "github": {
         "repo": "moonshine-ai/moonshine",
-        "stars": 11309,
-        "forks": 623,
+        "stars": 11685,
+        "forks": 672,
         "archived": false,
-        "pushedAt": "2026-10-02"
+        "pushedAt": "2026-11-10"
       }
     }
   },
@@ -1678,7 +1643,7 @@
     "screenshotUrl": "/screenshots/honeypotlive-cc-ssh-bot-interaction.webp",
     "everydayUse": "When you're trying to understand the background noise of internet security, or showing kids why strong passwords matter. You might pull it up while waiting for a download to finish.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-08"
     }
   },
   {
@@ -1696,7 +1661,7 @@
     "screenshotUrl": "/screenshots/verbaprima-literary-openings.webp",
     "everydayUse": "When you're stuck on how to start a blog post about your latest vacation, or trying to find the perfect way to kick off an email to your team before you go on leave, this could offer inspiration. You might also revisit it when you're bored on a Sunday and scrolling through those saved articles you meant to read.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-08"
     }
   },
   {
@@ -1714,7 +1679,7 @@
     "screenshotUrl": "/screenshots/calmcode-learn-programming-visualizations.webp",
     "everydayUse": "You're stuck on a tricky bit of Python for your personal project and can't get past it. Later, you need to quickly refresh your understanding of SQL before a work meeting.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-08"
     }
   },
   {
@@ -1732,7 +1697,7 @@
     "screenshotUrl": "/screenshots/ikea-complexity-index.webp",
     "everydayUse": "You're planning a big move and need to figure out which furniture to sell and which to tackle. Before a long vacation, you want to leave your colleagues with a clear understanding of your ongoing projects, including any complex assembly tasks.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-08"
     }
   },
   {
@@ -1750,13 +1715,13 @@
     "screenshotUrl": "/screenshots/moonshine.webp",
     "everydayUse": "You want to play a demanding PC game on your tablet while lounging in bed. Later, you can hand off your gaming session to a friend using your laptop when you need to step away.",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-08",
       "github": {
         "repo": "hgaiser/moonshine",
-        "stars": 1274,
-        "forks": 89,
+        "stars": 1367,
+        "forks": 103,
         "archived": false,
-        "pushedAt": "2026-10-28",
+        "pushedAt": "2026-12-07",
         "license": "BSD-2-Clause"
       }
     }
@@ -1775,7 +1740,7 @@
     "dateAdded": "2026-07-20",
     "everydayUse": "You're updating your personal blog's header to make it more vibrant. You're also adding a unique background to a presentation you're sharing with your team later today.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-08"
     }
   },
   {
@@ -1793,7 +1758,7 @@
     "screenshotUrl": "/screenshots/vector-graphics-editor-no-install.webp",
     "everydayUse": "You need to quickly create a simple logo for a neighborhood bake sale flyer. Or perhaps you're marking up a screenshot of a website to show a colleague exactly what needs changing before you head out for vacation.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-08"
     }
   },
   {
@@ -1811,7 +1776,7 @@
     "screenshotUrl": "/screenshots/personal-knowledge-manager-linked-notes.webp",
     "everydayUse": "You need to track research articles you intend to read. When planning a group trip, you can organize all shared ideas and logistics. You're preparing for vacation and need to document ongoing projects for a colleague.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-08"
     }
   },
   {
@@ -7525,6 +7490,48 @@
     "dateAdded": "2026-12-04",
     "signals": {
       "checkedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": 1259,
+    "slug": "weavon",
+    "name": "Weavon",
+    "seoTitle": "Weavon — Pandoc in 9 MB Rust",
+    "whatItDoes": "Weavon is a compact, high-performance document conversion tool that aims to be a drop-in replacement for Pandoc. Built with Rust, it boasts a significantly smaller binary size (around 9 MB) and substantially faster conversion speeds, often 15-50x quicker than Pandoc. A key feature is its integrated PDF engine, eliminating the need for a separate TeX installation, which simplifies setup and deployment. It supports a wide array of input and output formats, mirroring Pandoc's extensive capabilities.",
+    "category": "Developer",
+    "whyItIsUseful": "For developers and technical writers who frequently deal with document conversion, Weavon offers a compelling alternative to the often resource-intensive Pandoc. Its minimal footprint and extreme speed make it ideal for CI/CD pipelines, embedded systems, or any environment where resource constraints are a concern. Power users will appreciate the potential for custom integrations and the elimination of a common dependency (TeX), streamlining workflows. It's particularly valuable for projects requiring batch processing of documents or rapid generation of reports and documentation.",
+    "everydayUse": "Imagine you're a developer needing to quickly generate a PDF from a Markdown readme file for a project documentation release. Instead of waiting for Pandoc to spin up with its TeX dependencies, you can use Weavon for near-instantaneous conversion directly from your command line.",
+    "imageIdea": "rust-colored document scroll",
+    "websiteLink": "https://github.com/weavon/weavon",
+    "type": "hidden-gem",
+    "dateAdded": "2026-12-08",
+    "signals": {
+      "checkedAt": "2026-12-08",
+      "github": {
+        "repo": "weavon/weavon",
+        "stars": 881,
+        "forks": 23,
+        "archived": false,
+        "pushedAt": "2026-12-07",
+        "license": "Apache-2.0"
+      }
+    }
+  },
+  {
+    "id": 1260,
+    "slug": "pryzmera",
+    "name": "Pryzmera",
+    "seoTitle": "Pryzmera — Fast GPU PDF Viewer",
+    "whatItDoes": "Pryzmera redefines PDF viewing speed by employing advanced GPU acceleration for exceptional rendering performance.  This technology allows for fluid, lag-free panning and zooming, even with exceptionally large and complex documents.  Whether tackling multi-hundred-page technical manuals or intricate CAD drawings, Pryzmera delivers a remarkably responsive experience.  In addition to its visual fluidity, the application boasts lightning-fast text search functionality, capable of locating information within massive PDFs in mere milliseconds.  Its core mission is to eliminate the common frustrations associated with slow and unresponsive PDF viewers, providing a seamless interaction with digital documents.",
+    "category": "Developer",
+    "whyItIsUseful": "For professionals and individuals who regularly work with substantial or graphically rich PDF files, Pryzmera offers a distinct advantage in terms of sheer performance. Its GPU-accelerated rendering is a significant differentiator, transforming the often tedious process of navigating large documents into an effortless operation. This makes it particularly valuable for engineers, architects, legal professionals, and anyone whose workflow involves extensive documentation. The ability to perform near-instantaneous searches within enormous files is another key benefit, drastically reducing the time and effort required to find specific details when compared to the performance of more conventional PDF viewing applications.",
+    "everydayUse": "You're an engineer working with a 500-page technical specification document for a new product. Instead of enduring frustrating lag when zooming into complex schematics or searching for a specific component number, you can open it in Pryzmera and instantly navigate and search, finding what you need in seconds.",
+    "imageIdea": "abstract geometric pattern representing fast rendering",
+    "websiteLink": "https://pryzmera.com/",
+    "type": "hidden-gem",
+    "dateAdded": "2026-12-08",
+    "signals": {
+      "checkedAt": "2026-12-08"
     }
   }
 ]

@@ -5,8 +5,24 @@
     <link>https://surfaced-x.pages.dev</link>
     <description>Fresh discoveries, trending products, hidden gems, future tech, and daily tools — curated every day.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://surfaced-x.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>unkernel</title>
+      <link>https://surfaced-x.pages.dev/item/unkernel</link>
+      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/unkernel</guid>
+      <description>Unkernel is a full Linux kernel, meticulously compiled into a single WebAssembly module that boots to a functional shell in under a second. It&apos;s designed to bring the power and familiarity of a Linux environment to the web or other WASM-compatible platforms. This project is open-source and free to use. It allows developers to run a real kernel with a Memory Management Unit (MMU) in environments where traditional OS kernels are not feasible.</description>
+      <category>Daily Tools</category>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>sculta</title>
+      <link>https://surfaced-x.pages.dev/item/sculta</link>
+      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/sculta</guid>
+      <description>Sculta is a highly optimized, 1.7 MB pure-Rust 3D B-rep modeling engine designed for AI agents. It replaces the substantial footprint and scripting complexity of headless Blender with a compact, declarative pipe language and precise semantic selectors. Sculta excels at performing strict-by-default manifold Constructive Solid Geometry (CSG) booleans and offers a semantic studio-preview workflow. It&apos;s free and open-source, making advanced 3D modeling accessible for AI-driven applications.</description>
+      <category>Daily Tools</category>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>linger</title>
       <link>https://surfaced-x.pages.dev/item/linger</link>
@@ -370,6 +386,14 @@
       <media:thumbnail url="https://pixabay.com/get/ge7c5d9c12c4fa2c45ca4292dbb71704bef677d0c551c79887f036004597b7d51228bab19e5500050d70bc8470e6d3ee942e5ee2fa641ed7fa30488f4ca24ae7d_1280.jpg" />
     </item>
     <item>
+      <title>Pryzmera</title>
+      <link>https://surfaced-x.pages.dev/item/pryzmera</link>
+      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/pryzmera</guid>
+      <description>Pryzmera redefines PDF viewing speed by employing advanced GPU acceleration for exceptional rendering performance.  This technology allows for fluid, lag-free panning and zooming, even with exceptionally large and complex documents.  Whether tackling multi-hundred-page technical manuals or intricate CAD drawings, Pryzmera delivers a remarkably responsive experience.  In addition to its visual fluidity, the application boasts lightning-fast text search functionality, capable of locating information within massive PDFs in mere milliseconds.  Its core mission is to eliminate the common frustrations associated with slow and unresponsive PDF viewers, providing a seamless interaction with digital documents.</description>
+      <category>Hidden Gems</category>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>gpu-unlock</title>
       <link>https://surfaced-x.pages.dev/item/gpu-unlock-performance-booster</link>
       <guid isPermaLink="true">https://surfaced-x.pages.dev/item/gpu-unlock-performance-booster</guid>
@@ -379,6 +403,14 @@
       <enclosure url="https://images.pexels.com/photos/40325296/pexels-photo-40325296.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
       <media:content url="https://images.pexels.com/photos/40325296/pexels-photo-40325296.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
       <media:thumbnail url="https://images.pexels.com/photos/40325296/pexels-photo-40325296.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
+    </item>
+    <item>
+      <title>Weavon</title>
+      <link>https://surfaced-x.pages.dev/item/weavon</link>
+      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/weavon</guid>
+      <description>Weavon is a compact, high-performance document conversion tool that aims to be a drop-in replacement for Pandoc. Built with Rust, it boasts a significantly smaller binary size (around 9 MB) and substantially faster conversion speeds, often 15-50x quicker than Pandoc. A key feature is its integrated PDF engine, eliminating the need for a separate TeX installation, which simplifies setup and deployment. It supports a wide array of input and output formats, mirroring Pandoc&apos;s extensive capabilities.</description>
+      <category>Hidden Gems</category>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>cleanyourtv</title>
@@ -488,50 +520,6 @@
       <enclosure url="https://pixabay.com/get/g952c27cce3e11f54bae7740e93978af069eded622a74a9f03b1e515bd80e0c810d0c25452e0169a09f9d6f2c69fd69bb56eabedb38db25ffc80858a1ff381d87_1280.png" type="image/png" length="0" />
       <media:content url="https://pixabay.com/get/g952c27cce3e11f54bae7740e93978af069eded622a74a9f03b1e515bd80e0c810d0c25452e0169a09f9d6f2c69fd69bb56eabedb38db25ffc80858a1ff381d87_1280.png" medium="image" type="image/png" />
       <media:thumbnail url="https://pixabay.com/get/g952c27cce3e11f54bae7740e93978af069eded622a74a9f03b1e515bd80e0c810d0c25452e0169a09f9d6f2c69fd69bb56eabedb38db25ffc80858a1ff381d87_1280.png" />
-    </item>
-    <item>
-      <title>f-ck_data_brokers.py</title>
-      <link>https://surfaced-x.pages.dev/item/f-ck-data-brokers</link>
-      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/f-ck-data-brokers</guid>
-      <description>This Python script, developed by Gary23w, aims to help individuals reclaim their privacy by removing their personal data from data brokerage websites. Recognizing the exponential growth of data collection and the increasing difficulty of opting out manually, this tool automates the process. It targets the widespread practice of data brokers compiling and selling user information, which has become even more prevalent with advancements in AI. The script is designed for users who are concerned about their digital footprint and want a practical solution to reduce their presence on these platforms.</description>
-      <category>Hidden Gems</category>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://images.pexels.com/photos/30547579/pexels-photo-30547579.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
-      <media:content url="https://images.pexels.com/photos/30547579/pexels-photo-30547579.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://images.pexels.com/photos/30547579/pexels-photo-30547579.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
-    </item>
-    <item>
-      <title>Typeshare</title>
-      <link>https://surfaced-x.pages.dev/item/typeshare</link>
-      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/typeshare</guid>
-      <description>Typeshare is a dedicated platform for writing and publishing social media content, particularly long-form posts for platforms like Twitter (X) and LinkedIn. It provides a distraction-free writing environment with features like a word count, readability score, and the ability to preview how your post will look. Typeshare helps users craft engaging threads and articles, streamlining the process of sharing insights and building an audience online. It&apos;s a freemium service, with advanced analytics and team features available in paid plans.</description>
-      <category>Daily Tools</category>
-      <pubDate>Sun, 20 Sep 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://images.pexels.com/photos/16229745/pexels-photo-16229745.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
-      <media:content url="https://images.pexels.com/photos/16229745/pexels-photo-16229745.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://images.pexels.com/photos/16229745/pexels-photo-16229745.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
-    </item>
-    <item>
-      <title>Side by Side</title>
-      <link>https://surfaced-x.pages.dev/item/side-by-side</link>
-      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/side-by-side</guid>
-      <description>Side by Side is a web-based tool that allows you to run three separate Linux virtual machines, each with a different browser, directly within your browser tab. Developed by michidk, this allows for isolated testing of web applications or comparison of browser behaviors across different environments without the need for local installations or complex configurations. You can switch between the VMs and interact with each browser as if they were separate windows on your desktop.</description>
-      <category>Hidden Gems</category>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://images.pexels.com/photos/5734961/pexels-photo-5734961.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
-      <media:content url="https://images.pexels.com/photos/5734961/pexels-photo-5734961.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://images.pexels.com/photos/5734961/pexels-photo-5734961.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
-    </item>
-    <item>
-      <title>Notion</title>
-      <link>https://surfaced-x.pages.dev/item/daily-tool-notion</link>
-      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/daily-tool-notion</guid>
-      <description>Notion is a highly flexible, all-in-one workspace that combines note-taking, task management, databases, and project collaboration into a single application. You can build custom workflows, organize information with pages and sub-pages, and use various blocks like checklists, tables, Kanban boards, and calendars. Notion operates on a freemium model, offering extensive capabilities for individuals and small teams, with paid tiers unlocking more features for larger organizations. It excels at creating interconnected systems for managing diverse information.</description>
-      <category>Daily Tools</category>
-      <pubDate>Sun, 20 Sep 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://images.pexels.com/photos/17754375/pexels-photo-17754375.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
-      <media:content url="https://images.pexels.com/photos/17754375/pexels-photo-17754375.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://images.pexels.com/photos/17754375/pexels-photo-17754375.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
     </item>
   </channel>
 </rss>

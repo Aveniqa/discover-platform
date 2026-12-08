@@ -48455,5 +48455,92 @@
       }
     },
     "archivedAt": "2026-12-04"
+  },
+  {
+    "id": 798,
+    "slug": "pixel-10-exploit-chain",
+    "name": "Pixel 10 0-Click Exploit Chain",
+    "seoTitle": "Pixel 10 Exploit Chain Details",
+    "whatItDoes": "This in-depth report from Google's Project Zero details a sophisticated 0-click exploit chain discovered for the Pixel 10. A '0-click' exploit means that the vulnerability can be triggered without any user interaction, making it particularly dangerous. The report provides a technical breakdown of the multiple vulnerabilities chained together to achieve remote code execution on the device. This information is crucial for security researchers, device manufacturers, and anyone concerned with the state of mobile device security. Understanding such complex exploit chains helps in developing more robust defenses against advanced persistent threats.",
+    "category": "Developer",
+    "whyItIsUseful": "While the topic of exploits can seem niche, the detailed technical analysis provided by Project Zero is invaluable for anyone involved in cybersecurity. It offers a rare glimpse into the cutting edge of mobile exploit development, illustrating techniques that attackers might employ. This information is not about malicious use, but rather about understanding the threat landscape to build better security. For security professionals, developers working on mobile platforms, and even highly security-conscious users, this report is a goldmine of knowledge. It highlights the persistent need for vigilant security research and rapid patching of device vulnerabilities, showcasing the continuous cat-and-mouse game between exploit developers and defenders.",
+    "imageIdea": "abstract network vulnerability graphic",
+    "websiteLink": "https://projectzero.google.com/2026/05/pixel-10-exploit.html",
+    "type": "hidden-gem",
+    "dateAdded": "2026-05-16",
+    "everydayUse": "You might consult this when reviewing security advisories for your company's mobile device policy. Or perhaps you're investigating a potential data breach and need to understand how a specific device could have been compromised without user action.",
+    "signals": {
+      "checkedAt": "2026-11-27"
+    },
+    "archivedAt": "2026-12-08"
+  },
+  {
+    "id": 799,
+    "slug": "font-previewer",
+    "name": "FontDrop!",
+    "seoTitle": "FontDrop! — Preview fonts instantly",
+    "whatItDoes": "FontDrop! is a delightful and incredibly simple web tool that allows you to quickly preview any font you have installed on your system. You paste a snippet of text, choose a font from your local collection, and see it rendered immediately. It's built by a design enthusiast to streamline the often tedious process of font selection for designers, writers, or anyone who needs to visualize text in a specific typeface without opening a full design application.",
+    "category": "Design",
+    "whyItIsUseful": "In a world saturated with font management tools, FontDrop! stands out for its sheer speed and lack of bloat. Unlike complex design software or even some dedicated font managers, it focuses on one core task: showing you what your text looks like in your chosen font, instantly. This is invaluable for quick checks when writing an email, drafting a social media post, or even just exploring the typography available on your machine. Power users appreciate its minimalist interface and the ability to cycle through dozens of fonts rapidly to find the perfect match for their project, saving significant time and mental overhead compared to opening multiple documents or applications.",
+    "imageIdea": "open book with flowing letters",
+    "websiteLink": "https://www.fontdrop.info/",
+    "type": "hidden-gem",
+    "dateAdded": "2026-05-16",
+    "screenshotUrl": "/screenshots/font-previewer.webp",
+    "everydayUse": "You might use FontDrop! when planning your weekly budget and wanting to make a grocery list look more appealing. It's also handy when drafting an email to friends about an upcoming group trip and trying different fonts for the subject line. When handing off tasks before annual leave, you could use it to quickly preview the font for any important documents.",
+    "signals": {
+      "checkedAt": "2026-11-27"
+    },
+    "archivedAt": "2026-12-08"
+  },
+  {
+    "id": 854,
+    "slug": "cyberduck-ftp-sftp-client",
+    "toolName": "Cyberduck",
+    "seoTitle": "Cyberduck — FTP/SFTP file transfer",
+    "whatItDoes": "Cyberduck is a free and open-source client for transferring and managing files on remote servers. It supports a wide range of protocols, including FTP, SFTP, WebDAV, Amazon S3, and more, making it a versatile tool for web developers, system administrators, and anyone who needs to interact with cloud storage or web servers. Its user-friendly interface simplifies the process of uploading, downloading, and organizing files, even for those less familiar with command-line interfaces.  It's entirely free to use.",
+    "category": "Developer",
+    "whyItIsUseful": "For anyone who regularly works with websites or cloud storage, Cyberduck is a lifesaver. It streamlines the often-tedious task of file management across different hosting services and cloud platforms. Its ability to connect to various services through a single, intuitive interface saves considerable time and frustration. Features like bookmarking frequently accessed servers, synchronizing local and remote directories, and seamless integration with external editors for direct file modification make it incredibly efficient. It’s particularly valuable for developers deploying websites, designers uploading assets, and users managing backups on services like Amazon S3. The peace of mind from having a reliable, free tool for essential file transfers is immense.",
+    "imageIdea": "ftp client server connection",
+    "websiteLink": "https://cyberduck.io/",
+    "type": "tool",
+    "dateAdded": "2026-05-18",
+    "screenshotUrl": "/screenshots/cyberduck-ftp-sftp-client.webp",
+    "everydayUse": "You might use Cyberduck to upload photos from a shared vacation folder to a cloud drive for everyone to access. It's also handy for pushing website updates to your hosting server after making changes.",
+    "signals": {
+      "checkedAt": "2026-10-28",
+      "video": {
+        "id": "_JycUAoybCg",
+        "title": "How to FTP on Windows and Mac with Cyberduck (an FTP client)",
+        "channel": "Tony Teaches Tech",
+        "durationSec": 431
+      }
+    },
+    "archivedAt": "2026-12-08"
+  },
+  {
+    "id": 855,
+    "slug": "firefly-ai",
+    "toolName": "Adobe Firefly",
+    "seoTitle": "Adobe Firefly — Generative AI for creatives",
+    "whatItDoes": "Adobe Firefly is a family of creative generative AI models designed to be safe for commercial use. It empowers users to generate images, text effects, and other creative assets from simple text prompts, making advanced AI tools accessible to a broader audience. Firefly is integrated into Adobe Creative Cloud applications like Photoshop and Illustrator, and also available as a standalone web app. It operates on a credit-based system, with a generous free tier and subscription plans that offer more credits and features. Firefly is particularly adept at producing high-quality, commercially viable imagery that respects copyright.",
+    "category": "Design",
+    "whyItIsUseful": "Firefly democratizes sophisticated AI-powered content creation. For designers and marketers, it's an invaluable tool for rapid prototyping, generating mood boards, and creating unique visual assets that would otherwise require significant time and resources. Its integration with Photoshop, for instance, allows for seamless inpainting and outpainting, letting you expand images or remove objects with stunning realism using simple text prompts. The focus on commercial safety means creators can use its outputs with confidence, fostering a more ethical approach to AI art. It’s a powerful ally for anyone looking to push creative boundaries and accelerate their design process.",
+    "imageIdea": "ai image generation canvas",
+    "websiteLink": "https://firefly.adobe.com/",
+    "type": "tool",
+    "dateAdded": "2026-05-18",
+    "screenshotUrl": "/screenshots/firefly-ai.webp",
+    "everydayUse": "You need a unique image for a blog post about your weekend gardening project. Trying to find the perfect graphic for a last-minute presentation slide before heading out for annual leave is also a great time to use it.",
+    "signals": {
+      "checkedAt": "2026-10-28",
+      "video": {
+        "id": "lt4k9lVnS1Y",
+        "title": "Learn How to Use Adobe Firefly | 5 Minute Tutorial | Adobe Creative Cloud",
+        "channel": "Adobe Creative Cloud",
+        "durationSec": 245
+      }
+    },
+    "archivedAt": "2026-12-08"
   }
 ]

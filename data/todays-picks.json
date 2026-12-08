@@ -1,19 +1,19 @@
 [
   {
-    "slug": "kanly",
-    "title": "Kanly",
+    "slug": "pryzmera",
+    "title": "Pryzmera",
     "category": "hidden-gems",
     "categoryLabel": "Hidden Gem",
-    "description": "Kanly is a specialized web application designed to enhance the Japanese kanji learning experience by deconstructing char",
+    "description": "Pryzmera redefines PDF viewing speed by employing advanced GPU acceleration for exceptional rendering performance.  This",
     "badge": null,
     "type": "hidden-gem"
   },
   {
-    "slug": "linger",
-    "title": "linger",
+    "slug": "unkernel",
+    "title": "unkernel",
     "category": "daily-tools",
     "categoryLabel": "Daily Tool",
-    "description": "Linger is an open-source personal AI agent designed to run entirely on your local PC, aiming to democratize access to po",
+    "description": "Unkernel is a full Linux kernel, meticulously compiled into a single WebAssembly module that boots to a functional shell",
     "badge": null,
     "type": "tool"
   }
