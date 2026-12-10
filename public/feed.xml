@@ -5,8 +5,24 @@
     <link>https://surfaced-x.pages.dev</link>
     <description>Fresh discoveries, trending products, hidden gems, future tech, and daily tools — curated every day.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://surfaced-x.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ung220z-tool</title>
+      <link>https://surfaced-x.pages.dev/item/ung220z-tool</link>
+      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/ung220z-tool</guid>
+      <description>The ung220z-tool is a specialized utility for extracting credentials from certain Optical Network Terminals (ONTs), specifically targeting the UNG220Z model and offering compatibility with devices from ZTE, FiberHome, Huawei, and Jiuliian. It identifies firmware fingerprints and provides family-specific troubleshooting advice. This tool is strictly intended for personal use on your own devices to recover forgotten management passwords, migrate broadband configurations, or conduct security self-checks. It operates by accessing the device&apos;s configuration library via Telnet to retrieve currently valid credentials.</description>
+      <category>Daily Tools</category>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>FreeHand</title>
+      <link>https://surfaced-x.pages.dev/item/freehand</link>
+      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/freehand</guid>
+      <description>FreeHand is an agent harness designed to give large language models more autonomy in decision-making. It offers a streamlined workflow consisting of a single bash tool, a concise prompt (around 200 words), and a context management system that the model itself handles. A built-in meter tracks context, cost, and time spent, while preset workflows can assist less capable models. This tool is particularly useful for complex tasks where iterative decision-making and self-correction are beneficial for the AI.</description>
+      <category>Daily Tools</category>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>unkernel</title>
       <link>https://surfaced-x.pages.dev/item/unkernel</link>
@@ -364,6 +380,14 @@
       <media:thumbnail url="https://images.pexels.com/photos/30105086/pexels-photo-30105086.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
     </item>
     <item>
+      <title>Firefly Loan Calculator</title>
+      <link>https://surfaced-x.pages.dev/item/firefly-loan-calculator</link>
+      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/firefly-loan-calculator</guid>
+      <description>Firefly Loan Calculator is a sophisticated, yet user-friendly, web-based tool for generating detailed amortization schedules for various loan types. It allows users to input principal amount, interest rate, loan term, and payment frequency to see exactly how their loan will be paid off over time. Developed by a financial technology enthusiast, it goes beyond basic calculators by offering features like extra payment simulations and customizable payment dates. This tool is invaluable for anyone taking out a mortgage, car loan, or personal loan and wanting a clear picture of their repayment journey.</description>
+      <category>Hidden Gems</category>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Pancake</title>
       <link>https://surfaced-x.pages.dev/item/pancake-io</link>
       <guid isPermaLink="true">https://surfaced-x.pages.dev/item/pancake-io</guid>
@@ -373,6 +397,14 @@
       <enclosure url="https://images.pexels.com/photos/730922/pancakes-food-eat-breakfast-730922.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
       <media:content url="https://images.pexels.com/photos/730922/pancakes-food-eat-breakfast-730922.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
       <media:thumbnail url="https://images.pexels.com/photos/730922/pancakes-food-eat-breakfast-730922.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
+    </item>
+    <item>
+      <title>defy all challenges</title>
+      <link>https://surfaced-x.pages.dev/item/defy-all-challenges</link>
+      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/defy-all-challenges</guid>
+      <description>This website is a revival of a defunct Microsoft Visual Studio ad campaign from 2007, originally titled &apos;Defy All Challenges.&apos; The campaign used video games to illustrate the hurdles developers face. After the campaign ended, the domain lapsed and became available. The current site owner registered the domain and brought back the content, preserving a piece of tech marketing history. It offers a nostalgic look at how Microsoft promoted its developer tools in the mid-2000s.</description>
+      <category>Hidden Gems</category>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>DeepInfer</title>
@@ -479,47 +511,6 @@
       <enclosure url="https://images.pexels.com/photos/221183/pexels-photo-221183.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
       <media:content url="https://images.pexels.com/photos/221183/pexels-photo-221183.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
       <media:thumbnail url="https://images.pexels.com/photos/221183/pexels-photo-221183.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
-    </item>
-    <item>
-      <title>Tiny SFO</title>
-      <link>https://surfaced-x.pages.dev/item/tiny-sfo</link>
-      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/tiny-sfo</guid>
-      <description>Tiny SFO is a remarkably detailed, live, miniature digital replica of San Francisco International Airport. Created by Eliot Hertenstein, it meticulously simulates the real-time movements of planes, trains, and air traffic control operations. You can observe aircraft taking off and landing, monitor ground vehicles, and even view occupied gates and docked bridges. The tool also displays live ATIS information, offering a fascinating glimpse into the operational dynamics of a busy airport.</description>
-      <category>Hidden Gems</category>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Sidenotes</title>
-      <link>https://surfaced-x.pages.dev/item/sidenotes-app</link>
-      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/sidenotes-app</guid>
-      <description>Sidenotes is a compact and accessible note-taking application that allows users to capture fleeting thoughts and information instantly. It lives as a small, always-on window or a global hotkey away, preventing the need to switch contexts to a full-fledged note-taking suite. This tool is completely free, making it an easily adoptable addition to any digital workflow. Its primary advantage is its pervasive availability, ensuring that no idea or piece of information is lost due to the inconvenience of opening a larger application.</description>
-      <category>Daily Tools</category>
-      <pubDate>Sun, 20 Sep 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://images.pexels.com/photos/8124379/pexels-photo-8124379.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
-      <media:content url="https://images.pexels.com/photos/8124379/pexels-photo-8124379.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://images.pexels.com/photos/8124379/pexels-photo-8124379.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
-    </item>
-    <item>
-      <title>bouncemarket</title>
-      <link>https://surfaced-x.pages.dev/item/bouncemarket</link>
-      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/bouncemarket</guid>
-      <description>bouncemarket is a unique online game and simulation created by minh-anh day that functions as a live prediction market. The core mechanic involves a bouncing ball, and users can buy shares on whether the ball will land on the &apos;Left&apos; or &apos;Right&apos; side. The price of shares fluctuates dynamically based on the number of shares purchased on each side, creating a speculative environment. Each winning share pays out 1 point, making it a simple yet engaging game of predicting probabilities in a live, real-time system.</description>
-      <category>Hidden Gems</category>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://images.pexels.com/photos/30150862/pexels-photo-30150862.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
-      <media:content url="https://images.pexels.com/photos/30150862/pexels-photo-30150862.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://images.pexels.com/photos/30150862/pexels-photo-30150862.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
-    </item>
-    <item>
-      <title>Resty</title>
-      <link>https://surfaced-x.pages.dev/item/resty-beta</link>
-      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/resty-beta</guid>
-      <description>Resty is a straightforward and intuitive HTTP client application designed for developers to test and interact with web services and APIs. It provides a clean interface for crafting requests, inspecting responses, and managing collections of API endpoints. The tool is entirely free and open-source, making it an accessible choice for individuals and teams. Its strength lies in its no-frills approach, offering essential functionalities without the complexity of larger, more feature-rich API clients.</description>
-      <category>Daily Tools</category>
-      <pubDate>Sun, 20 Sep 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://pixabay.com/get/g952c27cce3e11f54bae7740e93978af069eded622a74a9f03b1e515bd80e0c810d0c25452e0169a09f9d6f2c69fd69bb56eabedb38db25ffc80858a1ff381d87_1280.png" type="image/png" length="0" />
-      <media:content url="https://pixabay.com/get/g952c27cce3e11f54bae7740e93978af069eded622a74a9f03b1e515bd80e0c810d0c25452e0169a09f9d6f2c69fd69bb56eabedb38db25ffc80858a1ff381d87_1280.png" medium="image" type="image/png" />
-      <media:thumbnail url="https://pixabay.com/get/g952c27cce3e11f54bae7740e93978af069eded622a74a9f03b1e515bd80e0c810d0c25452e0169a09f9d6f2c69fd69bb56eabedb38db25ffc80858a1ff381d87_1280.png" />
     </item>
   </channel>
 </rss>

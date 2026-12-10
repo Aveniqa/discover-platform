@@ -1,19 +1,19 @@
 [
   {
-    "slug": "pryzmera",
-    "title": "Pryzmera",
+    "slug": "firefly-loan-calculator",
+    "title": "Firefly Loan Calculator",
     "category": "hidden-gems",
     "categoryLabel": "Hidden Gem",
-    "description": "Pryzmera redefines PDF viewing speed by employing advanced GPU acceleration for exceptional rendering performance.  This",
+    "description": "Firefly Loan Calculator is a sophisticated, yet user-friendly, web-based tool for generating detailed amortization sched",
     "badge": null,
     "type": "hidden-gem"
   },
   {
-    "slug": "unkernel",
-    "title": "unkernel",
+    "slug": "ung220z-tool",
+    "title": "ung220z-tool",
     "category": "daily-tools",
     "categoryLabel": "Daily Tool",
-    "description": "Unkernel is a full Linux kernel, meticulously compiled into a single WebAssembly module that boots to a functional shell",
+    "description": "The ung220z-tool is a specialized utility for extracting credentials from certain Optical Network Terminals (ONTs), spec",
     "badge": null,
     "type": "tool"
   }

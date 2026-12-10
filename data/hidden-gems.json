@@ -1,41 +1,5 @@
 [
   {
-    "id": 800,
-    "slug": "academic-paper-search-engine",
-    "name": "Semantic Scholar",
-    "seoTitle": "Semantic Scholar — AI-powered academic search",
-    "whatItDoes": "Semantic Scholar is an AI-powered research tool designed to help scientists and academics discover and understand scientific literature. It goes beyond keyword matching to understand the context and meaning of research papers, providing direct links to PDFs, citation analysis, and summaries of key findings. Developed by the Allen Institute for Artificial Intelligence, it aims to accelerate scientific discovery by making research more accessible and insightful.",
-    "category": "Reference",
-    "whyItIsUseful": "While Google Scholar is widely known, Semantic Scholar offers a more nuanced approach to academic research. Its AI intelligently analyzes papers, highlighting key concepts, influential citations, and even potential future research directions. This is particularly useful for researchers trying to get up to speed on a new field or identify seminal works within a niche area. The 'citation context' feature, showing *how* a paper is cited by others, is a game-changer for understanding the impact and reception of research. It's a favorite among academics who need to dive deep into complex topics quickly and efficiently.",
-    "imageIdea": "magnifying glass over a stack of books",
-    "websiteLink": "https://www.semanticscholar.org/",
-    "type": "hidden-gem",
-    "dateAdded": "2026-05-16",
-    "screenshotUrl": "/screenshots/academic-paper-search-engine.webp",
-    "everydayUse": "You're trying to settle a friendly debate about a health fad you saw online. You're planning a group trip and need to find credible information on a niche travel topic to convince your friends. You're reviewing a colleague's project before their annual leave and want to quickly grasp the foundational research.",
-    "signals": {
-      "checkedAt": "2026-11-27"
-    }
-  },
-  {
-    "id": 801,
-    "slug": "ethical-ad-blocker-manager",
-    "name": "AdNauseam",
-    "seoTitle": "AdNauseam — Privacy-focused ad blocker",
-    "whatItDoes": "AdNauseam is a browser extension that functions as a powerful ad blocker while also acting as a privacy tool that 'clicks' on every ad shown to you, effectively obscuring your browsing habits from advertisers. It aims to disrupt the ad-tracking industry by anonymously overwhelming advertising networks with fake clicks. It's developed by privacy advocates who believe in actively pushing back against invasive online advertising practices.",
-    "category": "Productivity",
-    "whyItIsUseful": "Most users are familiar with standard ad blockers like AdBlock Plus or uBlock Origin, but AdNauseam offers a more assertive stance on privacy. By clicking on every ad it blocks, it sends a signal of 'overload' to the ad-tracking ecosystem, making it harder for companies to profile users effectively. This unique approach is favored by privacy purists and those who want to actively participate in the fight against pervasive online surveillance. It's useful for anyone who browses the web extensively and is concerned about their digital footprint, offering a dual benefit of cleaner browsing and a proactive privacy defense mechanism.",
-    "imageIdea": "shield deflecting arrows",
-    "websiteLink": "https://adnauseam.io/",
-    "type": "hidden-gem",
-    "dateAdded": "2026-05-16",
-    "screenshotUrl": "/screenshots/ethical-ad-blocker-manager.webp",
-    "everydayUse": "When you're researching a big purchase like a new car or planning a group trip and don't want prices to inflate based on your interest, you can use it. You might also reach for it when you're trying to clear out those dozens of tabs you bookmarked for later, or when handing off work before annual leave.",
-    "signals": {
-      "checkedAt": "2026-11-27"
-    }
-  },
-  {
     "id": 802,
     "slug": "statewright-visual-state-machines-for-ai",
     "name": "Statewright",
@@ -1794,13 +1758,13 @@
     "screenshotUrl": "/screenshots/incremental-computations.webp",
     "everydayUse": "You're updating a shared family budget spreadsheet, and just one expense figure changes. When calculating the total cost for a group trip, and someone adds a new meal preference.",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-10",
       "github": {
         "repo": "janestreet/incremental",
-        "stars": 1529,
-        "forks": 74,
+        "stars": 1557,
+        "forks": 79,
         "archived": false,
-        "pushedAt": "2026-07-10",
+        "pushedAt": "2026-11-03",
         "license": "MIT"
       }
     }
@@ -1820,13 +1784,13 @@
     "screenshotUrl": "/screenshots/misa77-codec.webp",
     "everydayUse": "You might use this when archiving old family photos to save space on your hard drive. It's also helpful for compressing large datasets before sharing them with a colleague or uploading them for backup.",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-10",
       "github": {
         "repo": "welcome-to-the-sunny-side/misa77",
-        "stars": 173,
-        "forks": 8,
+        "stars": 514,
+        "forks": 26,
         "archived": false,
-        "pushedAt": "2026-08-10",
+        "pushedAt": "2026-12-04",
         "license": "MIT"
       }
     }
@@ -1846,7 +1810,7 @@
     "screenshotUrl": "/screenshots/qwen-image-3-0.webp",
     "everydayUse": "You need to quickly visualize a unique concept for a blog post graphic while planning your weekend grocery list. Later, you're trying to create a fun, personalized illustration for a friend's birthday card after a long day at work.",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-10",
       "video": {
         "id": "gfb4d8qoBeU",
         "title": "[NEW] Qwen Image 3.0 First Test: Impressive Results, Redesigns & Infographics",
@@ -1870,7 +1834,7 @@
     "screenshotUrl": "/screenshots/gaussian-splat-grace-cathedral.webp",
     "everydayUse": "You're planning a family trip to San Francisco and want to give your kids a preview of what they'll see at Grace Cathedral. Or perhaps you're reminiscing about a past visit and want to virtually wander its halls again.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-10"
     }
   },
   {
@@ -1888,7 +1852,7 @@
     "screenshotUrl": "/screenshots/wasmtime-runtime.webp",
     "everydayUse": "You might use Wasmtime when you need to run a small, self-contained program for automating a personal task, like processing a batch of photos, or when you want to test out some experimental code you found online without risking your main system.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-10"
     }
   },
   {
@@ -1906,7 +1870,7 @@
     "screenshotUrl": "/screenshots/plottr.webp",
     "everydayUse": "You're stuck on how to connect your subplot to the main story for that novel you've been meaning to finish. Or perhaps you're trying to map out the character arcs for your next series before you start writing chapter one.",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-10",
       "video": {
         "id": "JHgsZA4qmbI",
         "title": "Plottr Walkthrough",
@@ -1930,7 +1894,7 @@
     "screenshotUrl": "/screenshots/focuster.webp",
     "everydayUse": "You're trying to finally tackle that pile of saved articles and find time to plan your weekend finances. When you need to carve out dedicated time for a complex project at work, or ensure a smooth handover before going on vacation, Focuster helps you fit it all in.",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-10",
       "video": {
         "id": "1ekx4Kyc93c",
         "title": "Focuster Time Management And Task List App Review",
@@ -1954,7 +1918,7 @@
     "screenshotUrl": "/screenshots/diffchecker.webp",
     "everydayUse": "You might use it to check if the final draft of a recipe is the same as your original notes before you start cooking. It's also helpful for comparing the grocery list you made with the one your partner updated for your weekend trip.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-10"
     }
   },
   {
@@ -1972,7 +1936,7 @@
     "screenshotUrl": "/screenshots/bento.webp",
     "everydayUse": "You need to quickly share your Q3 sales projections with your team before a last-minute client meeting. Or perhaps you want to compile those interesting articles you've saved into a single, easily shareable document for your book club.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-10"
     }
   },
   {
@@ -1990,7 +1954,7 @@
     "screenshotUrl": "/screenshots/hn-hall-of-fame.webp",
     "everydayUse": "When you're looking for a good read to unwind with after a long week, or when you need to quickly find a foundational article to explain a complex tech concept to a junior colleague. You might also use it to rediscover that brilliant discussion you saw months ago but can't quite recall.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-10"
     }
   },
   {
@@ -2008,7 +1972,7 @@
     "screenshotUrl": "/screenshots/quantifiable-impact-calculator.webp",
     "everydayUse": "You might use it when deciding if buying that new software subscription will actually save you money in the long run. It's also helpful when you're trying to figure out if a small side hustle is worth the time investment.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-10"
     }
   },
   {
@@ -2026,7 +1990,7 @@
     "screenshotUrl": "/screenshots/terence-tao-chatgpt-jacobian.webp",
     "everydayUse": "You're trying to explain a complex math concept to a curious teenager and want to show them how an expert approaches a difficult problem. Or perhaps you're stuck on a challenging homework problem yourself and are looking for a different perspective on problem-solving.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-10"
     }
   },
   {
@@ -2044,7 +2008,7 @@
     "screenshotUrl": "/screenshots/writing-by-hand-brain-boost.webp",
     "everydayUse": "You might reach for this when planning your weekly budget or jotting down notes during a meeting. It's also helpful for summarizing articles you intend to read later or creating a to-do list for a group project.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-10"
     }
   },
   {
@@ -2062,11 +2026,11 @@
     "screenshotUrl": "/screenshots/cactus-hybrid-ai-verification.webp",
     "everydayUse": "When drafting a crucial email to a client and wanting to double-check your facts, or when researching a complex topic for work and needing to verify the accuracy of your findings, you'd use Cactus Hybrid. It helps ensure the information you're relying on is sound before you commit to it.",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-10",
       "github": {
         "repo": "cactus-compute/cactus-hybrid",
-        "stars": 271,
-        "forks": 12,
+        "stars": 275,
+        "forks": 15,
         "archived": false,
         "pushedAt": "2026-07-23",
         "license": "MIT"
@@ -2088,7 +2052,7 @@
     "screenshotUrl": "/screenshots/flux-3-ai-model-optimization.webp",
     "everydayUse": "You need to get that AI-powered photo editor working smoothly on your laptop before the holidays. Or perhaps you're trying to make a local AI chatbot responsive enough for a quick team demo without needing a server farm.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-10"
     }
   },
   {
@@ -2106,7 +2070,7 @@
     "screenshotUrl": "/screenshots/medlineplus-drug-information.webp",
     "everydayUse": "You're packing for a group trip and want to double-check a friend's allergy medication before offering them a ride. Later, you're looking at a new over-the-counter pain reliever your neighbor recommended and want to understand its potential interactions. You might also use it when you finally get to those interesting articles about new medications you bookmarked weeks ago.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-10"
     }
   },
   {
@@ -2124,7 +2088,7 @@
     "screenshotUrl": "/screenshots/clinicaltrials-gov-study-finder.webp",
     "everydayUse": "You're researching treatment options for a family member's chronic condition and want to see what studies are currently recruiting. You're curious about the latest research on a specific medication you or someone you know is taking. You're looking for opportunities to participate in studies related to a health concern you have.",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-10",
       "video": {
         "id": "eAPeiiyJLh4",
         "title": "Part 1 -  ClinicalTrials.gov Overview",
@@ -2148,7 +2112,7 @@
     "screenshotUrl": "/screenshots/global-oil-network-simulation.webp",
     "everydayUse": "You're discussing current events with friends and want to understand the potential economic ripple effects of geopolitical tensions. When planning a lesson on global economics or supply chains, you need a tangible way to illustrate complex concepts. You're researching the vulnerability of global energy markets for a personal project.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-10"
     }
   },
   {
@@ -2166,13 +2130,13 @@
     "screenshotUrl": "/screenshots/palmier-pro-ai-video-editor.webp",
     "everydayUse": "You need to quickly edit a short clip from your weekend hike to share with friends. Later, you're assembling a quick highlight reel from a family gathering before a relative leaves town.",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-10",
       "github": {
         "repo": "palmier-io/palmier-pro",
-        "stars": 14646,
-        "forks": 1152,
+        "stars": 14843,
+        "forks": 1169,
         "archived": false,
-        "pushedAt": "2026-10-05",
+        "pushedAt": "2026-12-09",
         "license": "GPL-3.0"
       }
     }
@@ -2192,7 +2156,7 @@
     "screenshotUrl": "/screenshots/android-adb-restriction-blog.webp",
     "everydayUse": "You might use this if you're trying to access specific files on an old phone you no longer use. It could also be helpful when you need to transfer data from a broken device to a new one, bypassing typical software limitations.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-10"
     }
   },
   {
@@ -7532,6 +7496,40 @@
     "dateAdded": "2026-12-08",
     "signals": {
       "checkedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": 1261,
+    "slug": "defy-all-challenges",
+    "name": "defy all challenges",
+    "seoTitle": "defy all challenges — Microsoft ad campaign revival",
+    "whatItDoes": "This website is a revival of a defunct Microsoft Visual Studio ad campaign from 2007, originally titled 'Defy All Challenges.' The campaign used video games to illustrate the hurdles developers face. After the campaign ended, the domain lapsed and became available. The current site owner registered the domain and brought back the content, preserving a piece of tech marketing history. It offers a nostalgic look at how Microsoft promoted its developer tools in the mid-2000s.",
+    "category": "Developer",
+    "whyItIsUseful": "This site is a fascinating piece of internet archaeology and a testament to domain reclamation. It's useful for developers who remember the era and want to revisit old marketing efforts, or for those interested in the history of tech advertising. Unlike typical corporate archives, it's maintained by an individual, giving it a unique, personal touch. It's a great reminder that even seemingly 'dead' digital assets can be brought back to life and offer a unique perspective on industry trends.",
+    "everydayUse": "If you're curious about Microsoft's past developer outreach or enjoy discovering forgotten corners of the internet, this site offers a brief, engaging trip back in time to the Visual Studio campaigns of the late 2000s.",
+    "imageIdea": "retro Microsoft Visual Studio CD-ROM",
+    "websiteLink": "https://defyallchallenges.com/",
+    "type": "hidden-gem",
+    "dateAdded": "2026-12-10",
+    "signals": {
+      "checkedAt": "2026-12-10"
+    }
+  },
+  {
+    "id": 1262,
+    "slug": "firefly-loan-calculator",
+    "name": "Firefly Loan Calculator",
+    "seoTitle": "Firefly Loan Calculator — Calculate loan amortization schedule",
+    "whatItDoes": "Firefly Loan Calculator is a sophisticated, yet user-friendly, web-based tool for generating detailed amortization schedules for various loan types. It allows users to input principal amount, interest rate, loan term, and payment frequency to see exactly how their loan will be paid off over time. Developed by a financial technology enthusiast, it goes beyond basic calculators by offering features like extra payment simulations and customizable payment dates. This tool is invaluable for anyone taking out a mortgage, car loan, or personal loan and wanting a clear picture of their repayment journey.",
+    "category": "Finance",
+    "whyItIsUseful": "This calculator is a hidden gem because it provides a level of detail and flexibility often missing in simpler online tools or built-in spreadsheet functions. Users can visualize the impact of making extra payments, which is crucial for understanding how to pay down debt faster and save on interest. It's built by an individual developer passionate about financial transparency, meaning it's often updated with thoughtful features based on user feedback rather than corporate product roadmaps. Power users appreciate its ability to handle complex scenarios like bi-weekly payments or irregular payment schedules, making it more than just a basic amortization tool. Anyone who wants a truly granular understanding of their loan obligations and a practical way to model debt reduction strategies will find immense value here.",
+    "everydayUse": "You're considering buying a new car and want to see how much faster you could pay it off by adding an extra $100 to your monthly payment. You plug in the loan details to see the impact on your total interest paid and the new payoff date.",
+    "imageIdea": "ledger book with calculator",
+    "websiteLink": "https://fireflycalc.com/",
+    "type": "hidden-gem",
+    "dateAdded": "2026-12-10",
+    "signals": {
+      "checkedAt": "2026-12-10"
     }
   }
 ]
