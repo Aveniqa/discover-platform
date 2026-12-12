@@ -1,48 +1,5 @@
 [
   {
-    "id": 802,
-    "slug": "statewright-visual-state-machines-for-ai",
-    "name": "Statewright",
-    "seoTitle": "Statewright — AI agent state machines",
-    "whatItDoes": "Statewright is an open-source project that provides a visual approach to defining and managing the states of AI agents. It allows developers to create complex state machines graphically, which can then be used to control the behavior and decision-making processes of AI systems. This approach aims to make AI agents more reliable and easier to debug by clearly outlining their logic and transitions. It is particularly useful for building sophisticated AI agents that need to handle multiple conditions and react accordingly. For example, a game AI could use Statewright to manage states like 'Patrolling', 'Chasing', and 'Attacking', with clear visual transitions between them.",
-    "category": "Developer",
-    "whyItIsUseful": "For developers building AI agents, especially in complex environments like games or robotics, managing the state logic can quickly become convoluted and error-prone. Statewright addresses this by offering a visual paradigm that is far more intuitive than raw code for complex state management. This clarity reduces bugs and speeds up development by making the agent's thought process explicit and easily inspectable. Power users appreciate the ability to translate abstract AI behaviors into concrete, manageable states, leading to more robust and predictable agents. It’s an excellent tool for anyone who wants to move beyond simple if-else chains for their AI and build more sophisticated, reliable systems.",
-    "imageIdea": "network diagram flowchart",
-    "websiteLink": "https://github.com/statewright/statewright",
-    "type": "hidden-gem",
-    "dateAdded": "2026-05-17",
-    "screenshotUrl": "/screenshots/statewright-visual-state-machines-for-ai.webp",
-    "everydayUse": "You're trying to figure out how that chatbot should respond when a user asks for a refund, or when you need to decide what your smart home system does if the smoke alarm goes off. You're also looking at how your smart garden sensors should react to different weather patterns.",
-    "signals": {
-      "checkedAt": "2026-11-27",
-      "github": {
-        "repo": "statewright/statewright",
-        "stars": 512,
-        "forks": 23,
-        "archived": false,
-        "pushedAt": "2026-11-25"
-      }
-    }
-  },
-  {
-    "id": 803,
-    "slug": "zerostack-unix-inspired-coding-agent",
-    "name": "Zerostack",
-    "seoTitle": "Zerostack — Rust coding agent",
-    "whatItDoes": "Zerostack is an experimental coding agent built in pure Rust, inspired by Unix philosophy. It aims to provide a powerful and efficient environment for developers by combining elements of command-line tools and intelligent coding assistance. The core idea is to create a flexible, composable system that allows developers to build custom workflows for tasks like code generation, refactoring, and debugging. It leverages Rust's performance and safety guarantees to deliver a robust and reliable tool. A potential use case could be integrating Zerostack into a CI/CD pipeline to automatically generate boilerplate code for new features or perform automated code reviews.",
-    "category": "Developer",
-    "whyItIsUseful": "In a landscape increasingly dominated by large, often monolithic AI coding assistants, Zerostack stands out for its commitment to the Unix philosophy: small, single-purpose tools that do one thing well and can be combined. This approach offers immense flexibility and efficiency, especially for developers who prefer a more hands-on and customizable coding environment. Written in Rust, it promises speed and reliability, avoiding the bloat and potential overhead of larger AI models. For experienced developers who value granular control and performance, Zerostack represents a promising alternative for enhancing their coding workflows without sacrificing their preferred tools or methodologies. It's for those who want to build their own AI coding stack, piece by piece.",
-    "imageIdea": "gears meshing with circuit board",
-    "websiteLink": "https://crates.io/crates/zerostack/1.0.0",
-    "type": "hidden-gem",
-    "dateAdded": "2026-05-17",
-    "screenshotUrl": "/screenshots/zerostack-unix-inspired-coding-agent.webp",
-    "everydayUse": "When you're stuck on a tricky bug and need a fresh perspective on the code. When you're about to hand off a project before vacation and want to ensure the next person can easily understand and continue the work. When you've opened a dozen tabs of articles you meant to read and want help summarizing them.",
-    "signals": {
-      "checkedAt": "2026-11-27"
-    }
-  },
-  {
     "id": 804,
     "slug": "neural-net-snake-game-visualization",
     "name": "Watch a neural net learn to play Snake",
@@ -2174,7 +2131,7 @@
     "screenshotUrl": "/screenshots/claude-opus-5-announcement.webp",
     "everydayUse": "When you're stuck on a complex coding problem or need to draft a nuanced explanation for a tricky project hand-off, Claude Opus 5 can help you find clearer solutions. It's also useful for summarizing those lengthy articles you've bookmarked or brainstorming creative ideas for a personal project.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-12"
     }
   },
   {
@@ -2192,7 +2149,7 @@
     "screenshotUrl": "/screenshots/deep-math-visualizations.webp",
     "everydayUse": "You're struggling to grasp the core idea behind a machine learning algorithm for a personal project, or maybe you're helping a friend understand a tricky calculus problem for their class. You've also got a few saved articles on advanced math topics you've been meaning to explore.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-12"
     }
   },
   {
@@ -2210,7 +2167,7 @@
     "screenshotUrl": "/screenshots/semisim-animations.webp",
     "everydayUse": "You're trying to understand why that old radio still crackles, or perhaps you're helping a student with their science fair project on basic circuits. Maybe you just want to finally make sense of those electronics forums you bookmarked months ago.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-12"
     }
   },
   {
@@ -2228,7 +2185,7 @@
     "screenshotUrl": "/screenshots/brolly-weather-forecast.webp",
     "everydayUse": "You might check it before heading out for a walk on a Saturday morning, or when planning a weekend camping trip with friends. It's also useful for a quick glance before leaving work to decide if you need an umbrella.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-12"
     }
   },
   {
@@ -2246,7 +2203,7 @@
     "screenshotUrl": "/screenshots/shell-colon-trick.webp",
     "everydayUse": "When setting up a temporary variable for a Sunday budget script, or when you need to mark a placeholder in a group trip itinerary. You might use it to create a quick, empty entry in a to-do list before handing over tasks before annual leave.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-12"
     }
   },
   {
@@ -2264,7 +2221,7 @@
     "screenshotUrl": "/screenshots/context-engineering-claude-5.webp",
     "everydayUse": "You're trying to summarize a long email thread for a quick team update or needing to draft a clear hand-off document before you go on vacation. You might also use it when trying to get a complex project idea down on paper from scattered notes and browser tabs.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-12"
     }
   },
   {
@@ -2281,7 +2238,7 @@
     "dateAdded": "2026-07-26",
     "everydayUse": "When you're trying to quickly demo a song idea you have in your head before you forget it, or when you need to create a placeholder vocal track for a video project you're working on.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-12"
     }
   },
   {
@@ -2299,7 +2256,7 @@
     "screenshotUrl": "/screenshots/pgsimcity-how-postgresql-works.webp",
     "everydayUse": "When you're troubleshooting a slow query that's holding up your team's project, you might use it to see where the bottleneck is. If you're onboarding a new developer and want to explain why a certain query pattern is inefficient, you could show them the simulation.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-12"
     }
   },
   {
@@ -2317,7 +2274,7 @@
     "screenshotUrl": "/screenshots/kimi-k3-releases-on-huggingface.webp",
     "everydayUse": "You need to quickly draft a polite, professional email summarizing a client meeting before you head out for the day. Or perhaps you're trying to understand the gist of a long, technical article you saved weeks ago but never got around to reading.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-12"
     }
   },
   {
@@ -2335,7 +2292,7 @@
     "screenshotUrl": "/screenshots/reverse-minesweeper.webp",
     "everydayUse": "You're waiting for your coffee order and want a quick mental challenge. You have a few minutes before a meeting and need to shift your focus with something engaging.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-12"
     }
   },
   {
@@ -2353,7 +2310,7 @@
     "screenshotUrl": "/screenshots/physically-accurate-black-hole-in-your-room.webp",
     "everydayUse": "You might pull it up while trying to explain a complex concept to a curious child, or when you're procrastinating on your to-do list and want to explore something mind-bending for a few minutes. It's also a great way to impress friends during a casual hangout.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-12"
     }
   },
   {
@@ -2371,7 +2328,7 @@
     "screenshotUrl": "/screenshots/wayback-machine-internet-archive.webp",
     "everydayUse": "You might use it to find an old recipe you bookmarked years ago or check a past version of a company's website when researching a job. It's also useful for verifying information from an outdated article or retrieving details from a defunct blog post.",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-12",
       "video": {
         "id": "ts1tu1BiSuY",
         "title": "How to use the Wayback Machine",
@@ -2394,7 +2351,7 @@
     "dateAdded": "2026-07-28",
     "everydayUse": "You're planning a group trip to Europe and wonder how different regional accents might affect communication. While researching a historical novel set in a specific country, you need to understand how dialects might have shifted over time in that area. You're curious about the linguistic roots of a family surname and want to see where it might have originated.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-12"
     }
   },
   {
@@ -2412,13 +2369,7 @@
     "screenshotUrl": "/screenshots/lexica-art.webp",
     "everydayUse": "You're stuck on a creative block for a personal project and need inspiration. You're trying to remember a cool image you saw online last week for a work presentation. You're curious about how to achieve a specific visual style for a hobby project.",
     "signals": {
-      "checkedAt": "2026-10-28",
-      "video": {
-        "id": "LvTpoqhr2aQ",
-        "title": "Lexica Art Tutorial: Exploring the Power of Stable Diffusion Image Generation",
-        "channel": "NechEmpire",
-        "durationSec": 482
-      }
+      "checkedAt": "2026-12-12"
     }
   },
   {
@@ -2436,7 +2387,7 @@
     "screenshotUrl": "/screenshots/journaly.webp",
     "everydayUse": "You might use Journaly to jot down thoughts after a long day, or to quickly record an idea before you forget it. It's a good place to track your progress on a personal project.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-12"
     }
   },
   {
@@ -2454,7 +2405,7 @@
     "screenshotUrl": "/screenshots/wordhippo.webp",
     "everydayUse": "You're drafting an email to your boss about a project delay and need to sound professional but firm. Or perhaps you're trying to explain a complex idea in a cover letter and want to ensure your word choices are precise and impactful.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-12"
     }
   },
   {
@@ -2472,14 +2423,14 @@
     "screenshotUrl": "/screenshots/hnewhere.webp",
     "everydayUse": "You're quickly scanning Hacker News during your lunch break and want to see if an article is worth a deeper read without leaving the site. Later, you're planning that group trip and need to check a few linked travel blogs, or you're handing over your responsibilities before annual leave and want to quickly review some bookmarked threads.",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-12",
       "github": {
         "repo": "twalichiewicz/HNewhere",
-        "stars": 265,
-        "forks": 13,
+        "stars": 274,
+        "forks": 14,
         "archived": false,
-        "pushedAt": "2026-10-24",
-        "license": "MIT"
+        "pushedAt": "2026-12-04",
+        "license": "GPL-3.0"
       }
     }
   },
@@ -2498,7 +2449,7 @@
     "screenshotUrl": "/screenshots/kindle-tailscale-tricks.webp",
     "everydayUse": "You're on vacation and want to access your home server to grab a file, or perhaps you're at a coffee shop and want to securely check your bank balance without using public Wi-Fi. You might also want to quickly sync reading list articles you saved to your computer before your flight.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-12"
     }
   },
   {
@@ -2516,7 +2467,7 @@
     "screenshotUrl": "/screenshots/scene-gui-archive.webp",
     "everydayUse": "You might browse this when you're looking for inspiration for a personal project's visual style. It's a good place to revisit when you're trying to recall the aesthetic of early computer graphics for a nostalgic mood. You could also use it to find examples of minimalist design for a website you're building.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-12"
     }
   },
   {
@@ -2533,7 +2484,7 @@
     "dateAdded": "2026-07-29",
     "everydayUse": "You're trying to craft a persuasive email to your landlord about a repair. Or maybe you need to write a clear handover note for your team before you go on vacation.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-12"
     }
   },
   {
@@ -7530,6 +7481,40 @@
     "dateAdded": "2026-12-10",
     "signals": {
       "checkedAt": "2026-12-10"
+    }
+  },
+  {
+    "id": 1263,
+    "slug": "how-enigma-works",
+    "name": "German Enigma Machine Walkthrough",
+    "seoTitle": "Enigma Machine — Interactive historical cryptography",
+    "whatItDoes": "This immersive, interactive walkthrough offers a deep dive into the operational mechanics of the German Enigma machine, the complex cryptographic device central to WWII communications.  Developed by Raemond, the experience meticulously deconstructs the intricate interplay of its rotors, reflector, and plugboard system into digestible, comprehensible elements. Users can actively engage with a virtual representation of the Enigma, adjusting rotor positions, selecting different rotor orders, and configuring the plugboard.  By manipulating these settings, one can observe firsthand how specific input letters translate into a sequence of seemingly random encrypted outputs, illustrating the core principles of its electro-mechanical encryption process. It serves as a powerful educational resource, demystifying a pivotal artifact of cryptographic history.",
+    "category": "Education",
+    "whyItIsUseful": "This interactive tool transcends the limitations of purely textual or static visual explanations of the Enigma machine. It provides a dynamic, hands-on encounter with a foundational historical cipher, rendering its complexity far more accessible. This makes it an exceptionally valuable resource for students of history or computer science, cryptography enthusiasts, and anyone curious about the evolution of secure communication.  The ability to experiment directly with the virtual machine fosters a more profound understanding of the challenges faced by Allied codebreakers during the war, offering a memorable and engaging learning experience that surpasses passive reading or observation. It bridges the gap between theoretical knowledge and practical comprehension of early encryption techniques.",
+    "everydayUse": "If you're studying WWII history or learning about early cryptography, you can use this tool to actively experiment with how messages were encrypted. It's perfect for clarifying abstract concepts about substitution ciphers and the impact of mechanical complexity on security.",
+    "imageIdea": "vintage typewriter and an intricate mechanical clockwork",
+    "websiteLink": "https://raemond.com/enigma/",
+    "type": "hidden-gem",
+    "dateAdded": "2026-12-12",
+    "signals": {
+      "checkedAt": "2026-12-12"
+    }
+  },
+  {
+    "id": 1264,
+    "slug": "where-to-retire-app",
+    "name": "Where to Retire",
+    "seoTitle": "Retirement Savings — Map of financial longevity",
+    "whatItDoes": "Where to Retire is an innovative web application designed to empower individuals with a clearer vision of their retirement's global longevity. By allowing users to input detailed monthly expenses—spanning housing, food, healthcare, and other essential costs—alongside their projected annual investment returns, the platform generates a compelling, data-driven map. This interactive visualization highlights countries worldwide where retirement savings are projected to last the longest, offering a unique geographical perspective on financial independence during retirement years.",
+    "category": "Finance",
+    "whyItIsUseful": "In a crowded landscape of retirement calculators, Where to Retire distinguishes itself by integrating geographical and cost-of-living factors into its analysis. It moves beyond abstract numerical projections to provide tangible insights into how purchasing power can vary significantly across different international locales. This makes it an invaluable resource for individuals contemplating international retirement or seeking to understand the real-world impact of their savings' global reach. The tool facilitates aspirational financial planning by illustrating the diverse financial implications of retiring in various regions, fostering a more informed and strategic approach to long-term financial security.",
+    "everydayUse": "When planning for retirement, you can use this tool to explore potential locations for your golden years. If you're curious about how far your savings could stretch if you moved abroad, this app offers an insightful, visual answer.",
+    "imageIdea": "world map with financial growth charts overlaid",
+    "websiteLink": "https://wheretoretire.app/",
+    "type": "hidden-gem",
+    "dateAdded": "2026-12-12",
+    "signals": {
+      "checkedAt": "2026-12-12"
     }
   }
 ]

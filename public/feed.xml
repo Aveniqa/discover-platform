@@ -5,8 +5,24 @@
     <link>https://surfaced-x.pages.dev</link>
     <description>Fresh discoveries, trending products, hidden gems, future tech, and daily tools — curated every day.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://surfaced-x.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>llm.asm</title>
+      <link>https://surfaced-x.pages.dev/item/llm-asm-bare-metal-ai</link>
+      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/llm-asm-bare-metal-ai</guid>
+      <description>llm.asm is a groundbreaking project that redefines operating system architecture by running an AI directly on bare-metal hardware, bypassing traditional operating systems like Linux. It&apos;s an AI OS written entirely in x86-64 NASM and hand-assembled NVIDIA Ampere SASS, booting from UEFI straight onto a GPU. This system efficiently runs large language models, such as Qwen4-35B-A3B, with a substantial context window within limited VRAM, and even supports hot-reloading live C applications in a framebuffer. The project is free and open-source.</description>
+      <category>Daily Tools</category>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>iDroid</title>
+      <link>https://surfaced-x.pages.dev/item/idroid-ios-on-android</link>
+      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/idroid-ios-on-android</guid>
+      <description>iDroid allows you to run unmodified iOS applications natively on your Android device, directly on your phone&apos;s ARM64 CPU. This remarkable tool bypasses the need for flashing, rooting, or complex CPU emulation, providing a seamless experience within an ordinary app. It aims to bring the iOS environment to Android users without compromising device integrity or requiring extensive technical knowledge. Pricing is free and open-source.</description>
+      <category>Daily Tools</category>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>ung220z-tool</title>
       <link>https://surfaced-x.pages.dev/item/ung220z-tool</link>
@@ -358,6 +374,14 @@
       <media:thumbnail url="https://images.pexels.com/photos/5717758/pexels-photo-5717758.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
     </item>
     <item>
+      <title>Where to Retire</title>
+      <link>https://surfaced-x.pages.dev/item/where-to-retire-app</link>
+      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/where-to-retire-app</guid>
+      <description>Where to Retire is an innovative web application designed to empower individuals with a clearer vision of their retirement&apos;s global longevity. By allowing users to input detailed monthly expenses—spanning housing, food, healthcare, and other essential costs—alongside their projected annual investment returns, the platform generates a compelling, data-driven map. This interactive visualization highlights countries worldwide where retirement savings are projected to last the longest, offering a unique geographical perspective on financial independence during retirement years.</description>
+      <category>Hidden Gems</category>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>nxnative</title>
       <link>https://surfaced-x.pages.dev/item/nxnative</link>
       <guid isPermaLink="true">https://surfaced-x.pages.dev/item/nxnative</guid>
@@ -367,6 +391,14 @@
       <enclosure url="https://images.pexels.com/photos/34482313/pexels-photo-34482313.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
       <media:content url="https://images.pexels.com/photos/34482313/pexels-photo-34482313.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
       <media:thumbnail url="https://images.pexels.com/photos/34482313/pexels-photo-34482313.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
+    </item>
+    <item>
+      <title>German Enigma Machine Walkthrough</title>
+      <link>https://surfaced-x.pages.dev/item/how-enigma-works</link>
+      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/how-enigma-works</guid>
+      <description>This immersive, interactive walkthrough offers a deep dive into the operational mechanics of the German Enigma machine, the complex cryptographic device central to WWII communications.  Developed by Raemond, the experience meticulously deconstructs the intricate interplay of its rotors, reflector, and plugboard system into digestible, comprehensible elements. Users can actively engage with a virtual representation of the Enigma, adjusting rotor positions, selecting different rotor orders, and configuring the plugboard.  By manipulating these settings, one can observe firsthand how specific input letters translate into a sequence of seemingly random encrypted outputs, illustrating the core principles of its electro-mechanical encryption process. It serves as a powerful educational resource, demystifying a pivotal artifact of cryptographic history.</description>
+      <category>Hidden Gems</category>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Sigil</title>
@@ -473,44 +505,6 @@
       <enclosure url="https://images.pexels.com/photos/18069496/pexels-photo-18069496.png?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/png" length="0" />
       <media:content url="https://images.pexels.com/photos/18069496/pexels-photo-18069496.png?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/png" />
       <media:thumbnail url="https://images.pexels.com/photos/18069496/pexels-photo-18069496.png?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
-    </item>
-    <item>
-      <title>Draftmux</title>
-      <link>https://surfaced-x.pages.dev/item/draftmux</link>
-      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/draftmux</guid>
-      <description>Draftmux is a tool designed to help refine the text generated by AI coding agents. It addresses the common problem of awkward or imprecise language in automated outputs like PR descriptions, issue summaries, or Slack updates.  You can edit the AI&apos;s draft directly within Draftmux while seeing a live preview of how it will appear in its final destination, such as GitHub or Slack. This iterative process allows for smoother and more professional communication.</description>
-      <category>Hidden Gems</category>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Filee</title>
-      <link>https://surfaced-x.pages.dev/item/filee-converter</link>
-      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/filee-converter</guid>
-      <description>Filee is a free, open-source desktop application that allows users to convert files across a remarkable 263 different formats, all offline. Simply drag and drop your files into the intuitive interface to convert images, PDFs, Office documents (Word, Excel, PowerPoint), HWP/HWPX, videos, audio, e-books, and archives. It&apos;s designed for privacy and speed, as no files are uploaded to the cloud, and it doesn&apos;t require any additional software like Microsoft Office to perform conversions. This makes it an incredibly versatile and secure solution for everyday file management needs.</description>
-      <category>Daily Tools</category>
-      <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://images.unsplash.com/photo-1517503733723-8ea1cf616798?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3w5MTg2MDZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTMyMjgxNTB8&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
-      <media:content url="https://images.unsplash.com/photo-1517503733723-8ea1cf616798?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3w5MTg2MDZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTMyMjgxNTB8&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://images.unsplash.com/photo-1517503733723-8ea1cf616798?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3w5MTg2MDZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTMyMjgxNTB8&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
-    </item>
-    <item>
-      <title>Archive95</title>
-      <link>https://surfaced-x.pages.dev/item/archive95</link>
-      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/archive95</guid>
-      <description>Archive95 is a dedicated, independent archive focused on preserving early web content that might have been overlooked by larger, more mainstream digital archives. It actively collects and makes accessible material predating or evading common archival efforts. You can search by title, content, or URL, and it includes various formats like text, media, and even &apos;orphans&apos; and broken links, aiming for a comprehensive snapshot of a specific era of the internet.</description>
-      <category>Hidden Gems</category>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>anatomy</title>
-      <link>https://surfaced-x.pages.dev/item/anatomy-illustrations</link>
-      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/anatomy-illustrations</guid>
-      <description>Anatomy is a powerful JavaScript-based agent skill designed for creating detailed, interactive isometric illustrations of complex real-world machines and systems. It generates polished Scalable Vector Graphics (SVGs) that can be further enhanced with optional WebGL shaders and 3D effects for a dynamic visual experience. This tool is particularly adept at visualizing intricate mechanical processes and technical diagrams with a high degree of accuracy and aesthetic appeal. It&apos;s free and open-source, making advanced visualization accessible to a wide range of users.</description>
-      <category>Daily Tools</category>
-      <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://images.pexels.com/photos/221183/pexels-photo-221183.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
-      <media:content url="https://images.pexels.com/photos/221183/pexels-photo-221183.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://images.pexels.com/photos/221183/pexels-photo-221183.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
     </item>
   </channel>
 </rss>

@@ -1,47 +1,5 @@
 [
   {
-    "id": 858,
-    "slug": "obsidian-vault-sync",
-    "toolName": "Syncthing",
-    "seoTitle": "Syncthing — Open, secure, decentralized sync",
-    "whatItDoes": "Syncthing is a free and open-source continuous file synchronization program. It synchronizes files between two or more computers in real time, safely and privately. Unlike cloud-based services, Syncthing is decentralized; there is no central server, and you control your data at all times. It's ideal for synchronizing large volumes of files, including entire project folders or digital asset libraries, across multiple devices without relying on third-party cloud storage. The tool is highly configurable and excellent for ensuring that your important data is consistently backed up and accessible across your personal devices.",
-    "category": "Productivity",
-    "whyItIsUseful": "Syncthing offers a robust and secure alternative to traditional cloud synchronization services, putting users firmly in control of their data. Its decentralized architecture means your files are never uploaded to a third-party server, enhancing privacy and security, especially for sensitive information. The tool excels at keeping large folders or entire directories synchronized across multiple computers, whether they are in the same local network or spread across the globe. Users appreciate its reliability, its ability to resume interrupted transfers, and its fine-grained control over sync settings. For individuals and teams who need to manage distributed file systems, ensure consistent access to project assets, or simply want a more private way to keep their devices in sync, Syncthing is an invaluable and indispensable tool.",
-    "imageIdea": "network of connected computers files syncing",
-    "websiteLink": "https://syncthing.net/",
-    "type": "tool",
-    "dateAdded": "2026-05-19",
-    "screenshotUrl": "/screenshots/obsidian-vault-sync.webp",
-    "everydayUse": "You need to share a large set of photos from a family gathering with relatives on different devices. You're working on a project at home and want to seamlessly continue on your laptop when you go to a coffee shop. You want to ensure the latest version of your reading list is available on both your desktop and tablet.",
-    "signals": {
-      "checkedAt": "2026-10-28",
-      "video": {
-        "id": "se4V-CgO7ZM",
-        "title": "Syncthing Tutorial: Open Source & Private File Sync Made Simple",
-        "channel": "Lawrence Systems",
-        "durationSec": 1799
-      }
-    }
-  },
-  {
-    "id": 859,
-    "slug": "revolt-chat",
-    "toolName": "Revolt",
-    "seoTitle": "Revolt — Open-source chat platform",
-    "whatItDoes": "Revolt is a free and open-source chat platform that prioritizes user privacy and control, offering an alternative to mainstream messaging services. It allows users to create servers, join communities, and communicate through text and voice channels, much like other popular platforms. Revolt's core value lies in its decentralized architecture and commitment to data ownership, ensuring your conversations remain yours. It's entirely free to use, with development funded by donations and community contributions.",
-    "category": "Social",
-    "whyItIsUseful": "In an era where data privacy is increasingly a concern, Revolt offers a refreshing and empowering approach to online communication. As an open-source project, it's transparent in its operations and actively community-driven, meaning users can trust that their data is not being exploited for advertising. Its feature set is robust, supporting servers, channels, direct messages, and voice calls, making it a viable replacement for many proprietary chat applications. The ability to self-host or join community-hosted instances provides an unparalleled level of control. It’s perfect for communities, groups of friends, or individuals who want a secure, customizable, and ad-free communication experience without compromising on functionality.",
-    "imageIdea": "speech bubbles connected network dark background",
-    "websiteLink": "https://revolt.chat/",
-    "type": "tool",
-    "dateAdded": "2026-05-19",
-    "screenshotUrl": "/screenshots/revolt-chat.webp",
-    "everydayUse": "You might use Revolt to coordinate a shared grocery list with roommates or to discuss a book club's next read. It's also a good place to organize plans for a weekend camping trip with friends, keeping all the details in one secure spot.",
-    "signals": {
-      "checkedAt": "2026-10-28"
-    }
-  },
-  {
     "id": 860,
     "slug": "clipdrop-by-stability-ai",
     "toolName": "Clipdrop",
@@ -8566,6 +8524,56 @@
         "forks": 1655,
         "archived": false,
         "pushedAt": "2026-11-29",
+        "license": "MIT"
+      }
+    }
+  },
+  {
+    "id": 1299,
+    "slug": "idroid-ios-on-android",
+    "toolName": "iDroid",
+    "seoTitle": "iDroid — Run iOS natively on Android",
+    "whatItDoes": "iDroid allows you to run unmodified iOS applications natively on your Android device, directly on your phone's ARM64 CPU. This remarkable tool bypasses the need for flashing, rooting, or complex CPU emulation, providing a seamless experience within an ordinary app. It aims to bring the iOS environment to Android users without compromising device integrity or requiring extensive technical knowledge. Pricing is free and open-source.",
+    "category": "Education",
+    "whyItIsUseful": "For developers, researchers, or anyone curious about the iOS ecosystem, iDroid offers an unparalleled opportunity to explore and test iOS applications without needing a separate Apple device. Its core strength lies in its native execution and lack of emulation, which ensures performance and compatibility. This makes it an invaluable tool for understanding cross-platform development nuances or simply experiencing iOS functionalities on an Android device. It's particularly useful for educational purposes, allowing students to experiment with different mobile operating systems on a single piece of hardware. The project is actively developed, suggesting continuous improvements and broader compatibility over time.",
+    "everydayUse": "Imagine you're a student learning mobile development and want to compare how an app functions across iOS and Android. iDroid lets you run iOS apps directly on your Android phone, side-by-side with your native Android apps, for direct comparison during your study sessions.",
+    "imageIdea": "android phone displaying ios home screen",
+    "websiteLink": "https://github.com/tiann/iDroid",
+    "type": "tool",
+    "dateAdded": "2026-12-12",
+    "signals": {
+      "checkedAt": "2026-12-12",
+      "github": {
+        "repo": "tiann/iDroid",
+        "stars": 8364,
+        "forks": 891,
+        "archived": false,
+        "pushedAt": "2026-12-12",
+        "license": "GPL-3.0"
+      }
+    }
+  },
+  {
+    "id": 1300,
+    "slug": "llm-asm-bare-metal-ai",
+    "toolName": "llm.asm",
+    "seoTitle": "llm.asm — Bare-metal AI OS",
+    "whatItDoes": "llm.asm is a groundbreaking project that redefines operating system architecture by running an AI directly on bare-metal hardware, bypassing traditional operating systems like Linux. It's an AI OS written entirely in x86-64 NASM and hand-assembled NVIDIA Ampere SASS, booting from UEFI straight onto a GPU. This system efficiently runs large language models, such as Qwen4-35B-A3B, with a substantial context window within limited VRAM, and even supports hot-reloading live C applications in a framebuffer. The project is free and open-source.",
+    "category": "Education",
+    "whyItIsUseful": "This tool is for the bleeding edge of computing, offering a glimpse into a future where AI operates independently of conventional software stacks. It's incredibly useful for researchers and advanced developers interested in low-level systems programming, AI optimization, and efficient resource utilization. The ability to run complex AI models and develop applications directly on hardware without the overhead of an OS or drivers is a significant achievement. It demonstrates extreme performance gains and a novel approach to AI deployment, making it a fascinating case study for understanding the fundamental interactions between software and hardware in AI. Enthusiasts of embedded systems and high-performance computing will find immense value in its innovative architecture.",
+    "everydayUse": "For a hobbyist exploring the absolute limits of AI and hardware, llm.asm allows them to boot an AI directly onto their GPU for experimental learning, bypassing complex software setups to understand raw computational power. It's a playground for understanding how AI truly runs at its most fundamental level.",
+    "imageIdea": "gpu with glowing abstract neural network overlay",
+    "websiteLink": "https://github.com/alesha-pro/llm.asm",
+    "type": "tool",
+    "dateAdded": "2026-12-12",
+    "signals": {
+      "checkedAt": "2026-12-12",
+      "github": {
+        "repo": "alesha-pro/llm.asm",
+        "stars": 7065,
+        "forks": 1043,
+        "archived": false,
+        "pushedAt": "2026-12-12",
         "license": "MIT"
       }
     }

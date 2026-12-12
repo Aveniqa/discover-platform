@@ -48632,5 +48632,94 @@
       }
     },
     "archivedAt": "2026-12-10"
+  },
+  {
+    "id": 802,
+    "slug": "statewright-visual-state-machines-for-ai",
+    "name": "Statewright",
+    "seoTitle": "Statewright — AI agent state machines",
+    "whatItDoes": "Statewright is an open-source project that provides a visual approach to defining and managing the states of AI agents. It allows developers to create complex state machines graphically, which can then be used to control the behavior and decision-making processes of AI systems. This approach aims to make AI agents more reliable and easier to debug by clearly outlining their logic and transitions. It is particularly useful for building sophisticated AI agents that need to handle multiple conditions and react accordingly. For example, a game AI could use Statewright to manage states like 'Patrolling', 'Chasing', and 'Attacking', with clear visual transitions between them.",
+    "category": "Developer",
+    "whyItIsUseful": "For developers building AI agents, especially in complex environments like games or robotics, managing the state logic can quickly become convoluted and error-prone. Statewright addresses this by offering a visual paradigm that is far more intuitive than raw code for complex state management. This clarity reduces bugs and speeds up development by making the agent's thought process explicit and easily inspectable. Power users appreciate the ability to translate abstract AI behaviors into concrete, manageable states, leading to more robust and predictable agents. It’s an excellent tool for anyone who wants to move beyond simple if-else chains for their AI and build more sophisticated, reliable systems.",
+    "imageIdea": "network diagram flowchart",
+    "websiteLink": "https://github.com/statewright/statewright",
+    "type": "hidden-gem",
+    "dateAdded": "2026-05-17",
+    "screenshotUrl": "/screenshots/statewright-visual-state-machines-for-ai.webp",
+    "everydayUse": "You're trying to figure out how that chatbot should respond when a user asks for a refund, or when you need to decide what your smart home system does if the smoke alarm goes off. You're also looking at how your smart garden sensors should react to different weather patterns.",
+    "signals": {
+      "checkedAt": "2026-11-27",
+      "github": {
+        "repo": "statewright/statewright",
+        "stars": 512,
+        "forks": 23,
+        "archived": false,
+        "pushedAt": "2026-11-25"
+      }
+    },
+    "archivedAt": "2026-12-12"
+  },
+  {
+    "id": 803,
+    "slug": "zerostack-unix-inspired-coding-agent",
+    "name": "Zerostack",
+    "seoTitle": "Zerostack — Rust coding agent",
+    "whatItDoes": "Zerostack is an experimental coding agent built in pure Rust, inspired by Unix philosophy. It aims to provide a powerful and efficient environment for developers by combining elements of command-line tools and intelligent coding assistance. The core idea is to create a flexible, composable system that allows developers to build custom workflows for tasks like code generation, refactoring, and debugging. It leverages Rust's performance and safety guarantees to deliver a robust and reliable tool. A potential use case could be integrating Zerostack into a CI/CD pipeline to automatically generate boilerplate code for new features or perform automated code reviews.",
+    "category": "Developer",
+    "whyItIsUseful": "In a landscape increasingly dominated by large, often monolithic AI coding assistants, Zerostack stands out for its commitment to the Unix philosophy: small, single-purpose tools that do one thing well and can be combined. This approach offers immense flexibility and efficiency, especially for developers who prefer a more hands-on and customizable coding environment. Written in Rust, it promises speed and reliability, avoiding the bloat and potential overhead of larger AI models. For experienced developers who value granular control and performance, Zerostack represents a promising alternative for enhancing their coding workflows without sacrificing their preferred tools or methodologies. It's for those who want to build their own AI coding stack, piece by piece.",
+    "imageIdea": "gears meshing with circuit board",
+    "websiteLink": "https://crates.io/crates/zerostack/1.0.0",
+    "type": "hidden-gem",
+    "dateAdded": "2026-05-17",
+    "screenshotUrl": "/screenshots/zerostack-unix-inspired-coding-agent.webp",
+    "everydayUse": "When you're stuck on a tricky bug and need a fresh perspective on the code. When you're about to hand off a project before vacation and want to ensure the next person can easily understand and continue the work. When you've opened a dozen tabs of articles you meant to read and want help summarizing them.",
+    "signals": {
+      "checkedAt": "2026-11-27"
+    },
+    "archivedAt": "2026-12-12"
+  },
+  {
+    "id": 858,
+    "slug": "obsidian-vault-sync",
+    "toolName": "Syncthing",
+    "seoTitle": "Syncthing — Open, secure, decentralized sync",
+    "whatItDoes": "Syncthing is a free and open-source continuous file synchronization program. It synchronizes files between two or more computers in real time, safely and privately. Unlike cloud-based services, Syncthing is decentralized; there is no central server, and you control your data at all times. It's ideal for synchronizing large volumes of files, including entire project folders or digital asset libraries, across multiple devices without relying on third-party cloud storage. The tool is highly configurable and excellent for ensuring that your important data is consistently backed up and accessible across your personal devices.",
+    "category": "Productivity",
+    "whyItIsUseful": "Syncthing offers a robust and secure alternative to traditional cloud synchronization services, putting users firmly in control of their data. Its decentralized architecture means your files are never uploaded to a third-party server, enhancing privacy and security, especially for sensitive information. The tool excels at keeping large folders or entire directories synchronized across multiple computers, whether they are in the same local network or spread across the globe. Users appreciate its reliability, its ability to resume interrupted transfers, and its fine-grained control over sync settings. For individuals and teams who need to manage distributed file systems, ensure consistent access to project assets, or simply want a more private way to keep their devices in sync, Syncthing is an invaluable and indispensable tool.",
+    "imageIdea": "network of connected computers files syncing",
+    "websiteLink": "https://syncthing.net/",
+    "type": "tool",
+    "dateAdded": "2026-05-19",
+    "screenshotUrl": "/screenshots/obsidian-vault-sync.webp",
+    "everydayUse": "You need to share a large set of photos from a family gathering with relatives on different devices. You're working on a project at home and want to seamlessly continue on your laptop when you go to a coffee shop. You want to ensure the latest version of your reading list is available on both your desktop and tablet.",
+    "signals": {
+      "checkedAt": "2026-10-28",
+      "video": {
+        "id": "se4V-CgO7ZM",
+        "title": "Syncthing Tutorial: Open Source & Private File Sync Made Simple",
+        "channel": "Lawrence Systems",
+        "durationSec": 1799
+      }
+    },
+    "archivedAt": "2026-12-12"
+  },
+  {
+    "id": 859,
+    "slug": "revolt-chat",
+    "toolName": "Revolt",
+    "seoTitle": "Revolt — Open-source chat platform",
+    "whatItDoes": "Revolt is a free and open-source chat platform that prioritizes user privacy and control, offering an alternative to mainstream messaging services. It allows users to create servers, join communities, and communicate through text and voice channels, much like other popular platforms. Revolt's core value lies in its decentralized architecture and commitment to data ownership, ensuring your conversations remain yours. It's entirely free to use, with development funded by donations and community contributions.",
+    "category": "Social",
+    "whyItIsUseful": "In an era where data privacy is increasingly a concern, Revolt offers a refreshing and empowering approach to online communication. As an open-source project, it's transparent in its operations and actively community-driven, meaning users can trust that their data is not being exploited for advertising. Its feature set is robust, supporting servers, channels, direct messages, and voice calls, making it a viable replacement for many proprietary chat applications. The ability to self-host or join community-hosted instances provides an unparalleled level of control. It’s perfect for communities, groups of friends, or individuals who want a secure, customizable, and ad-free communication experience without compromising on functionality.",
+    "imageIdea": "speech bubbles connected network dark background",
+    "websiteLink": "https://revolt.chat/",
+    "type": "tool",
+    "dateAdded": "2026-05-19",
+    "screenshotUrl": "/screenshots/revolt-chat.webp",
+    "everydayUse": "You might use Revolt to coordinate a shared grocery list with roommates or to discuss a book club's next read. It's also a good place to organize plans for a weekend camping trip with friends, keeping all the details in one secure spot.",
+    "signals": {
+      "checkedAt": "2026-10-28"
+    },
+    "archivedAt": "2026-12-12"
   }
 ]
