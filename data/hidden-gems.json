@@ -1,49 +1,5 @@
 [
   {
-    "id": 804,
-    "slug": "neural-net-snake-game-visualization",
-    "name": "Watch a neural net learn to play Snake",
-    "seoTitle": "Neural net learns Snake",
-    "whatItDoes": "This interactive web tool, 'Watch a neural net learn to play Snake,' provides a fascinating visual demonstration of reinforcement learning in action. It allows users to observe a neural network progressively learn the game of Snake through trial and error. As the game progresses, users can see how the neural network's strategies evolve, from random movements to more sophisticated play, all within their web browser. The visualization typically includes elements showing the game state, the network's decision-making process (e.g., weights and biases), and performance metrics. It's a direct, engaging way to understand the fundamental principles of how AI learns complex tasks through experience.",
-    "category": "Entertainment",
-    "whyItIsUseful": "While many AI demonstrations exist, this tool is particularly effective because it makes an abstract concept like reinforcement learning highly tangible and engaging. Most people don't interact directly with AI learning processes, but this site lets you witness it firsthand in a familiar, simple game. The visual feedback loop is immediate and compelling, offering genuine insight into how algorithms adapt and improve. It's an excellent resource for students, hobbyists, or anyone curious about AI's learning capabilities, demystifying machine learning with a fun, interactive experience that far surpasses static diagrams or text explanations. It’s useful for grasping the core loop of learning through rewards and punishments.",
-    "imageIdea": "pixelated snake eating dots",
-    "websiteLink": "https://ppo.gradexp.xyz/",
-    "type": "hidden-gem",
-    "dateAdded": "2026-05-17",
-    "screenshotUrl": "/screenshots/neural-net-snake-game-visualization.webp",
-    "everydayUse": "You have a few minutes free while waiting for a download to finish. You're curious about AI and want to see a simple, visual example of how it learns. You're procrastinating on a task and want a quick, engaging distraction that feels educational.",
-    "signals": {
-      "checkedAt": "2026-11-27"
-    }
-  },
-  {
-    "id": 807,
-    "slug": "semble-code-search",
-    "name": "Semble",
-    "seoTitle": "Semble — Code Search for Agents",
-    "whatItDoes": "Semble is a powerful code search engine specifically designed for AI agents and developers working with large codebases. It achieves remarkable efficiency by utilizing only 2% of the tokens typically consumed by traditional tools like `grep`, making it significantly faster and more cost-effective for AI-driven code analysis.  This tool is built by MinishLab and is ideal for scenarios where an AI needs to quickly navigate and understand complex code structures without incurring massive processing costs.",
-    "category": "Developer",
-    "whyItIsUseful": "In the burgeoning field of AI code assistance, efficient code comprehension is paramount. Semble addresses this by offering a token-optimized search, a critical advantage when AI models are constrained by token limits or when dealing with computationally expensive operations.  For instance, an AI agent tasked with refactoring a large project could use Semble to rapidly identify all instances of a specific function signature or a particular library import, a process that would be prohibitively slow and costly with conventional tools.  Its focus on agents makes it a forward-thinking solution for developers building next-generation AI development workflows, saving valuable time and resources.",
-    "imageIdea": "magnifying glass over code",
-    "websiteLink": "https://github.com/MinishLab/semble",
-    "type": "hidden-gem",
-    "dateAdded": "2026-05-18",
-    "screenshotUrl": "/screenshots/semble-code-search.webp",
-    "everydayUse": "You're trying to quickly find a specific function across your company's vast internal documentation before a client call. Or perhaps you're sifting through a coworker's messy project before they go on vacation, needing to grasp the core logic without drowning in details.",
-    "signals": {
-      "checkedAt": "2026-11-27",
-      "github": {
-        "repo": "MinishLab/semble",
-        "stars": 6500,
-        "forks": 296,
-        "archived": false,
-        "pushedAt": "2026-11-27",
-        "license": "MIT"
-      }
-    }
-  },
-  {
     "id": 808,
     "slug": "auto-identity-remove",
     "name": "auto-identity-remove",
@@ -2502,13 +2458,13 @@
     "screenshotUrl": "/screenshots/turbo-fieldfare-engine.webp",
     "everydayUse": "You're trying to draft a quick email summary for your team before leaving for vacation, or perhaps you're planning a group trip and need help brainstorming itinerary ideas. You might also use it to get quick explanations for those articles you bookmarked but haven't had time to read yet.",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-15",
       "github": {
         "repo": "drumih/turbo-fieldfare",
-        "stars": 7079,
-        "forks": 457,
+        "stars": 7503,
+        "forks": 489,
         "archived": false,
-        "pushedAt": "2026-10-26",
+        "pushedAt": "2026-11-24",
         "license": "Apache-2.0"
       },
       "video": {
@@ -2534,7 +2490,7 @@
     "screenshotUrl": "/screenshots/cheapfoodmap.webp",
     "everydayUse": "You're exploring a new city and need lunch but your wallet is feeling light. Planning a weekend road trip and want to keep food costs down for the whole crew. You just got paid and want to treat yourself without overspending.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-15"
     }
   },
   {
@@ -2552,7 +2508,7 @@
     "screenshotUrl": "/screenshots/color-palette-generator-colormind.webp",
     "everydayUse": "You're updating your personal blog's theme and need some fresh accent colors that don't clash. Or perhaps you're designing a flyer for a local community bake sale and want it to look professional but inviting.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-15"
     }
   },
   {
@@ -2569,7 +2525,7 @@
     "dateAdded": "2026-07-30",
     "everydayUse": "You're quickly jotting down a useful command line trick you discovered. Later, you need to share that same snippet with a colleague working on a different project. You also use it to save that interesting article you found, knowing you'll want to revisit it when you have more time.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-15"
     }
   },
   {
@@ -2586,7 +2542,7 @@
     "dateAdded": "2026-07-30",
     "everydayUse": "You might tweak a brand's existing font for a new social media campaign, or adjust the letter spacing on headings for a personal project. If you're working on a client's logo and need a subtle font modification, this tool is for you.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-15"
     }
   },
   {
@@ -2604,7 +2560,7 @@
     "screenshotUrl": "/screenshots/deepseek-v4-flash-update.webp",
     "everydayUse": "You're trying to summarize a long research paper you meant to read last week. Or perhaps you need to quickly grasp the main points from a lengthy email thread to prepare for a meeting tomorrow. You might also use it to distill key takeaways from a podcast you listened to while commuting.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-15"
     }
   },
   {
@@ -2621,7 +2577,7 @@
     "dateAdded": "2026-07-31",
     "everydayUse": "You're wrestling with a tricky lifetime error in a new feature and need to see exactly how the compiler is interpreting your borrow rules. When a colleague hands off a complex module before their vacation, you might use it to quickly grasp its internal logic.",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-15",
       "video": {
         "id": "vAjle3c9Xqc",
         "title": "Build A Full Stack Chatbot in Rust (feat. Leptos & Rustformers)",
@@ -2645,13 +2601,13 @@
     "screenshotUrl": "/screenshots/code-server-browser.webp",
     "everydayUse": "You need to quickly fix a small bug on the company server while on vacation. You can also set up a shared coding environment for a weekend hackathon project without installing anything locally. It's useful for revisiting those articles you bookmarked to read later, but actually coding on them.",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-15",
       "github": {
         "repo": "codercom/code-server",
-        "stars": 79726,
-        "forks": 6913,
+        "stars": 80087,
+        "forks": 6939,
         "archived": false,
-        "pushedAt": "2026-10-28",
+        "pushedAt": "2026-12-15",
         "license": "MIT"
       }
     }
@@ -2671,7 +2627,7 @@
     "screenshotUrl": "/screenshots/narrative-device-finder.webp",
     "everydayUse": "You might reach for this when trying to make your travel blog post about that chaotic group trip more engaging. Or perhaps when you're struggling to add depth to that short story you're writing during your lunch break. It could also help you finally finish those articles you bookmarked for later.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-15"
     }
   },
   {
@@ -2689,7 +2645,7 @@
     "screenshotUrl": "/screenshots/hyphenator-net.webp",
     "everydayUse": "You're formatting a newsletter for your book club and need the text to align perfectly. Or, you're writing up meeting notes for a multinational team and want to ensure clear readability in a language you're less familiar with. You might even be trying to make that pile of saved articles for your blog fit neatly into a specific column.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-15"
     }
   },
   {
@@ -2706,7 +2662,7 @@
     "dateAdded": "2026-08-01",
     "everydayUse": "You might use this when drafting that budget proposal for your Sunday afternoon family meeting. Or perhaps you'll reach for it before handing off those project notes to a colleague before your vacation. It could also help you simplify those articles you've bookmarked for later.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-15"
     }
   },
   {
@@ -2723,7 +2679,7 @@
     "dateAdded": "2026-08-01",
     "everydayUse": "You're trying to make your personal blog's titles pop without resorting to flashy colors. When crafting a client email that needs to look polished and professional, you might double-check your font choices and spacing.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-15"
     }
   },
   {
@@ -2741,7 +2697,7 @@
     "screenshotUrl": "/screenshots/paper-writer.webp",
     "everydayUse": "You're staring at a blank page for that history essay due Friday, with a pile of unread articles on your desk. Or perhaps you need to quickly summarize research for a grant application before your vacation starts next week.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-15"
     }
   },
   {
@@ -2759,7 +2715,7 @@
     "screenshotUrl": "/screenshots/elevators.webp",
     "everydayUse": "You might use this when explaining to your kids why the elevator sometimes feels like it's pushing you up or pulling you down. It could also help you visualize the forces involved when planning a heavy grocery haul up to your apartment.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-15"
     }
   },
   {
@@ -2777,13 +2733,13 @@
     "screenshotUrl": "/screenshots/gander-android-file-viewer.webp",
     "everydayUse": "You're trying to find that PDF of your family's Sunday budget before reviewing it, or locate photos from a group trip shared via a link. You might also use it to open a downloaded article you saved for later reading.",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-15",
       "github": {
         "repo": "mokshablr/gander",
-        "stars": 1336,
-        "forks": 66,
+        "stars": 1508,
+        "forks": 84,
         "archived": false,
-        "pushedAt": "2026-10-28",
+        "pushedAt": "2026-12-13",
         "license": "MIT"
       }
     }
@@ -2803,13 +2759,7 @@
     "screenshotUrl": "/screenshots/seedance-2-5.webp",
     "everydayUse": "You need to quickly create a short explainer video for your team about that new project management software before your weekly sync. Or perhaps you want to make a personalized thank-you video for a client who just signed a big deal, using their company's branding.",
     "signals": {
-      "checkedAt": "2026-10-28",
-      "video": {
-        "id": "k0uqw2-a9vc",
-        "title": "ByteDance Just Revealed Seedance 2.5 - Heres Everything You Need To Know",
-        "channel": "TheAIGRID",
-        "durationSec": 597
-      }
+      "checkedAt": "2026-12-15"
     }
   },
   {
@@ -2827,7 +2777,7 @@
     "screenshotUrl": "/screenshots/victoriametrics-go-interactive-tour.webp",
     "everydayUse": "You're trying to understand a colleague's Go code before a hand-off for annual leave. Or perhaps you've bookmarked a few Go tutorials you've been meaning to get through and want a practical way to start.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-15"
     }
   },
   {
@@ -2845,7 +2795,7 @@
     "screenshotUrl": "/screenshots/zenmoney-personal-finance-tracker.webp",
     "everydayUse": "You might check Zenmoney to see if you can afford that weekend getaway with friends or to quickly figure out how much you spent on takeout last month. It's also handy for reconciling your bank statement after a busy week.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-15"
     }
   },
   {
@@ -2863,7 +2813,7 @@
     "screenshotUrl": "/screenshots/dont-be-a-meat-proxy.webp",
     "everydayUse": "When you're feeling overwhelmed by health advice and want to understand the bigger picture beyond just diet trends, this could offer a new perspective. It's useful when you're contemplating your personal choices and how they connect to your overall well-being.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-15"
     }
   },
   {
@@ -2881,7 +2831,7 @@
     "screenshotUrl": "/screenshots/isopolis-isometric-pixel-map-of-sf.webp",
     "everydayUse": "You might open Isopolis to visualize a neighborhood for a planned local outing or to find a specific spot you remember from a past visit. It's also a fun way to pass the time when you're browsing saved links about your city.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-15"
     }
   },
   {
@@ -7515,6 +7465,48 @@
     "dateAdded": "2026-12-12",
     "signals": {
       "checkedAt": "2026-12-12"
+    }
+  },
+  {
+    "id": 1265,
+    "slug": "plainprince-pwb",
+    "name": "pwb",
+    "seoTitle": "pwb — Decentralized Web & Search",
+    "whatItDoes": "pwb is a serverless peer-to-peer web system written in Rust that aims to create an internet without central servers. It features built-in decentralized search, optional identifiability, and a novel approach to indexing and domain allocation handled by the network itself. This means there are no central points of failure, no pools of redundant work, and a resilient infrastructure for publishing and discovering content. Anyone can publish .pwb sites, contributing to a more open and distributed web.",
+    "category": "Reference",
+    "whyItIsUseful": "This is a truly ambitious project for those interested in the future of the internet and decentralized technologies. Unlike many P2P projects that focus on a single function like packet routing or file storage, pwb integrates multiple core web functions into its network. Its commitment to being serverless and having search built into the network itself makes it a unique and powerful reference for understanding next-generation web architectures. It's ideal for developers, researchers, and enthusiasts looking to explore alternatives to the current centralized internet.",
+    "everydayUse": "You might use pwb to access content that is difficult to find on the regular web or to host your own resilient personal website without relying on traditional hosting providers. It's for exploring the frontiers of a truly distributed online experience.",
+    "imageIdea": "network nodes connected by light beams",
+    "websiteLink": "https://github.com/plainprince/pwb",
+    "type": "hidden-gem",
+    "dateAdded": "2026-12-15",
+    "signals": {
+      "checkedAt": "2026-12-15",
+      "github": {
+        "repo": "plainprince/pwb",
+        "stars": 183,
+        "forks": 16,
+        "archived": false,
+        "pushedAt": "2026-12-14",
+        "license": "GPL-3.0"
+      }
+    }
+  },
+  {
+    "id": 1266,
+    "slug": "no-slop-ui",
+    "name": "No Slop UI",
+    "seoTitle": "No Slop UI — Frontend Design Skill",
+    "whatItDoes": "No Slop UI is a frontend design skill designed for AI coding assistants like Claude Code and Codex. It addresses the common problem of AI-generated interfaces lacking polish or adhering to specific design principles, such as keeping owner information next to releases or maintaining filter visibility. The skill allows users to articulate their design needs more effectively to the AI, prompting it to make more refined and intuitive user interface adjustments, ultimately saving developers time on tedious front-end tweaks. It's built to improve the quality and usability of AI-assisted UI development.",
+    "category": "Developer",
+    "whyItIsUseful": "This tool is a clever solution to a growing pain point: the gap between AI-generated code and production-ready design. By providing a structured way to communicate design intent to AI models, No Slop UI significantly reduces the need for manual refinement of user interfaces. It's particularly useful for developers who are leveraging AI for rapid prototyping but want to ensure the final product is polished and user-friendly. Its focus on specific, actionable design feedback makes it a powerful asset for anyone serious about efficient AI-driven development.",
+    "everydayUse": "When using an AI coding assistant to generate a new app interface, you'd employ No Slop UI to ensure key elements like user avatars or action buttons are consistently placed. You can direct the AI to automatically adjust layouts for different screen sizes, making your designs responsive without extensive manual coding.",
+    "imageIdea": "clean UI mockups with clear labels",
+    "websiteLink": "https://no-slop-ui.dev/",
+    "type": "hidden-gem",
+    "dateAdded": "2026-12-15",
+    "signals": {
+      "checkedAt": "2026-12-15"
     }
   }
 ]

@@ -1,55 +1,5 @@
 [
   {
-    "id": 860,
-    "slug": "clipdrop-by-stability-ai",
-    "toolName": "Clipdrop",
-    "seoTitle": "Clipdrop — AI Image Editing Tools",
-    "whatItDoes": "Clipdrop is a suite of AI-powered tools designed to enhance and manipulate images with remarkable ease. It offers features like background removal, object removal, upscaling, relighting, and even generating images from text prompts. These tools leverage advanced artificial intelligence to perform complex editing tasks in seconds, making professional-level image manipulation accessible to everyone. Clipdrop offers a freemium model, with a limited number of free uses for each tool and subscription tiers for unlimited access and higher resolutions. It's exceptionally good at quickly achieving polished visual results without technical expertise.",
-    "category": "Design",
-    "whyItIsUseful": "Clipdrop democratizes image editing and creation, putting powerful AI tools at your fingertips. Whether you're a small business owner needing product photos with clean backgrounds, a content creator looking to enhance visuals, or simply someone who wants to quickly edit personal photos, Clipdrop streamlines the process. Its background removal is exceptionally precise, and the object removal feature can salvage otherwise imperfect shots. The ability to upscale images without significant quality loss is invaluable for repurposing older or lower-resolution assets. For those exploring creative ideas, the text-to-image generation opens up new avenues for visual expression. It dramatically reduces the time and cost associated with traditional graphic design software and services, empowering individuals and small teams to produce professional-looking visuals efficiently.",
-    "imageIdea": "laptop screen showing photo editing software",
-    "websiteLink": "https://clipdrop.co/",
-    "type": "tool",
-    "dateAdded": "2026-05-19",
-    "screenshotUrl": "/screenshots/clipdrop-by-stability-ai.webp",
-    "everydayUse": "You need to quickly remove a logo from a product photo for a small business website. Or maybe you want to make a blurry vacation snapshot sharp enough to share with family. You could also be tidying up a cluttered background in a photo for your personal blog.",
-    "signals": {
-      "checkedAt": "2026-10-28"
-    }
-  },
-  {
-    "id": 861,
-    "slug": "ponytail-ai-developer-lazy",
-    "toolName": "ponytail",
-    "seoTitle": "ponytail — AI agent for lazy developers",
-    "whatItDoes": "ponytail is a fascinating JavaScript project that aims to make your AI agents think like the laziest, yet most senior, developer in the room. The core philosophy is that the best code is the code that never has to be written. It encourages developers to leverage AI for tasks like refactoring, optimization, and even generating tests, but with a focus on minimizing the actual code produced. This approach promotes elegant solutions and efficient development cycles. The project is open-source and built on a strong community foundation.",
-    "category": "Developer",
-    "whyItIsUseful": "For developers, ponytail offers a unique perspective on productivity by championing the principle of 'less is more' when it comes to code. By framing AI as a tool to find the most efficient solutions, it encourages smarter problem-solving and a reduction in unnecessary complexity. Imagine an AI that helps you refactor existing code into a simpler, more maintainable form, or one that identifies and eliminates redundant logic. This not only saves development time but also leads to more robust and understandable software. It's particularly valuable for senior developers looking to instill best practices and for teams aiming to streamline their coding workflows.",
-    "imageIdea": "computer screen with minimalistic code",
-    "websiteLink": "https://github.com/DietrichGebert/ponytail",
-    "type": "tool",
-    "dateAdded": "2026-07-01",
-    "screenshotUrl": "/screenshots/ponytail-ai-developer-lazy.webp",
-    "everydayUse": "When you're staring at that massive refactor you've been putting off, or trying to optimize a slow function before a critical demo, ponytail can help you find the simplest AI-assisted solution. It's also useful when you need to generate unit tests for a complex component without writing a single line of boilerplate.",
-    "signals": {
-      "checkedAt": "2026-10-28",
-      "github": {
-        "repo": "DietrichGebert/ponytail",
-        "stars": 179171,
-        "forks": 9817,
-        "archived": false,
-        "pushedAt": "2026-10-18",
-        "license": "MIT"
-      },
-      "video": {
-        "id": "2xuFcmUAQUc",
-        "title": "This Claude Code Plugin Writes 94% Less Code (ponytail)",
-        "channel": "Better Stack",
-        "durationSec": 607
-      }
-    }
-  },
-  {
     "id": 862,
     "slug": "unlimited-ocr-parsing-ai",
     "toolName": "Unlimited-OCR",
@@ -8576,6 +8526,54 @@
         "pushedAt": "2026-12-12",
         "license": "MIT"
       }
+    }
+  },
+  {
+    "id": 1301,
+    "slug": "rscode",
+    "toolName": "RSCode",
+    "seoTitle": "RSCode — VS Code, rebuilt in Rust",
+    "whatItDoes": "RSCode is a revolutionary reimagining of Visual Studio Code, meticulously rebuilt from the ground up in the Rust programming language. It leverages the GPUI framework for a native application experience, offering the same familiar interface, keyboard shortcuts, mouse controls, and settings that developers have come to rely on. While the core workbench, editor, and services are written in Rust, extensions function seamlessly within VS Code's established extension host environment, powered by Bun. This approach ensures a highly performant and efficient development environment without compromising on existing workflows or plugin compatibility.",
+    "category": "Developer",
+    "whyItIsUseful": "For developers seeking a more performant and potentially more stable IDE experience, RSCode presents a compelling alternative. By rebuilding a beloved tool in Rust, it aims to deliver enhanced speed and resource efficiency, which can significantly improve the development workflow, especially on less powerful hardware or when working with large projects. The commitment to maintaining full VS Code extension compatibility means users don't have to sacrifice their existing toolchain. This project is particularly valuable for those interested in the intersection of modern systems programming languages and mainstream developer tools, offering a glimpse into the future of IDE architecture.",
+    "everydayUse": "When you're tired of your current code editor feeling sluggish, or when you want to explore a bleeding-edge development tool that promises a snappier experience. It's for the developer who enjoys tinkering with new tech and wants a more performant native application for their daily coding tasks.",
+    "imageIdea": "rust programming language code editor",
+    "websiteLink": "https://github.com/rokartur/rscode",
+    "type": "tool",
+    "dateAdded": "2026-12-15",
+    "signals": {
+      "checkedAt": "2026-12-15",
+      "github": {
+        "repo": "rokartur/rscode",
+        "stars": 9532,
+        "forks": 527,
+        "archived": false,
+        "pushedAt": "2026-12-14",
+        "license": "Apache-2.0"
+      },
+      "video": {
+        "id": "NZO2JalvIHg",
+        "title": "RSCode GitHub Uses Native Rust for Offline Editing",
+        "channel": "Alex Hitt",
+        "durationSec": 520
+      }
+    }
+  },
+  {
+    "id": 1302,
+    "slug": "bond",
+    "toolName": "Bond",
+    "seoTitle": "Bond — AI manager for work",
+    "whatItDoes": "Bond is an intelligent AI manager designed to streamline your professional life by consolidating tasks from various communication channels into a single, prioritized to-do list. It automatically parses emails, Slack messages, and meeting notes, transforming them into actionable items that dynamically update throughout the day. This ensures you never miss a crucial task or follow-up. Bond offers features like chat integration, a dynamic to-do list, weekly planning assistance, and the ability to set routines and labels, all while remembering what's been done.",
+    "category": "Productivity",
+    "whyItIsUseful": "Bond offers a significant productivity boost by acting as an intelligent central hub for work-related tasks, saving users from the mental overhead of tracking information across disparate platforms. Its ability to auto-prioritize and update your to-do list means you can focus on execution rather than organization. For professionals juggling multiple projects and constant communication streams, Bond's proactive approach to task management is invaluable. It's particularly beneficial for Mac users with Apple silicon, providing a deeply integrated experience, but also offers a browser version for wider accessibility.",
+    "everydayUse": "Imagine starting your workday and instantly seeing a clear, prioritized list of what needs your attention, compiled from yesterday's emails and Slack threads. Or, before leaving for vacation, knowing all handoff items are captured and organized, ensuring a smooth transition.",
+    "imageIdea": "ai assistant organizing digital tasks",
+    "websiteLink": "https://www.producthunt.com/r/7YMQ3OX44BLXCB",
+    "type": "tool",
+    "dateAdded": "2026-12-15",
+    "signals": {
+      "checkedAt": "2026-12-15"
     }
   }
 ]

@@ -48721,5 +48721,103 @@
       "checkedAt": "2026-10-28"
     },
     "archivedAt": "2026-12-12"
+  },
+  {
+    "id": 804,
+    "slug": "neural-net-snake-game-visualization",
+    "name": "Watch a neural net learn to play Snake",
+    "seoTitle": "Neural net learns Snake",
+    "whatItDoes": "This interactive web tool, 'Watch a neural net learn to play Snake,' provides a fascinating visual demonstration of reinforcement learning in action. It allows users to observe a neural network progressively learn the game of Snake through trial and error. As the game progresses, users can see how the neural network's strategies evolve, from random movements to more sophisticated play, all within their web browser. The visualization typically includes elements showing the game state, the network's decision-making process (e.g., weights and biases), and performance metrics. It's a direct, engaging way to understand the fundamental principles of how AI learns complex tasks through experience.",
+    "category": "Entertainment",
+    "whyItIsUseful": "While many AI demonstrations exist, this tool is particularly effective because it makes an abstract concept like reinforcement learning highly tangible and engaging. Most people don't interact directly with AI learning processes, but this site lets you witness it firsthand in a familiar, simple game. The visual feedback loop is immediate and compelling, offering genuine insight into how algorithms adapt and improve. It's an excellent resource for students, hobbyists, or anyone curious about AI's learning capabilities, demystifying machine learning with a fun, interactive experience that far surpasses static diagrams or text explanations. It’s useful for grasping the core loop of learning through rewards and punishments.",
+    "imageIdea": "pixelated snake eating dots",
+    "websiteLink": "https://ppo.gradexp.xyz/",
+    "type": "hidden-gem",
+    "dateAdded": "2026-05-17",
+    "screenshotUrl": "/screenshots/neural-net-snake-game-visualization.webp",
+    "everydayUse": "You have a few minutes free while waiting for a download to finish. You're curious about AI and want to see a simple, visual example of how it learns. You're procrastinating on a task and want a quick, engaging distraction that feels educational.",
+    "signals": {
+      "checkedAt": "2026-11-27"
+    },
+    "archivedAt": "2026-12-15"
+  },
+  {
+    "id": 807,
+    "slug": "semble-code-search",
+    "name": "Semble",
+    "seoTitle": "Semble — Code Search for Agents",
+    "whatItDoes": "Semble is a powerful code search engine specifically designed for AI agents and developers working with large codebases. It achieves remarkable efficiency by utilizing only 2% of the tokens typically consumed by traditional tools like `grep`, making it significantly faster and more cost-effective for AI-driven code analysis.  This tool is built by MinishLab and is ideal for scenarios where an AI needs to quickly navigate and understand complex code structures without incurring massive processing costs.",
+    "category": "Developer",
+    "whyItIsUseful": "In the burgeoning field of AI code assistance, efficient code comprehension is paramount. Semble addresses this by offering a token-optimized search, a critical advantage when AI models are constrained by token limits or when dealing with computationally expensive operations.  For instance, an AI agent tasked with refactoring a large project could use Semble to rapidly identify all instances of a specific function signature or a particular library import, a process that would be prohibitively slow and costly with conventional tools.  Its focus on agents makes it a forward-thinking solution for developers building next-generation AI development workflows, saving valuable time and resources.",
+    "imageIdea": "magnifying glass over code",
+    "websiteLink": "https://github.com/MinishLab/semble",
+    "type": "hidden-gem",
+    "dateAdded": "2026-05-18",
+    "screenshotUrl": "/screenshots/semble-code-search.webp",
+    "everydayUse": "You're trying to quickly find a specific function across your company's vast internal documentation before a client call. Or perhaps you're sifting through a coworker's messy project before they go on vacation, needing to grasp the core logic without drowning in details.",
+    "signals": {
+      "checkedAt": "2026-11-27",
+      "github": {
+        "repo": "MinishLab/semble",
+        "stars": 6500,
+        "forks": 296,
+        "archived": false,
+        "pushedAt": "2026-11-27",
+        "license": "MIT"
+      }
+    },
+    "archivedAt": "2026-12-15"
+  },
+  {
+    "id": 860,
+    "slug": "clipdrop-by-stability-ai",
+    "toolName": "Clipdrop",
+    "seoTitle": "Clipdrop — AI Image Editing Tools",
+    "whatItDoes": "Clipdrop is a suite of AI-powered tools designed to enhance and manipulate images with remarkable ease. It offers features like background removal, object removal, upscaling, relighting, and even generating images from text prompts. These tools leverage advanced artificial intelligence to perform complex editing tasks in seconds, making professional-level image manipulation accessible to everyone. Clipdrop offers a freemium model, with a limited number of free uses for each tool and subscription tiers for unlimited access and higher resolutions. It's exceptionally good at quickly achieving polished visual results without technical expertise.",
+    "category": "Design",
+    "whyItIsUseful": "Clipdrop democratizes image editing and creation, putting powerful AI tools at your fingertips. Whether you're a small business owner needing product photos with clean backgrounds, a content creator looking to enhance visuals, or simply someone who wants to quickly edit personal photos, Clipdrop streamlines the process. Its background removal is exceptionally precise, and the object removal feature can salvage otherwise imperfect shots. The ability to upscale images without significant quality loss is invaluable for repurposing older or lower-resolution assets. For those exploring creative ideas, the text-to-image generation opens up new avenues for visual expression. It dramatically reduces the time and cost associated with traditional graphic design software and services, empowering individuals and small teams to produce professional-looking visuals efficiently.",
+    "imageIdea": "laptop screen showing photo editing software",
+    "websiteLink": "https://clipdrop.co/",
+    "type": "tool",
+    "dateAdded": "2026-05-19",
+    "screenshotUrl": "/screenshots/clipdrop-by-stability-ai.webp",
+    "everydayUse": "You need to quickly remove a logo from a product photo for a small business website. Or maybe you want to make a blurry vacation snapshot sharp enough to share with family. You could also be tidying up a cluttered background in a photo for your personal blog.",
+    "signals": {
+      "checkedAt": "2026-10-28"
+    },
+    "archivedAt": "2026-12-15"
+  },
+  {
+    "id": 861,
+    "slug": "ponytail-ai-developer-lazy",
+    "toolName": "ponytail",
+    "seoTitle": "ponytail — AI agent for lazy developers",
+    "whatItDoes": "ponytail is a fascinating JavaScript project that aims to make your AI agents think like the laziest, yet most senior, developer in the room. The core philosophy is that the best code is the code that never has to be written. It encourages developers to leverage AI for tasks like refactoring, optimization, and even generating tests, but with a focus on minimizing the actual code produced. This approach promotes elegant solutions and efficient development cycles. The project is open-source and built on a strong community foundation.",
+    "category": "Developer",
+    "whyItIsUseful": "For developers, ponytail offers a unique perspective on productivity by championing the principle of 'less is more' when it comes to code. By framing AI as a tool to find the most efficient solutions, it encourages smarter problem-solving and a reduction in unnecessary complexity. Imagine an AI that helps you refactor existing code into a simpler, more maintainable form, or one that identifies and eliminates redundant logic. This not only saves development time but also leads to more robust and understandable software. It's particularly valuable for senior developers looking to instill best practices and for teams aiming to streamline their coding workflows.",
+    "imageIdea": "computer screen with minimalistic code",
+    "websiteLink": "https://github.com/DietrichGebert/ponytail",
+    "type": "tool",
+    "dateAdded": "2026-07-01",
+    "screenshotUrl": "/screenshots/ponytail-ai-developer-lazy.webp",
+    "everydayUse": "When you're staring at that massive refactor you've been putting off, or trying to optimize a slow function before a critical demo, ponytail can help you find the simplest AI-assisted solution. It's also useful when you need to generate unit tests for a complex component without writing a single line of boilerplate.",
+    "signals": {
+      "checkedAt": "2026-10-28",
+      "github": {
+        "repo": "DietrichGebert/ponytail",
+        "stars": 179171,
+        "forks": 9817,
+        "archived": false,
+        "pushedAt": "2026-10-18",
+        "license": "MIT"
+      },
+      "video": {
+        "id": "2xuFcmUAQUc",
+        "title": "This Claude Code Plugin Writes 94% Less Code (ponytail)",
+        "channel": "Better Stack",
+        "durationSec": 607
+      }
+    },
+    "archivedAt": "2026-12-15"
   }
 ]

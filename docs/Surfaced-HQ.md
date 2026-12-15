@@ -1,7 +1,7 @@
 ---
 title: Surfaced HQ
 type: dashboard
-updated: 2026-12-12
+updated: 2026-12-15
 tags: [surfaced, dashboard, generated]
 ---
 
@@ -16,9 +16,9 @@ tags: [surfaced, dashboard, generated]
 | | |
 |---|---|
 | **Live items** | **791** (386 hidden gems · 405 daily tools) |
-| **Last edition** | 2026-12-12 (4 items) |
-| **Archive** | 3137 items — permanent, keeps `/item/<slug>` alive for search |
-| **Real screenshots** | 628/791 (79%) |
+| **Last edition** | 2026-12-15 (4 items) |
+| **Archive** | 3141 items — permanent, keeps `/item/<slug>` alive for search |
+| **Real screenshots** | 624/791 (79%) |
 | **Cached photos** | 4377 |
 | **Live items missing a link** | 3 ⚠️ |
 | **Archived items without a source** | 360 (ledgered as unverifiable — do not retry) |
@@ -26,11 +26,11 @@ tags: [surfaced, dashboard, generated]
 ## Catalogue lean
 
 - **Developer** — 223
-- **Productivity** — 110
-- **Reference** — 76
+- **Productivity** — 111
+- **Reference** — 77
 - **Education** — 68
-- **Design** — 68
-- **Entertainment** — 66
+- **Design** — 67
+- **Entertainment** — 65
 - **Writing** — 62
 - **Social** — 41
 

@@ -1,19 +1,19 @@
 [
   {
-    "slug": "where-to-retire-app",
-    "title": "Where to Retire",
+    "slug": "no-slop-ui",
+    "title": "No Slop UI",
     "category": "hidden-gems",
     "categoryLabel": "Hidden Gem",
-    "description": "Where to Retire is an innovative web application designed to empower individuals with a clearer vision of their retireme",
+    "description": "No Slop UI is a frontend design skill designed for AI coding assistants like Claude Code and Codex. It addresses the com",
     "badge": null,
     "type": "hidden-gem"
   },
   {
-    "slug": "llm-asm-bare-metal-ai",
-    "title": "llm.asm",
+    "slug": "bond",
+    "title": "Bond",
     "category": "daily-tools",
     "categoryLabel": "Daily Tool",
-    "description": "llm.asm is a groundbreaking project that redefines operating system architecture by running an AI directly on bare-metal",
+    "description": "Bond is an intelligent AI manager designed to streamline your professional life by consolidating tasks from various comm",
     "badge": null,
     "type": "tool"
   }
