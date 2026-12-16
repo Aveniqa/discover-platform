@@ -5,8 +5,24 @@
     <link>https://surfaced-x.pages.dev</link>
     <description>Fresh discoveries, trending products, hidden gems, future tech, and daily tools — curated every day.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://surfaced-x.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>tailremote</title>
+      <link>https://surfaced-x.pages.dev/item/tailremote</link>
+      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/tailremote</guid>
+      <description>Tailremote is a cutting-edge, high-performance remote desktop application engineered for exceptional speed and ultra-low latency. Its core strength lies in its remarkably small native host, measuring just 0.5 MB, which allows for swift and unobtrusive deployment on any target machine.  Tailremote is designed to operate seamlessly over Tailscale, facilitating secure, direct connections between devices, or through a standard local area network. The application prioritizes delivering a butter-smooth user experience, aiming to make remote access feel as instantaneous and responsive as if the user were physically present at the computer. It is an open-source project, freely available for all users.</description>
+      <category>Daily Tools</category>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>freefall</title>
+      <link>https://surfaced-x.pages.dev/item/freefall</link>
+      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/freefall</guid>
+      <description>Freefall is an open-source voice and screen agent for macOS, positioning itself as an alternative to tools like OpenAI Skydive. It allows users to interact with their computer using natural language commands, automating various tasks. The agent works with any AI model, offering flexibility for users. It aims to streamline workflows by enabling conversational control over your Mac. Freefall is free to use.</description>
+      <category>Daily Tools</category>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Bond</title>
       <link>https://surfaced-x.pages.dev/item/bond</link>
@@ -346,6 +362,14 @@
       <media:thumbnail url="https://images.unsplash.com/photo-1599413722590-6d5f382480db?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3w5MTg2MDZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTQyNTk1MTV8&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
     </item>
     <item>
+      <title>AMDA</title>
+      <link>https://surfaced-x.pages.dev/item/amda</link>
+      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/amda</guid>
+      <description>AMDA is a lean, pure Rust runtime and compiler that enables the execution of unmodified NVIDIA CUDA binaries on AMD GPUs. It achieves this without relying on ROCm or nvcc, instead interacting directly with the Linux kernel via HSA interfaces. Developed as a compact solution, the core runtime is exceptionally small, making it ideal for environments where space is a premium. This tool is for developers and researchers who need to leverage their AMD hardware for CUDA-accelerated tasks without the overhead or compatibility issues often associated with traditional CUDA setups.</description>
+      <category>Hidden Gems</category>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Couchers.org</title>
       <link>https://surfaced-x.pages.dev/item/couchers-social-network</link>
       <guid isPermaLink="true">https://surfaced-x.pages.dev/item/couchers-social-network</guid>
@@ -355,6 +379,14 @@
       <enclosure url="https://images.pexels.com/photos/2882669/pexels-photo-2882669.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
       <media:content url="https://images.pexels.com/photos/2882669/pexels-photo-2882669.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
       <media:thumbnail url="https://images.pexels.com/photos/2882669/pexels-photo-2882669.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
+    </item>
+    <item>
+      <title>Laser Grid</title>
+      <link>https://surfaced-x.pages.dev/item/laser-grid</link>
+      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/laser-grid</guid>
+      <description>Laser Grid is a free, browser-based logic puzzle game where players manipulate mirrors, portals, and other elements to guide lasers to their targets. It features a progression of chapters and increasingly complex levels, designed to challenge spatial reasoning and problem-solving skills. The game offers a save link to resume progress and achievements for completing levels perfectly. Created by a developer who enjoys crafting engaging puzzle experiences, it provides a mentally stimulating pastime directly within your web browser.</description>
+      <category>Hidden Gems</category>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>DeepSeek SuperAgent Prototype</title>
@@ -461,44 +493,6 @@
       <enclosure url="https://images.pexels.com/photos/730922/pancakes-food-eat-breakfast-730922.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
       <media:content url="https://images.pexels.com/photos/730922/pancakes-food-eat-breakfast-730922.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
       <media:thumbnail url="https://images.pexels.com/photos/730922/pancakes-food-eat-breakfast-730922.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
-    </item>
-    <item>
-      <title>defy all challenges</title>
-      <link>https://surfaced-x.pages.dev/item/defy-all-challenges</link>
-      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/defy-all-challenges</guid>
-      <description>This website is a revival of a defunct Microsoft Visual Studio ad campaign from 2007, originally titled &apos;Defy All Challenges.&apos; The campaign used video games to illustrate the hurdles developers face. After the campaign ended, the domain lapsed and became available. The current site owner registered the domain and brought back the content, preserving a piece of tech marketing history. It offers a nostalgic look at how Microsoft promoted its developer tools in the mid-2000s.</description>
-      <category>Hidden Gems</category>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>DeepInfer</title>
-      <link>https://surfaced-x.pages.dev/item/deepinfer</link>
-      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/deepinfer</guid>
-      <description>DeepInfer is a cutting-edge, high-performance inference framework specifically designed for large-scale deployment of DeepSeek models. It is built in Python and optimized to maximize throughput and minimize latency for complex deep learning workloads. The framework is open-source and free to use, offering advanced features for efficient model execution in production environments. It excels at handling batched inference requests with optimal resource utilization.</description>
-      <category>Daily Tools</category>
-      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://pixabay.com/get/ge7c5d9c12c4fa2c45ca4292dbb71704bef677d0c551c79887f036004597b7d51228bab19e5500050d70bc8470e6d3ee942e5ee2fa641ed7fa30488f4ca24ae7d_1280.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://pixabay.com/get/ge7c5d9c12c4fa2c45ca4292dbb71704bef677d0c551c79887f036004597b7d51228bab19e5500050d70bc8470e6d3ee942e5ee2fa641ed7fa30488f4ca24ae7d_1280.jpg" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://pixabay.com/get/ge7c5d9c12c4fa2c45ca4292dbb71704bef677d0c551c79887f036004597b7d51228bab19e5500050d70bc8470e6d3ee942e5ee2fa641ed7fa30488f4ca24ae7d_1280.jpg" />
-    </item>
-    <item>
-      <title>Pryzmera</title>
-      <link>https://surfaced-x.pages.dev/item/pryzmera</link>
-      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/pryzmera</guid>
-      <description>Pryzmera redefines PDF viewing speed by employing advanced GPU acceleration for exceptional rendering performance.  This technology allows for fluid, lag-free panning and zooming, even with exceptionally large and complex documents.  Whether tackling multi-hundred-page technical manuals or intricate CAD drawings, Pryzmera delivers a remarkably responsive experience.  In addition to its visual fluidity, the application boasts lightning-fast text search functionality, capable of locating information within massive PDFs in mere milliseconds.  Its core mission is to eliminate the common frustrations associated with slow and unresponsive PDF viewers, providing a seamless interaction with digital documents.</description>
-      <category>Hidden Gems</category>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>gpu-unlock</title>
-      <link>https://surfaced-x.pages.dev/item/gpu-unlock-performance-booster</link>
-      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/gpu-unlock-performance-booster</guid>
-      <description>gpu-unlock is a C-based utility designed to significantly boost the AI performance of select NVIDIA GeForce graphics cards, specifically targeting the 20, 30, and 40 series. It addresses a common limitation where these GPUs operate at half speed for AI tasks, unlocking up to 2x the FP16, BF16, and TF32 tensor throughput. This tool is essential for individuals and professionals working with demanding AI workloads, machine learning models, and deep learning applications who want to maximize their hardware&apos;s potential without purchasing more expensive professional-grade GPUs.</description>
-      <category>Daily Tools</category>
-      <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://images.pexels.com/photos/40325296/pexels-photo-40325296.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
-      <media:content url="https://images.pexels.com/photos/40325296/pexels-photo-40325296.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://images.pexels.com/photos/40325296/pexels-photo-40325296.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
     </item>
   </channel>
 </rss>

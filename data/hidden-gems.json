@@ -1,49 +1,5 @@
 [
   {
-    "id": 808,
-    "slug": "auto-identity-remove",
-    "name": "auto-identity-remove",
-    "seoTitle": "Auto Identity Remove — Data Broker Opt-Outs",
-    "whatItDoes": "This open-source project, developed by Stephen L. Thorn, automates the process of opting out of approximately 500 different data broker sites. It aims to help individuals reclaim their digital privacy by systematically removing their personal information from these commercial data aggregators.  The tool provides a way to combat the pervasive collection and sale of personal data by making the opt-out process more manageable.",
-    "category": "Productivity",
-    "whyItIsUseful": "The digital footprint we leave behind can be vast and often exploited by data brokers. Manually opting out of hundreds of these sites is an incredibly tedious and time-consuming endeavor. 'auto-identity-remove' democratizes privacy by offering a programmatic solution to a widespread problem.  It's particularly valuable for individuals who are concerned about their online privacy and wish to take concrete steps to reduce their exposure.  Power users can benefit from its scriptable nature, allowing for scheduled or recurring opt-out attempts, ensuring a more persistent defense against data collection.",
-    "imageIdea": "shredded document with lock symbol",
-    "websiteLink": "https://github.com/stephenlthorn/auto-identity-remove",
-    "type": "hidden-gem",
-    "dateAdded": "2026-05-18",
-    "screenshotUrl": "/screenshots/auto-identity-remove.webp",
-    "everydayUse": "You might start running auto-identity-remove after a stressful tax season to clean up your digital footprint. It's also a good tool to use before a major life event, like moving to a new city.",
-    "signals": {
-      "checkedAt": "2026-11-27",
-      "github": {
-        "repo": "stephenlthorn/auto-identity-remove",
-        "stars": 910,
-        "forks": 58,
-        "archived": false,
-        "pushedAt": "2026-11-23",
-        "license": "MIT"
-      }
-    }
-  },
-  {
-    "id": 809,
-    "slug": "gencad",
-    "name": "GenCAD",
-    "seoTitle": "GenCAD — CAD for Generative Design",
-    "whatItDoes": "GenCAD is an open-source framework for generative design, enabling users to create complex CAD models through programmatic means. Built by GenCAD contributors, it allows for the exploration of design spaces by defining parameters and constraints, which the system then uses to generate a multitude of potential designs. This is particularly useful for engineers and designers looking to optimize parts for performance, material usage, or manufacturing processes.",
-    "category": "Developer",
-    "whyItIsUseful": "While many mainstream CAD tools offer parametric design, GenCAD pushes the boundaries by embracing a truly generative approach. This means it's not just about modifying existing designs but about creating entirely new ones based on specified goals and rules. Engineers can use it to automatically generate lightweight yet structurally sound components for aerospace or automotive applications, or to discover novel forms that would be difficult to conceive manually. Its open-source nature fosters community contribution and adaptation, making it a flexible and powerful tool for those who need to iterate rapidly on design possibilities.",
-    "imageIdea": "3D printed lattice structure",
-    "websiteLink": "https://gencad.github.io/",
-    "type": "hidden-gem",
-    "dateAdded": "2026-05-18",
-    "screenshotUrl": "/screenshots/gencad.webp",
-    "everydayUse": "You might use GenCAD when trying to find the most material-efficient bracket design for a standard shelf you're building. It's also helpful when you need to generate several variations of a custom furniture leg to fit different table heights for your workshop.",
-    "signals": {
-      "checkedAt": "2026-11-27"
-    }
-  },
-  {
     "id": 810,
     "slug": "burn-baby-burn",
     "name": "Burn, baby, burn (those tokens)",
@@ -2849,13 +2805,7 @@
     "screenshotUrl": "/screenshots/openaps-network.webp",
     "everydayUse": "When you're planning a weekend getaway and need to adjust your basal rates for travel, or when you're meeting friends for dinner and want to proactively manage your glucose levels before the meal.",
     "signals": {
-      "checkedAt": "2026-10-28",
-      "video": {
-        "id": "Jsy-fitD_20",
-        "title": "#WeAreNotWaiting: Using Open Source to Change Healthcare - Dana Lewis, OpenAPS",
-        "channel": "Lucidworks",
-        "durationSec": 2065
-      }
+      "checkedAt": "2026-12-16"
     }
   },
   {
@@ -2873,7 +2823,7 @@
     "screenshotUrl": "/screenshots/healthdata-gov.webp",
     "everydayUse": "You might check HealthData.gov when researching local health trends for a community project or comparing disease outbreak statistics before planning a family vacation. It's also useful when preparing for a hand-off before annual leave, ensuring colleagues have access to relevant public health data.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-16"
     }
   },
   {
@@ -2891,7 +2841,7 @@
     "screenshotUrl": "/screenshots/llms-reward-expertise.webp",
     "everydayUse": "You're drafting a complex report and need to verify specific industry standards mentioned in your research notes. When planning a specialized hobby project, you want to ensure your technical approach aligns with the latest best practices from experienced practitioners.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-16"
     }
   },
   {
@@ -2909,13 +2859,13 @@
     "screenshotUrl": "/screenshots/swiftlet-run-llm-locally.webp",
     "everydayUse": "You might use Swiftlet to quickly draft a personalized itinerary for a weekend trip to the mountains, or to brainstorm creative subject lines for a personal newsletter you're planning. It's also helpful for summarizing those tech articles you've bookmarked for later.",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-16",
       "github": {
         "repo": "leonickson1/Swiftlet",
-        "stars": 664,
-        "forks": 40,
+        "stars": 672,
+        "forks": 42,
         "archived": false,
-        "pushedAt": "2026-09-27",
+        "pushedAt": "2026-11-17",
         "license": "Apache-2.0"
       }
     }
@@ -2935,7 +2885,7 @@
     "screenshotUrl": "/screenshots/scientific-illustration-viewer.webp",
     "everydayUse": "You might use it when planning a biology lesson for your class, or when you're curious about a specific organ system you encountered in a documentary. It's also helpful when reviewing complex diagrams for a medical quiz.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-16"
     }
   },
   {
@@ -2953,7 +2903,7 @@
     "screenshotUrl": "/screenshots/stateless-mcp.webp",
     "everydayUse": "You're trying to quickly analyze a mountain of customer feedback before a big meeting. Later, you need to draft several personalized outreach messages for a sales campaign without manually tracking each conversation.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-16"
     }
   },
   {
@@ -2970,7 +2920,7 @@
     "dateAdded": "2026-08-05",
     "everydayUse": "You might use Eternal35 to give your vacation photos a vintage vibe for your family album. It's perfect for adding a touch of nostalgia to portraits you're sharing with friends. You could also apply it to those artistic shots you're considering for your personal blog.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-16"
     }
   },
   {
@@ -2988,7 +2938,7 @@
     "screenshotUrl": "/screenshots/text-to-soundscape-generator.webp",
     "everydayUse": "You need background music for that indie film project you're editing on a tight deadline. You're trying to brainstorm a catchy jingle for your small business's new ad campaign. You want to create a unique soundtrack for your upcoming D&D session.",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-16",
       "video": {
         "id": "svwrt95NPb4",
         "title": "Aiva for AI Music Composition Honest Review - Watch Before Using",
@@ -3012,7 +2962,7 @@
     "everydayUse": "You might use it to understand how your neighborhood has changed over the decades while planning a local history project. Or, when reviewing your city's development plans, you could see how past growth patterns might influence future zoning decisions.",
     "screenshotUrl": "/screenshots/interactive-historical-maps.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-16"
     }
   },
   {
@@ -3030,12 +2980,12 @@
     "screenshotUrl": "/screenshots/generative-art-playground.webp",
     "everydayUse": "When planning a fictional character for your next story or needing a unique avatar for a gaming profile, you might turn to Artbreeder. If you're looking for inspiration for a mood board or want to visualize an abstract concept for a presentation, this tool can help.",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-16",
       "video": {
-        "id": "IlrMkHaCosw",
-        "title": "Introduction to Artbreeder",
-        "channel": "Artbreeder",
-        "durationSec": 240
+        "id": "zQgzyTztFRQ",
+        "title": "Three Minutes of Unnerving ArtBreeder Images",
+        "channel": "THE JACOB",
+        "durationSec": 181
       }
     }
   },
@@ -3054,13 +3004,13 @@
     "screenshotUrl": "/screenshots/kakehashi.webp",
     "everydayUse": "You might use Kakehashi to test a macOS app you're developing on your Linux ARM server before handing it off to a colleague. It could also be useful for running a specific macOS utility you need for personal projects while primarily using Linux.",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-16",
       "github": {
         "repo": "wie-project/kakehashi",
-        "stars": 442,
+        "stars": 450,
         "forks": 10,
         "archived": false,
-        "pushedAt": "2026-09-17",
+        "pushedAt": "2026-12-10",
         "license": "Apache-2.0"
       }
     }
@@ -3080,7 +3030,7 @@
     "screenshotUrl": "/screenshots/crime-pays-but-botany-doesnt.webp",
     "everydayUse": "You're looking for something interesting to read during your commute or while waiting for an appointment. You have a few browser tabs open with articles you meant to get to, but you want a curated selection instead of random links. You want to explore a niche topic that you can't easily find elsewhere.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-16"
     }
   },
   {
@@ -3097,7 +3047,7 @@
     "dateAdded": "2026-08-06",
     "everydayUse": "You might use it to untangle who knows whom in a large family reunion group chat. It could help you see how your book club's reading list recommendations are spreading. It could also reveal how your colleagues are connected when you're trying to understand a project's informal communication lines.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-16"
     }
   },
   {
@@ -3115,7 +3065,7 @@
     "screenshotUrl": "/screenshots/archive-is.webp",
     "everydayUse": "When you find a crucial article for your Sunday budget planning but want to ensure it's there later, you can use it. You might also archive a promising recipe you found while cooking or a vital piece of information from a forum before logging off.",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-16",
       "video": {
         "id": "mLhQe1_X_Ws",
         "title": "the Internet Archive is in peril",
@@ -3138,7 +3088,7 @@
     "dateAdded": "2026-08-06",
     "everydayUse": "You're looking for a new place to discuss your favorite hobby, tired of the same old echo chamber. Maybe you're planning a group trip and want to find an instance where people are sharing travel tips.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-16"
     }
   },
   {
@@ -3156,7 +3106,7 @@
     "screenshotUrl": "/screenshots/etymonline.webp",
     "everydayUse": "You might use it when you're confused by an unfamiliar word in a book or article. It's also helpful when you're writing and want to be sure you're using a word with the correct historical nuance.",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-16",
       "video": {
         "id": "BrVPYwfHneg",
         "title": "Etymology of 'language' using etymonline com, the Online Etymology Dictionary",
@@ -3180,7 +3130,7 @@
     "screenshotUrl": "/screenshots/mythology-the-new-world-encyclopedia.webp",
     "everydayUse": "You might consult this when planning a themed party and need inspiration for decorations or activities. It could also be helpful when explaining a movie's plot to someone who hasn't seen it and you need to reference its mythological underpinnings.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-16"
     }
   },
   {
@@ -3198,7 +3148,7 @@
     "screenshotUrl": "/screenshots/the-digital-public-library-of-america.webp",
     "everydayUse": "You need to quickly find a historical photograph for a school project, or you're curious about local history for a weekend road trip and want to see digitized primary sources. You might also use it to find a specific digitized book you saw mentioned in an article but forgot to save.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-16"
     }
   },
   {
@@ -3216,7 +3166,7 @@
     "screenshotUrl": "/screenshots/deepseek-v4-flash-0731.webp",
     "everydayUse": "You're trying to draft a polite but firm email to your landlord about a repair request. Or maybe you're overwhelmed by a dozen open browser tabs and need help summarizing the articles you meant to read.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-16"
     }
   },
   {
@@ -3234,13 +3184,7 @@
     "screenshotUrl": "/screenshots/anytype-personal-knowledge-tool.webp",
     "everydayUse": "You're planning a group trip and need to track shared expenses and booking details. You're also looking for a better way to organize those interesting articles you've bookmarked to read later.",
     "signals": {
-      "checkedAt": "2026-10-28",
-      "video": {
-        "id": "rgBS46Scw4Q",
-        "title": "Our Review: Testing the PARA Method in Anytype",
-        "channel": "Anytype",
-        "durationSec": 691
-      }
+      "checkedAt": "2026-12-16"
     }
   },
   {
@@ -7507,6 +7451,48 @@
     "dateAdded": "2026-12-15",
     "signals": {
       "checkedAt": "2026-12-15"
+    }
+  },
+  {
+    "id": 1267,
+    "slug": "laser-grid",
+    "name": "Laser Grid",
+    "seoTitle": "Laser Grid — Browser-based logic puzzle game",
+    "whatItDoes": "Laser Grid is a free, browser-based logic puzzle game where players manipulate mirrors, portals, and other elements to guide lasers to their targets. It features a progression of chapters and increasingly complex levels, designed to challenge spatial reasoning and problem-solving skills. The game offers a save link to resume progress and achievements for completing levels perfectly. Created by a developer who enjoys crafting engaging puzzle experiences, it provides a mentally stimulating pastime directly within your web browser.",
+    "category": "Entertainment",
+    "whyItIsUseful": "This game is a hidden gem for puzzle enthusiasts who appreciate elegant design and satisfying challenge without intrusive ads or complex installations. Its strength lies in its pure, distilled puzzle mechanics that become more intricate as you advance, demanding creative thinking. Unlike many mobile puzzle games, it avoids pay-to-win elements, focusing instead on rewarding skillful play. Power users appreciate the ability to share progress via save links and the intellectual satisfaction of mastering its mechanics. It's ideal for anyone seeking a focused, deep mental workout that feels both accessible and rewarding.",
+    "everydayUse": "You might open Laser Grid during a short break to clear your head, or on a quiet evening when you want to engage your mind with a series of clever challenges. It's perfect for that moment you need a mental reset, offering a rewarding experience that doesn't demand your full attention for hours.",
+    "imageIdea": "laser beam reflecting off a mirror",
+    "websiteLink": "https://lasergrid.app/?from=rd-hn2",
+    "type": "hidden-gem",
+    "dateAdded": "2026-12-16",
+    "signals": {
+      "checkedAt": "2026-12-16"
+    }
+  },
+  {
+    "id": 1268,
+    "slug": "amda",
+    "name": "AMDA",
+    "seoTitle": "AMDA — Run CUDA on AMD GPUs",
+    "whatItDoes": "AMDA is a lean, pure Rust runtime and compiler that enables the execution of unmodified NVIDIA CUDA binaries on AMD GPUs. It achieves this without relying on ROCm or nvcc, instead interacting directly with the Linux kernel via HSA interfaces. Developed as a compact solution, the core runtime is exceptionally small, making it ideal for environments where space is a premium. This tool is for developers and researchers who need to leverage their AMD hardware for CUDA-accelerated tasks without the overhead or compatibility issues often associated with traditional CUDA setups.",
+    "category": "Developer",
+    "whyItIsUseful": "AMDA is a significant breakthrough for developers working with CUDA applications on AMD hardware, offering a drastically simplified and more efficient alternative to complex SDKs. Its primary advantage is its minimal footprint – the core runtime is mere megabytes, a stark contrast to the gigabytes required by ROCm. This makes it incredibly practical for embedded systems or systems with limited storage. Users who have struggled with ROCm's installation and compatibility issues will find AMDA a breath of fresh air. It empowers those with AMD GPUs to tap into the vast ecosystem of CUDA libraries and tools without compromise.",
+    "everydayUse": "You'd reach for AMDA when you need to run a specific CUDA-accelerated machine learning model or scientific simulation on your AMD-powered workstation without the hassle of setting up a full ROCm environment. It allows you to quickly test and deploy CUDA binaries, saving significant setup time and disk space.",
+    "imageIdea": "AMD Radeon GPU with NVIDIA CUDA logo overlay",
+    "websiteLink": "https://github.com/cleett/amda",
+    "type": "hidden-gem",
+    "dateAdded": "2026-12-16",
+    "signals": {
+      "checkedAt": "2026-12-16",
+      "github": {
+        "repo": "cleett/amda",
+        "stars": 168,
+        "forks": 7,
+        "archived": false,
+        "pushedAt": "2026-12-16",
+        "license": "Apache-2.0"
+      }
     }
   }
 ]

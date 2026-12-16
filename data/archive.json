@@ -48819,5 +48819,97 @@
       }
     },
     "archivedAt": "2026-12-15"
+  },
+  {
+    "id": 808,
+    "slug": "auto-identity-remove",
+    "name": "auto-identity-remove",
+    "seoTitle": "Auto Identity Remove — Data Broker Opt-Outs",
+    "whatItDoes": "This open-source project, developed by Stephen L. Thorn, automates the process of opting out of approximately 500 different data broker sites. It aims to help individuals reclaim their digital privacy by systematically removing their personal information from these commercial data aggregators.  The tool provides a way to combat the pervasive collection and sale of personal data by making the opt-out process more manageable.",
+    "category": "Productivity",
+    "whyItIsUseful": "The digital footprint we leave behind can be vast and often exploited by data brokers. Manually opting out of hundreds of these sites is an incredibly tedious and time-consuming endeavor. 'auto-identity-remove' democratizes privacy by offering a programmatic solution to a widespread problem.  It's particularly valuable for individuals who are concerned about their online privacy and wish to take concrete steps to reduce their exposure.  Power users can benefit from its scriptable nature, allowing for scheduled or recurring opt-out attempts, ensuring a more persistent defense against data collection.",
+    "imageIdea": "shredded document with lock symbol",
+    "websiteLink": "https://github.com/stephenlthorn/auto-identity-remove",
+    "type": "hidden-gem",
+    "dateAdded": "2026-05-18",
+    "screenshotUrl": "/screenshots/auto-identity-remove.webp",
+    "everydayUse": "You might start running auto-identity-remove after a stressful tax season to clean up your digital footprint. It's also a good tool to use before a major life event, like moving to a new city.",
+    "signals": {
+      "checkedAt": "2026-11-27",
+      "github": {
+        "repo": "stephenlthorn/auto-identity-remove",
+        "stars": 910,
+        "forks": 58,
+        "archived": false,
+        "pushedAt": "2026-11-23",
+        "license": "MIT"
+      }
+    },
+    "archivedAt": "2026-12-16"
+  },
+  {
+    "id": 809,
+    "slug": "gencad",
+    "name": "GenCAD",
+    "seoTitle": "GenCAD — CAD for Generative Design",
+    "whatItDoes": "GenCAD is an open-source framework for generative design, enabling users to create complex CAD models through programmatic means. Built by GenCAD contributors, it allows for the exploration of design spaces by defining parameters and constraints, which the system then uses to generate a multitude of potential designs. This is particularly useful for engineers and designers looking to optimize parts for performance, material usage, or manufacturing processes.",
+    "category": "Developer",
+    "whyItIsUseful": "While many mainstream CAD tools offer parametric design, GenCAD pushes the boundaries by embracing a truly generative approach. This means it's not just about modifying existing designs but about creating entirely new ones based on specified goals and rules. Engineers can use it to automatically generate lightweight yet structurally sound components for aerospace or automotive applications, or to discover novel forms that would be difficult to conceive manually. Its open-source nature fosters community contribution and adaptation, making it a flexible and powerful tool for those who need to iterate rapidly on design possibilities.",
+    "imageIdea": "3D printed lattice structure",
+    "websiteLink": "https://gencad.github.io/",
+    "type": "hidden-gem",
+    "dateAdded": "2026-05-18",
+    "screenshotUrl": "/screenshots/gencad.webp",
+    "everydayUse": "You might use GenCAD when trying to find the most material-efficient bracket design for a standard shelf you're building. It's also helpful when you need to generate several variations of a custom furniture leg to fit different table heights for your workshop.",
+    "signals": {
+      "checkedAt": "2026-11-27"
+    },
+    "archivedAt": "2026-12-16"
+  },
+  {
+    "id": 862,
+    "slug": "unlimited-ocr-parsing-ai",
+    "toolName": "Unlimited-OCR",
+    "seoTitle": "Unlimited-OCR — One-shot long-horizon parsing",
+    "whatItDoes": "Unlimited-OCR is a powerful Python-based open-source project that heralds a new era of 'one-shot long-horizon parsing' using AI. It enables highly efficient and accurate optical character recognition (OCR) capable of processing extensive documents or images in a single pass. This goes beyond typical OCR by offering sophisticated parsing capabilities, allowing for the extraction of complex data structures and contextual information from large volumes of text. It's designed to handle diverse document types and layouts with remarkable precision, making it a significant advancement in document intelligence.",
+    "category": "Developer",
+    "whyItIsUseful": "This tool is incredibly useful for anyone dealing with large amounts of scanned documents, PDFs, or images that contain critical information. Think of legal firms processing case files, researchers analyzing historical texts, or businesses digitizing archives. Unlimited-OCR can extract and structure data from these sources with unparalleled efficiency, saving countless hours of manual data entry and analysis. Its 'one-shot' capability means it can process an entire document at once, understanding relationships between different parts of the text. This is a game-changer for automating data extraction and unlocking insights from unstructured information.",
+    "imageIdea": "document scanning machine with data streams",
+    "websiteLink": "https://github.com/baidu/Unlimited-OCR",
+    "type": "tool",
+    "dateAdded": "2026-07-01",
+    "screenshotUrl": "/screenshots/unlimited-ocr-parsing-ai.webp",
+    "everydayUse": "You need to quickly extract all text from a stack of old receipts for your Sunday budget. When planning a group trip, you want to pull all the addresses from a scanned itinerary. You might use it to process a long document before handing off to a colleague before annual leave.",
+    "signals": {
+      "checkedAt": "2026-10-28",
+      "github": {
+        "repo": "baidu/Unlimited-OCR",
+        "stars": 29512,
+        "forks": 3140,
+        "archived": false,
+        "pushedAt": "2026-10-28",
+        "license": "MIT"
+      }
+    },
+    "archivedAt": "2026-12-16"
+  },
+  {
+    "id": 863,
+    "slug": "fundraisly-ai-fundraising-agent",
+    "toolName": "Fundraisly",
+    "seoTitle": "Fundraisly — AI agent for fundraising",
+    "whatItDoes": "Fundraisly is an advanced AI agent specifically designed to revolutionize the fundraising process for startups and businesses. It leverages vast datasets of over 300,000 investors and millions of deals to meticulously identify relevant investors actively funding companies in your specific niche. More importantly, it maps out warm introduction pathways from your existing network to these potential investors, significantly increasing the chances of securing meetings. This intelligent agent automates much of the tedious research and outreach involved in fundraising, allowing entrepreneurs to focus on building their business.",
+    "category": "Finance",
+    "whyItIsUseful": "For entrepreneurs and startup founders, fundraising is often a time-consuming and challenging endeavor. Fundraisly tackles this head-on by providing an AI-powered solution that dramatically streamlines the investor identification and outreach process. Its ability to analyze investor trends, identify active funders, and suggest warm introductions is invaluable. This tool can save founders weeks or even months of research and networking, allowing them to connect with the right investors more efficiently. It's an essential tool for anyone seeking venture capital or angel investment, helping to bridge the gap between innovative ideas and the funding needed to bring them to life.",
+    "imageIdea": "startup pitch deck with investment graph",
+    "websiteLink": "https://www.producthunt.com/r/SH5BHT7UOKB2F5",
+    "type": "tool",
+    "dateAdded": "2026-07-01",
+    "screenshotUrl": "/screenshots/fundraisly-ai-fundraising-agent.webp",
+    "everydayUse": "You're trying to figure out how to get your side hustle funded and need to find angel investors who are actually interested in your industry. You're looking for the quickest way to connect with people who have a track record of supporting businesses like yours.",
+    "signals": {
+      "checkedAt": "2026-10-28"
+    },
+    "archivedAt": "2026-12-16"
   }
 ]

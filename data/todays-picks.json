@@ -1,19 +1,19 @@
 [
   {
-    "slug": "no-slop-ui",
-    "title": "No Slop UI",
+    "slug": "amda",
+    "title": "AMDA",
     "category": "hidden-gems",
     "categoryLabel": "Hidden Gem",
-    "description": "No Slop UI is a frontend design skill designed for AI coding assistants like Claude Code and Codex. It addresses the com",
+    "description": "AMDA is a lean, pure Rust runtime and compiler that enables the execution of unmodified NVIDIA CUDA binaries on AMD GPUs",
     "badge": null,
     "type": "hidden-gem"
   },
   {
-    "slug": "bond",
-    "title": "Bond",
+    "slug": "tailremote",
+    "title": "tailremote",
     "category": "daily-tools",
     "categoryLabel": "Daily Tool",
-    "description": "Bond is an intelligent AI manager designed to streamline your professional life by consolidating tasks from various comm",
+    "description": "Tailremote is a cutting-edge, high-performance remote desktop application engineered for exceptional speed and ultra-low",
     "badge": null,
     "type": "tool"
   }

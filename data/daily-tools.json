@@ -1,49 +1,5 @@
 [
   {
-    "id": 862,
-    "slug": "unlimited-ocr-parsing-ai",
-    "toolName": "Unlimited-OCR",
-    "seoTitle": "Unlimited-OCR — One-shot long-horizon parsing",
-    "whatItDoes": "Unlimited-OCR is a powerful Python-based open-source project that heralds a new era of 'one-shot long-horizon parsing' using AI. It enables highly efficient and accurate optical character recognition (OCR) capable of processing extensive documents or images in a single pass. This goes beyond typical OCR by offering sophisticated parsing capabilities, allowing for the extraction of complex data structures and contextual information from large volumes of text. It's designed to handle diverse document types and layouts with remarkable precision, making it a significant advancement in document intelligence.",
-    "category": "Developer",
-    "whyItIsUseful": "This tool is incredibly useful for anyone dealing with large amounts of scanned documents, PDFs, or images that contain critical information. Think of legal firms processing case files, researchers analyzing historical texts, or businesses digitizing archives. Unlimited-OCR can extract and structure data from these sources with unparalleled efficiency, saving countless hours of manual data entry and analysis. Its 'one-shot' capability means it can process an entire document at once, understanding relationships between different parts of the text. This is a game-changer for automating data extraction and unlocking insights from unstructured information.",
-    "imageIdea": "document scanning machine with data streams",
-    "websiteLink": "https://github.com/baidu/Unlimited-OCR",
-    "type": "tool",
-    "dateAdded": "2026-07-01",
-    "screenshotUrl": "/screenshots/unlimited-ocr-parsing-ai.webp",
-    "everydayUse": "You need to quickly extract all text from a stack of old receipts for your Sunday budget. When planning a group trip, you want to pull all the addresses from a scanned itinerary. You might use it to process a long document before handing off to a colleague before annual leave.",
-    "signals": {
-      "checkedAt": "2026-10-28",
-      "github": {
-        "repo": "baidu/Unlimited-OCR",
-        "stars": 29512,
-        "forks": 3140,
-        "archived": false,
-        "pushedAt": "2026-10-28",
-        "license": "MIT"
-      }
-    }
-  },
-  {
-    "id": 863,
-    "slug": "fundraisly-ai-fundraising-agent",
-    "toolName": "Fundraisly",
-    "seoTitle": "Fundraisly — AI agent for fundraising",
-    "whatItDoes": "Fundraisly is an advanced AI agent specifically designed to revolutionize the fundraising process for startups and businesses. It leverages vast datasets of over 300,000 investors and millions of deals to meticulously identify relevant investors actively funding companies in your specific niche. More importantly, it maps out warm introduction pathways from your existing network to these potential investors, significantly increasing the chances of securing meetings. This intelligent agent automates much of the tedious research and outreach involved in fundraising, allowing entrepreneurs to focus on building their business.",
-    "category": "Finance",
-    "whyItIsUseful": "For entrepreneurs and startup founders, fundraising is often a time-consuming and challenging endeavor. Fundraisly tackles this head-on by providing an AI-powered solution that dramatically streamlines the investor identification and outreach process. Its ability to analyze investor trends, identify active funders, and suggest warm introductions is invaluable. This tool can save founders weeks or even months of research and networking, allowing them to connect with the right investors more efficiently. It's an essential tool for anyone seeking venture capital or angel investment, helping to bridge the gap between innovative ideas and the funding needed to bring them to life.",
-    "imageIdea": "startup pitch deck with investment graph",
-    "websiteLink": "https://www.producthunt.com/r/SH5BHT7UOKB2F5",
-    "type": "tool",
-    "dateAdded": "2026-07-01",
-    "screenshotUrl": "/screenshots/fundraisly-ai-fundraising-agent.webp",
-    "everydayUse": "You're trying to figure out how to get your side hustle funded and need to find angel investors who are actually interested in your industry. You're looking for the quickest way to connect with people who have a track record of supporting businesses like yours.",
-    "signals": {
-      "checkedAt": "2026-10-28"
-    }
-  },
-  {
     "id": 864,
     "slug": "upstrema-inbox-human-agent",
     "toolName": "Upstream",
@@ -8574,6 +8530,68 @@
     "dateAdded": "2026-12-15",
     "signals": {
       "checkedAt": "2026-12-15"
+    }
+  },
+  {
+    "id": 1303,
+    "slug": "freefall",
+    "toolName": "freefall",
+    "seoTitle": "freefall — Voice Screen Agent macOS",
+    "whatItDoes": "Freefall is an open-source voice and screen agent for macOS, positioning itself as an alternative to tools like OpenAI Skydive. It allows users to interact with their computer using natural language commands, automating various tasks. The agent works with any AI model, offering flexibility for users. It aims to streamline workflows by enabling conversational control over your Mac. Freefall is free to use.",
+    "category": "Productivity",
+    "whyItIsUseful": "For macOS users looking to enhance their productivity through voice commands, Freefall offers a powerful and customizable solution. Its ability to integrate with any AI model means users aren't locked into a specific provider and can leverage their preferred language models. The core value lies in its potential to automate repetitive tasks and provide hands-free computer operation, which is invaluable for accessibility or when multitasking. Its open-source nature fosters community development and transparency. Power users and those with specific workflow automation needs will find this particularly beneficial.",
+    "everydayUse": "You can use Freefall to ask your Mac to open specific applications, find files, or even draft simple emails, all without touching your keyboard. Imagine needing to quickly pull up a document while your hands are full or dictating a quick note without interrupting your current focus.",
+    "imageIdea": "macOS laptop with voice wave animation",
+    "websiteLink": "https://github.com/walidboulanouar/freefall",
+    "type": "tool",
+    "dateAdded": "2026-12-16",
+    "signals": {
+      "checkedAt": "2026-12-16",
+      "github": {
+        "repo": "walidboulanouar/freefall",
+        "stars": 17308,
+        "forks": 3097,
+        "archived": false,
+        "pushedAt": "2026-12-16",
+        "license": "MIT"
+      },
+      "video": {
+        "id": "0NoopUimVs0",
+        "title": "Freefall Review: I Tested the Free OpenAI Skydive Alternative",
+        "channel": "RainyTech",
+        "durationSec": 461
+      }
+    }
+  },
+  {
+    "id": 1304,
+    "slug": "tailremote",
+    "toolName": "tailremote",
+    "seoTitle": "tailremote — Fast Remote Desktop",
+    "whatItDoes": "Tailremote is a cutting-edge, high-performance remote desktop application engineered for exceptional speed and ultra-low latency. Its core strength lies in its remarkably small native host, measuring just 0.5 MB, which allows for swift and unobtrusive deployment on any target machine.  Tailremote is designed to operate seamlessly over Tailscale, facilitating secure, direct connections between devices, or through a standard local area network. The application prioritizes delivering a butter-smooth user experience, aiming to make remote access feel as instantaneous and responsive as if the user were physically present at the computer. It is an open-source project, freely available for all users.",
+    "category": "Productivity",
+    "whyItIsUseful": "Tailremote offers significant utility for individuals and professionals who require frequent and responsive remote access to other computers. Its minimal footprint ensures quick setup and minimal resource consumption, making it an efficient solution for diverse environments. The ultra-low latency performance is a critical advantage, enabling seamless interaction for demanding tasks such as real-time editing, coding, or troubleshooting across multiple devices.  The integrated support for Tailscale enhances connectivity by providing a secure and effortless way to bridge remote machines without complex network configurations. This makes Tailremote an invaluable tool for IT administrators managing systems, developers accessing their workstations, or any user needing reliable and fast remote control.",
+    "everydayUse": "If you need to access your work computer from home to finish a task, or help a family member troubleshoot an issue on their PC, Tailremote provides a quick and responsive connection. It makes remote support or accessing your own files from afar feel nearly instant.",
+    "imageIdea": "network nodes connecting laptops",
+    "websiteLink": "https://github.com/LewisOrton/tailremote",
+    "type": "tool",
+    "dateAdded": "2026-12-16",
+    "signals": {
+      "checkedAt": "2026-12-16",
+      "github": {
+        "repo": "LewisOrton/tailremote",
+        "stars": 8795,
+        "forks": 738,
+        "archived": false,
+        "pushedAt": "2026-12-16",
+        "license": "AGPL-3.0"
+      },
+      "video": {
+        "id": "NkotjNKb9P4",
+        "title": "TailRemote REVIEW | 0.5MB Remote Desktop for Mac & Windows",
+        "channel": "Prime Guides ",
+        "durationSec": 100
+      }
     }
   }
 ]
