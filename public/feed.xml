@@ -5,8 +5,24 @@
     <link>https://surfaced-x.pages.dev</link>
     <description>Fresh discoveries, trending products, hidden gems, future tech, and daily tools — curated every day.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://surfaced-x.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Game-Anything</title>
+      <link>https://surfaced-x.pages.dev/item/game-anything</link>
+      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/game-anything</guid>
+      <description>Game-Anything is an AI-native gaming platform that transforms any learning objective into an interactive game. It empowers users to create personalized educational experiences by turning abstract concepts or skills into engaging gameplay. The platform leverages AI to generate game mechanics, challenges, and content tailored to the specific learning material. It&apos;s free to use and aims to make learning more enjoyable and effective through a &quot;learn by playing, play by learning&quot; philosophy. A quick start is available via npx.</description>
+      <category>Daily Tools</category>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>vodka</title>
+      <link>https://surfaced-x.pages.dev/item/vodka</link>
+      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/vodka</guid>
+      <description>vodka is a high-performance, standalone Windows x64 fork of larp, designed to run Xbox Series titles on PC. It focuses on optimizing rendered frame rates, ensuring VRAM stability, and simplifying PC setup for gamers. Users supply their own copy of the Xbox Series game. This compatibility layer utilizes hand-written or adapted HLSL shaders to achieve its functionality, offering a way to experience console games on a different platform with enhanced performance characteristics. It is a free and open-source project.</description>
+      <category>Daily Tools</category>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>tailremote</title>
       <link>https://surfaced-x.pages.dev/item/tailremote</link>
@@ -340,6 +356,14 @@
       <media:thumbnail url="https://images.pexels.com/photos/27141303/pexels-photo-27141303.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
     </item>
     <item>
+      <title>Egron</title>
+      <link>https://surfaced-x.pages.dev/item/egron</link>
+      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/egron</guid>
+      <description>Egron is a free and open-source firewall and network monitoring application for macOS, drawing inspiration from established tools like Little Snitch. Developed by Azzurriii, Egron empowers users with fine-grained control over all outgoing network connections originating from their Mac. It presents a comprehensive dashboard of network activity, enabling users to meticulously review and authorize or deny each application&apos;s request to access the internet. This granular oversight allows individuals to proactively manage their Mac&apos;s digital footprint, enhancing both privacy and security by ensuring that only intended and approved network traffic is allowed.</description>
+      <category>Hidden Gems</category>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>dsh-Go</title>
       <link>https://surfaced-x.pages.dev/item/dsh-go</link>
       <guid isPermaLink="true">https://surfaced-x.pages.dev/item/dsh-go</guid>
@@ -349,6 +373,14 @@
       <enclosure url="https://images.pexels.com/photos/27038893/pexels-photo-27038893.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
       <media:content url="https://images.pexels.com/photos/27038893/pexels-photo-27038893.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
       <media:thumbnail url="https://images.pexels.com/photos/27038893/pexels-photo-27038893.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
+    </item>
+    <item>
+      <title>The Wisdom Table</title>
+      <link>https://surfaced-x.pages.dev/item/wisdom-table</link>
+      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/wisdom-table</guid>
+      <description>The Wisdom Table is an AI-powered tool that allows you to ask questions and receive answers from a collective of historical figures. Built by a solo developer, it aims to be a &apos;playground for life&apos;s big questions,&apos; offering a unique way to engage with the wisdom of the past. You can pose a question and hear a synthesized response from various renowned thinkers, or explore pre-defined themes to see how different historical voices might converge on a topic.</description>
+      <category>Hidden Gems</category>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>HyperAud.io</title>
@@ -455,44 +487,6 @@
       <enclosure url="https://images.pexels.com/photos/34482313/pexels-photo-34482313.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
       <media:content url="https://images.pexels.com/photos/34482313/pexels-photo-34482313.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
       <media:thumbnail url="https://images.pexels.com/photos/34482313/pexels-photo-34482313.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
-    </item>
-    <item>
-      <title>German Enigma Machine Walkthrough</title>
-      <link>https://surfaced-x.pages.dev/item/how-enigma-works</link>
-      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/how-enigma-works</guid>
-      <description>This immersive, interactive walkthrough offers a deep dive into the operational mechanics of the German Enigma machine, the complex cryptographic device central to WWII communications.  Developed by Raemond, the experience meticulously deconstructs the intricate interplay of its rotors, reflector, and plugboard system into digestible, comprehensible elements. Users can actively engage with a virtual representation of the Enigma, adjusting rotor positions, selecting different rotor orders, and configuring the plugboard.  By manipulating these settings, one can observe firsthand how specific input letters translate into a sequence of seemingly random encrypted outputs, illustrating the core principles of its electro-mechanical encryption process. It serves as a powerful educational resource, demystifying a pivotal artifact of cryptographic history.</description>
-      <category>Hidden Gems</category>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Sigil</title>
-      <link>https://surfaced-x.pages.dev/item/sigil</link>
-      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/sigil</guid>
-      <description>Sigil is a free and open-source ebook editor that allows you to create and edit EPUB files directly, without the need for complex markup. It provides a WYSIWYG (What You See Is What You Get) interface alongside a code editor, making it accessible for both novice and experienced ebook creators.  This tool is invaluable for authors and publishers who want fine-grained control over their ebook formatting, allowing for precise adjustments to layout, metadata, and content that automated conversion tools often miss. It excels at producing clean, standards-compliant EPUBs.</description>
-      <category>Daily Tools</category>
-      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://images.pexels.com/photos/30105086/pexels-photo-30105086.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
-      <media:content url="https://images.pexels.com/photos/30105086/pexels-photo-30105086.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://images.pexels.com/photos/30105086/pexels-photo-30105086.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
-    </item>
-    <item>
-      <title>Firefly Loan Calculator</title>
-      <link>https://surfaced-x.pages.dev/item/firefly-loan-calculator</link>
-      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/firefly-loan-calculator</guid>
-      <description>Firefly Loan Calculator is a sophisticated, yet user-friendly, web-based tool for generating detailed amortization schedules for various loan types. It allows users to input principal amount, interest rate, loan term, and payment frequency to see exactly how their loan will be paid off over time. Developed by a financial technology enthusiast, it goes beyond basic calculators by offering features like extra payment simulations and customizable payment dates. This tool is invaluable for anyone taking out a mortgage, car loan, or personal loan and wanting a clear picture of their repayment journey.</description>
-      <category>Hidden Gems</category>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Pancake</title>
-      <link>https://surfaced-x.pages.dev/item/pancake-io</link>
-      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/pancake-io</guid>
-      <description>Pancake positions itself as the &apos;Vercel for Go-To-Market&apos; (GTM), providing developers and marketers with the essential building blocks to deploy any GTM strategy powered by AI agents like Claude or Codex. It offers a &apos;GTM Brain&apos; for strategic decision-making, robust sending infrastructure, and integrations with over 40 data sources. Pancake is a freemium product, with core functionalities available to get started quickly. It streamlines the process of launching and managing AI-driven growth initiatives.</description>
-      <category>Daily Tools</category>
-      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://images.pexels.com/photos/730922/pancakes-food-eat-breakfast-730922.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
-      <media:content url="https://images.pexels.com/photos/730922/pancakes-food-eat-breakfast-730922.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://images.pexels.com/photos/730922/pancakes-food-eat-breakfast-730922.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
     </item>
   </channel>
 </rss>

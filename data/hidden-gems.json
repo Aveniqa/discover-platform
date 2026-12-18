@@ -1,55 +1,5 @@
 [
   {
-    "id": 810,
-    "slug": "burn-baby-burn",
-    "name": "Burn, baby, burn (those tokens)",
-    "seoTitle": "Burn, baby, burn — AI Token Optimization",
-    "whatItDoes": "This project, 'Burn, baby, burn (those tokens)' by D.T. Newman, is a humorous yet practical exploration of reducing token usage in AI models. It provides insights and potentially code snippets or strategies for optimizing prompts and model interactions to achieve better results with fewer tokens. This is particularly relevant in the context of large language models (LLMs) where token count directly impacts cost and processing time.",
-    "category": "Developer",
-    "whyItIsUseful": "The economics of AI, especially with LLMs, are heavily dictated by token usage. Tools and techniques that help reduce this consumption are invaluable for both cost-conscious developers and those looking to improve the speed and efficiency of their AI applications. While the name is playful, the underlying problem it addresses is serious and impacts everyone working with advanced AI. This project is useful for anyone trying to fine-tune their prompts, experiment with different LLM parameters, or simply understand how to get more 'bang for their buck' from AI services. It offers a unique perspective on a crucial aspect of AI development that often gets overlooked.",
-    "imageIdea": "pile of burning paper",
-    "websiteLink": "https://github.com/dtnewman/burn-baby-burn",
-    "type": "hidden-gem",
-    "dateAdded": "2026-05-18",
-    "screenshotUrl": "/screenshots/burn-baby-burn.webp",
-    "everydayUse": "You're trying to keep your AI chatbot costs down while planning a group trip itinerary. You're also looking for ways to summarize those endless articles you saved for later without running up a big bill.",
-    "signals": {
-      "checkedAt": "2026-11-27",
-      "github": {
-        "repo": "dtnewman/burn-baby-burn",
-        "stars": 918,
-        "forks": 15,
-        "archived": false,
-        "pushedAt": "2026-06-09",
-        "license": "MIT"
-      }
-    }
-  },
-  {
-    "id": 811,
-    "slug": "hidden-gem-taskade",
-    "name": "Taskade",
-    "seoTitle": "Taskade — All-in-one workspace for teams",
-    "whatItDoes": "Taskade is a unified platform designed to streamline team collaboration and project management. It combines task lists, mind maps, notes, and chat into a single, intuitive interface, reducing the need to juggle multiple applications. This tool is ideal for remote teams, startups, and individuals looking to organize their work more effectively. For example, a marketing team could use Taskade to plan a campaign, assigning tasks, attaching relevant documents, and discussing progress within the same project space.",
-    "category": "Productivity",
-    "whyItIsUseful": "Taskade stands out by integrating diverse organizational tools that typically live in separate apps, offering a more cohesive workflow. Unlike complex project management suites, its simplicity makes it quickly adoptable. Power users appreciate the flexibility to switch between list, mind map, and board views seamlessly, catering to different project phases and personal preferences. It's also remarkably well-suited for asynchronous communication, allowing team members to contribute and stay updated regardless of their time zone. For those overwhelmed by feature bloat in other tools, Taskade offers a refreshingly clean and effective alternative.",
-    "imageIdea": "team collaborating around a digital whiteboard",
-    "websiteLink": "https://www.taskade.com/",
-    "type": "hidden-gem",
-    "dateAdded": "2026-05-18",
-    "screenshotUrl": "/screenshots/hidden-gem-taskade.webp",
-    "everydayUse": "You might use Taskade to plan out your weekly grocery list and budget, or to coordinate who's bringing what for a friend's potluck dinner. It's also a good place to jot down those articles you've bookmarked and meant to read later.",
-    "signals": {
-      "checkedAt": "2026-11-27",
-      "video": {
-        "id": "MBu2D4FoG-8",
-        "title": "Taskade for Projects: How to Get Started",
-        "channel": "Tool Finder",
-        "durationSec": 447
-      }
-    }
-  },
-  {
     "id": 812,
     "slug": "gaussian-splat-strawberry",
     "name": "Gaussian Splat of a Strawberry",
@@ -3202,13 +3152,7 @@
     "screenshotUrl": "/screenshots/typst-modern-typesetting.webp",
     "everydayUse": "You might use Typst to create a polished personal budget report or to assemble a clear itinerary for a shared vacation. It's also helpful for generating professional-looking handouts for a club meeting or organizing those saved articles you intend to read.",
     "signals": {
-      "checkedAt": "2026-10-28",
-      "video": {
-        "id": "S04WFNtNy7k",
-        "title": "Getting started with Typst locally - Typing with Typst",
-        "channel": "Mueez Khan",
-        "durationSec": 245
-      }
+      "checkedAt": "2026-12-18"
     }
   },
   {
@@ -3226,7 +3170,7 @@
     "screenshotUrl": "/screenshots/form-io-headless-cms-forms.webp",
     "everydayUse": "You need to quickly gather RSVPs for a family reunion dinner. Or perhaps you're collecting feedback for a community project proposal before a deadline. You might also use it to track shared expenses for a weekend getaway.",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-18",
       "video": {
         "id": "QyNpQTmeAKk",
         "title": "What Is a Schema-Driven Form? JSON Forms Infrastructure Explained (Form.io)",
@@ -3250,14 +3194,14 @@
     "screenshotUrl": "/screenshots/wyzer-programming-language.webp",
     "everydayUse": "You might use Wyzer when you're building a small utility to track your personal finances, or when you need to create a script to organize those dozens of browser tabs you've saved. It's also a good choice if you're handing off a project before going on vacation and want to ensure your colleague can easily understand and maintain the code.",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-18",
       "github": {
         "repo": "Wyzer-Lang/wyzer",
-        "stars": 255,
-        "forks": 9,
+        "stars": 261,
+        "forks": 10,
         "archived": false,
-        "pushedAt": "2026-10-01",
-        "license": "GPL-3.0"
+        "pushedAt": "2026-12-17",
+        "license": "Apache-2.0"
       }
     }
   },
@@ -3276,7 +3220,7 @@
     "screenshotUrl": "/screenshots/color-palette-generator-design.webp",
     "everydayUse": "You're designing a new logo for your friend's bakery and need colors that feel warm and inviting. You're putting together a presentation for a client and want the slides to have a cohesive, professional look. You're updating your personal website and want the color scheme to be visually appealing and consistent.",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-18",
       "video": {
         "id": "RPIk4ETyXV8",
         "title": "Website Design Color Scheme with Paletton.com",
@@ -3300,12 +3244,12 @@
     "screenshotUrl": "/screenshots/vector-graphics-editor-svg.webp",
     "everydayUse": "You need to add a little sparkle to your personal blog post about your favorite local coffee shop. When you're preparing a presentation for your book club and want to illustrate a character's movement dynamically.",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-18",
       "video": {
-        "id": "SRjiSWOQm0g",
-        "title": "How to Animate a Logo With AI for Free (SVGator MCP)",
+        "id": "g38Pk7uO4sQ",
+        "title": "How to Create an Animated PNG (APNG) | SVGator",
         "channel": "SVGator",
-        "durationSec": 181
+        "durationSec": 64
       }
     }
   },
@@ -3324,7 +3268,7 @@
     "screenshotUrl": "/screenshots/text-to-image-ai-art.webp",
     "everydayUse": "You're looking to make a social media post for your book club more visually interesting. Or perhaps you want to add a unique touch to the photos from your last family vacation before printing them. You might even want to liven up a mundane presentation slide with something unexpected.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-18"
     }
   },
   {
@@ -3342,7 +3286,7 @@
     "screenshotUrl": "/screenshots/docker-sandboxes.webp",
     "everydayUse": "You're testing a new AI model for your side project and want to avoid messing up your main development setup. You need to quickly try out a different version of a library for a specific agent without affecting other experiments.",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-18",
       "video": {
         "id": "4JB-iqtSr_8",
         "title": "Docker Sandboxes: Run AI Agents in YOLO Mode, Safely",
@@ -3366,7 +3310,7 @@
     "screenshotUrl": "/screenshots/sourcegraph-code-search.webp",
     "everydayUse": "You're trying to fix a bug in a feature someone else wrote before they left for vacation. You need to find how a specific API endpoint is handled across several microservices. You're also curious about a library mentioned in a tab you opened last week.",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-18",
       "video": {
         "id": "zqs5v9dKjjU",
         "title": "Sourcegraph Deep Search: AI That Actually Understands Large Codebases",
@@ -3390,7 +3334,13 @@
     "screenshotUrl": "/screenshots/clerk-auth.webp",
     "everydayUse": "You need to quickly set up user accounts for a new project you're building for your book club. When you're handing off a feature to a colleague, you want to ensure they can easily access and manage user data. You're adding a member login to a personal project you've been meaning to finish.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-18",
+      "video": {
+        "id": "QstMsE_HbgM",
+        "title": "Add authentication to your Next.js app in 100 seconds with Clerk",
+        "channel": "Clerk",
+        "durationSec": 157
+      }
     }
   },
   {
@@ -3408,7 +3358,7 @@
     "screenshotUrl": "/screenshots/earth-grid-calculator.webp",
     "everydayUse": "You might use it when planning a hiking route and need to mark a specific spot on your map using a grid reference. Or perhaps you're transferring GPS waypoints to a friend who uses a different coordinate system for their own navigation.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-18"
     }
   },
   {
@@ -3426,11 +3376,11 @@
     "screenshotUrl": "/screenshots/h3-metal-native-minimax-h3-inference.webp",
     "everydayUse": "When planning a camping trip with friends, you need to quickly figure out the best spots near a lake. Or, if you're analyzing customer locations for a local business, you can process the data on your Mac before handing off the project.",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-18",
       "github": {
         "repo": "antirez/h3.c",
-        "stars": 2975,
-        "forks": 249,
+        "stars": 3138,
+        "forks": 280,
         "archived": false,
         "pushedAt": "2026-08-11",
         "license": "MIT"
@@ -3452,7 +3402,7 @@
     "screenshotUrl": "/screenshots/everycube-rubiks-cube-states.webp",
     "everydayUse": "When you're trying to visualize the sheer scale of a project, like planning a group trip with too many conflicting schedules, this helps grasp the complexity. It's also useful for those moments you're clearing out your browser tabs and encounter that article on combinatorics you meant to read, offering a tangible example.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-18"
     }
   },
   {
@@ -3470,7 +3420,7 @@
     "screenshotUrl": "/screenshots/papyr.webp",
     "everydayUse": "You're facing a pile of articles for a research paper due next week and feel overwhelmed by the sheer volume. You need to quickly get the gist of several lengthy reports before a work meeting where you'll discuss findings. You've bookmarked a dozen long articles you're determined to read but haven't touched them yet.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-18"
     }
   },
   {
@@ -3487,7 +3437,7 @@
     "dateAdded": "2026-08-11",
     "everydayUse": "You might use it to see how your novel draft has changed since you started last year, or to compare the initial outline of a short story with its final version. It's also helpful for tracking revisions on a collaborative project before handing it off.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-18"
     }
   },
   {
@@ -3505,7 +3455,7 @@
     "screenshotUrl": "/screenshots/story-boarder.webp",
     "everydayUse": "You're planning a weekend getaway with friends and want to visualize the different activities and timings. Or perhaps you're trying to explain a complex idea to your team using simple visuals before a big meeting. You might also use it to map out the steps for a new project before handing off to a colleague.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-18"
     }
   },
   {
@@ -3523,7 +3473,7 @@
     "screenshotUrl": "/screenshots/photosynthesis-camera.webp",
     "everydayUse": "You might use this for capturing the subtle mood of a sunset on your vacation, or to get a better shot of a product you're listing for sale online. It's also great for documenting important details in a report, like the condition of a piece of equipment before a hand-off.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-18"
     }
   },
   {
@@ -3541,7 +3491,7 @@
     "screenshotUrl": "/screenshots/whodunnit-ai.webp",
     "everydayUse": "You might use this to unwind after a long workday instead of scrolling through social media. It's a fun way to pass the time on a rainy afternoon or when you're looking for a unique solo activity.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-18"
     }
   },
   {
@@ -3559,7 +3509,7 @@
     "screenshotUrl": "/screenshots/cringebot-3000.webp",
     "everydayUse": "When you're procrastinating on Sunday by scrolling through your saved articles, you might use this to generate a funny post about your reading list. If a coworker is going on vacation and you need to hand off urgent tasks, you could create a humorous update about their \"strategic sabbatical.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-18"
     }
   },
   {
@@ -3577,7 +3527,7 @@
     "screenshotUrl": "/screenshots/tracking-sqlite-wal-reset-bug.webp",
     "everydayUse": "You might reach for this if you're working on a long-running project with a SQLite database and suddenly encounter data corruption. It could help you understand subtle database integrity issues that appear months or years into development. This article is for those times you're debugging a tricky data inconsistency that no one else can reproduce.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-18"
     }
   },
   {
@@ -3595,7 +3545,7 @@
     "screenshotUrl": "/screenshots/woxi-reimplementation.webp",
     "everydayUse": "You might use Woxi when you need to analyze your personal budget spreadsheet or figure out the best way to split expenses for a family vacation. It can also help you quickly process that backlog of articles you've saved for later.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-18"
     }
   },
   {
@@ -7492,6 +7442,48 @@
         "archived": false,
         "pushedAt": "2026-12-16",
         "license": "Apache-2.0"
+      }
+    }
+  },
+  {
+    "id": 1269,
+    "slug": "wisdom-table",
+    "name": "The Wisdom Table",
+    "seoTitle": "The Wisdom Table — AI wisdom playground",
+    "whatItDoes": "The Wisdom Table is an AI-powered tool that allows you to ask questions and receive answers from a collective of historical figures. Built by a solo developer, it aims to be a 'playground for life's big questions,' offering a unique way to engage with the wisdom of the past. You can pose a question and hear a synthesized response from various renowned thinkers, or explore pre-defined themes to see how different historical voices might converge on a topic.",
+    "category": "Education",
+    "whyItIsUseful": "This tool stands out by democratizing access to philosophical and historical insights, presenting them in an interactive, conversational format. Unlike static text or lectures, The Wisdom Table fosters a dynamic exploration of ideas, making complex thought accessible and engaging. It's particularly valuable for students, lifelong learners, and anyone curious about different perspectives on timeless questions. The novelty of hearing AI-generated responses from historical figures, synthesized to address your specific query, offers a fresh approach to learning and contemplation.",
+    "everydayUse": "When you're pondering a significant life decision or curious about how great minds would tackle a modern dilemma, you can turn to The Wisdom Table. Ask a question like 'What is the best way to build resilience?' and hear diverse historical perspectives.",
+    "imageIdea": "vintage library with floating spectral figures",
+    "websiteLink": "https://wisdomtable.ai/",
+    "type": "hidden-gem",
+    "dateAdded": "2026-12-18",
+    "signals": {
+      "checkedAt": "2026-12-18"
+    }
+  },
+  {
+    "id": 1270,
+    "slug": "egron",
+    "name": "Egron",
+    "seoTitle": "Egron — macOS open-source firewall",
+    "whatItDoes": "Egron is a free and open-source firewall and network monitoring application for macOS, drawing inspiration from established tools like Little Snitch. Developed by Azzurriii, Egron empowers users with fine-grained control over all outgoing network connections originating from their Mac. It presents a comprehensive dashboard of network activity, enabling users to meticulously review and authorize or deny each application's request to access the internet. This granular oversight allows individuals to proactively manage their Mac's digital footprint, enhancing both privacy and security by ensuring that only intended and approved network traffic is allowed.",
+    "category": "Developer",
+    "whyItIsUseful": "For macOS users prioritizing network transparency and robust security, Egron offers a compelling and cost-free alternative to proprietary commercial solutions. Its open-source foundation fosters a high degree of user trust, as the code is auditable by the community. Egron delivers the essential, advanced functionality that privacy-aware individuals and technical users desire: in-depth network traffic monitoring and the capability to block unwanted connections before they are established. This empowers users to thoroughly inspect and regulate the data flow of their applications, effectively mitigating risks associated with unexpected data transmissions, unauthorized background processes, and potential privacy breaches.",
+    "everydayUse": "If you notice unusual network activity from an app or want to ensure a specific program doesn't access the internet, you can use Egron to see its connections. You can then create a rule to block that app's outbound traffic.",
+    "imageIdea": "stylized network traffic light with a macOS logo",
+    "websiteLink": "https://github.com/Azzurriii/egron",
+    "type": "hidden-gem",
+    "dateAdded": "2026-12-18",
+    "signals": {
+      "checkedAt": "2026-12-18",
+      "github": {
+        "repo": "Azzurriii/egron",
+        "stars": 300,
+        "forks": 11,
+        "archived": false,
+        "pushedAt": "2026-12-17",
+        "license": "AGPL-3.0"
       }
     }
   }

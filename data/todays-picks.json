@@ -1,19 +1,19 @@
 [
   {
-    "slug": "amda",
-    "title": "AMDA",
+    "slug": "egron",
+    "title": "Egron",
     "category": "hidden-gems",
     "categoryLabel": "Hidden Gem",
-    "description": "AMDA is a lean, pure Rust runtime and compiler that enables the execution of unmodified NVIDIA CUDA binaries on AMD GPUs",
+    "description": "Egron is a free and open-source firewall and network monitoring application for macOS, drawing inspiration from establis",
     "badge": null,
     "type": "hidden-gem"
   },
   {
-    "slug": "tailremote",
-    "title": "tailremote",
+    "slug": "game-anything",
+    "title": "Game-Anything",
     "category": "daily-tools",
     "categoryLabel": "Daily Tool",
-    "description": "Tailremote is a cutting-edge, high-performance remote desktop application engineered for exceptional speed and ultra-low",
+    "description": "Game-Anything is an AI-native gaming platform that transforms any learning objective into an interactive game. It empowe",
     "badge": null,
     "type": "tool"
   }

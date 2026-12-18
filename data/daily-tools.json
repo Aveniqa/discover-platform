@@ -1,49 +1,5 @@
 [
   {
-    "id": 864,
-    "slug": "upstrema-inbox-human-agent",
-    "toolName": "Upstream",
-    "seoTitle": "Upstream — Inbox for humans and agents",
-    "whatItDoes": "Upstream redefines the email experience by creating an inbox designed for seamless collaboration between humans and AI agents. It's built to be a delightful and efficient tool that handles the drudgery of email management. Agents within Upstream can sort incoming messages, draft replies, and proactively manage your communication, all while operating within a beautifully crafted interface. The goal is to make managing your inbox feel light, fast, and even enjoyable, freeing up your mental energy for more important tasks. It promises a significant upgrade from traditional email clients.",
-    "category": "Productivity",
-    "whyItIsUseful": "In today's digital communication landscape, email overload is a pervasive problem. Upstream offers a forward-thinking solution by integrating AI agents directly into the inbox. Imagine an email client that not only organizes your messages intelligently but also prepares draft responses for your approval, or filters out spam and low-priority items with uncanny accuracy. This drastically reduces the time spent on email management, allowing users to focus on high-impact communication and tasks. For busy professionals, entrepreneurs, and anyone drowning in their inbox, Upstream promises a more efficient, less stressful, and ultimately more productive way to handle their digital correspondence. Its intuitive design ensures that even complex AI-driven features are easy to access and utilize.",
-    "imageIdea": "email inbox with AI assistant icons",
-    "websiteLink": "https://www.producthunt.com/r/RWE7MKUX4XZRYA",
-    "type": "tool",
-    "dateAdded": "2026-07-01",
-    "screenshotUrl": "/screenshots/upstrema-inbox-human-agent.webp",
-    "everydayUse": "You can use Upstream to quickly sort through newsletters and articles you meant to read. It helps draft responses to routine inquiries before your vacation. You might also use it to manage RSVPs for a friend's upcoming party.",
-    "signals": {
-      "checkedAt": "2026-10-28"
-    }
-  },
-  {
-    "id": 865,
-    "slug": "improve-ai-code-auditor",
-    "toolName": "improve",
-    "seoTitle": "improve — AI code auditor and planner",
-    "whatItDoes": "improve is an open-source tool designed to leverage your most capable AI models to audit your codebase. It then generates detailed plans for less capable, more cost-effective models to execute. This sophisticated approach allows for high-level code analysis and strategy development using powerful AI, followed by efficient, budget-friendly implementation. It's a smart way to manage AI resources, ensuring that complex tasks are handled by the best tools available, while more routine tasks are optimized for cost and speed. The output is structured plans that guide the execution process.",
-    "category": "Developer",
-    "whyItIsUseful": "For development teams, 'improve' offers a novel and cost-effective way to utilize AI in their workflow. Instead of relying on a single, potentially expensive AI model for all coding tasks, it intelligently distributes work. A powerful AI can act as a senior architect, identifying potential issues, suggesting architectural improvements, and creating a roadmap. Then, less powerful, more accessible AI models can be tasked with implementing specific parts of that plan, such as writing unit tests, refactoring smaller functions, or generating documentation. This hybrid approach maximizes both the quality of the AI's analysis and the efficiency of its execution, leading to faster development cycles and reduced AI operational costs.",
-    "imageIdea": "code editor with analysis overlay",
-    "websiteLink": "https://github.com/shadcn/improve",
-    "type": "tool",
-    "dateAdded": "2026-07-01",
-    "screenshotUrl": "/screenshots/improve-ai-code-auditor.webp",
-    "everydayUse": "You're trying to refactor a large chunk of legacy code and need a clear roadmap before diving in. You've got a pile of tech articles bookmarked and want to understand the core principles before committing to reading them all.",
-    "signals": {
-      "checkedAt": "2026-10-28",
-      "github": {
-        "repo": "shadcn/improve",
-        "stars": 9282,
-        "forks": 411,
-        "archived": false,
-        "pushedAt": "2026-09-12",
-        "license": "MIT"
-      }
-    }
-  },
-  {
     "id": 866,
     "slug": "mimo-code",
     "toolName": "MiMo-Code",
@@ -8591,6 +8547,56 @@
         "title": "TailRemote REVIEW | 0.5MB Remote Desktop for Mac & Windows",
         "channel": "Prime Guides ",
         "durationSec": 100
+      }
+    }
+  },
+  {
+    "id": 1305,
+    "slug": "vodka",
+    "toolName": "vodka",
+    "seoTitle": "vodka — Windows Xbox Series compatibility layer",
+    "whatItDoes": "vodka is a high-performance, standalone Windows x64 fork of larp, designed to run Xbox Series titles on PC. It focuses on optimizing rendered frame rates, ensuring VRAM stability, and simplifying PC setup for gamers. Users supply their own copy of the Xbox Series game. This compatibility layer utilizes hand-written or adapted HLSL shaders to achieve its functionality, offering a way to experience console games on a different platform with enhanced performance characteristics. It is a free and open-source project.",
+    "category": "Developer",
+    "whyItIsUseful": "For developers and enthusiasts looking to test or experience Xbox Series games on PC, vodka offers a powerful and efficient compatibility layer. Its core strength lies in its focus on raw performance, pushing frame rates and VRAM stability beyond what might be expected from a typical emulation or compatibility solution. The emphasis on effortless PC setup means less time fiddling with complex configurations and more time engaging with the games themselves. Its open-source nature fosters community contributions and transparency, making it a valuable tool for those invested in PC gaming and compatibility research. It's particularly useful for those who want to explore the technical aspects of running console games on PC hardware.",
+    "everydayUse": "You want to try out a newly released Xbox Series game on your high-end PC but are unsure about its performance. You'd use vodka to see how smoothly it runs, focusing on achieving the highest possible frame rates and stable VRAM usage. It's for those moments when you prioritize pushing your hardware to its limits for the best possible visual experience.",
+    "imageIdea": "game controller laptop setup",
+    "websiteLink": "https://github.com/skuza-oss/vodka",
+    "type": "tool",
+    "dateAdded": "2026-12-18",
+    "signals": {
+      "checkedAt": "2026-12-18",
+      "github": {
+        "repo": "skuza-oss/vodka",
+        "stars": 13856,
+        "forks": 1620,
+        "archived": false,
+        "pushedAt": "2026-12-17",
+        "license": "GPL-3.0"
+      }
+    }
+  },
+  {
+    "id": 1306,
+    "slug": "game-anything",
+    "toolName": "Game-Anything",
+    "seoTitle": "Game-Anything — AI-powered learning games",
+    "whatItDoes": "Game-Anything is an AI-native gaming platform that transforms any learning objective into an interactive game. It empowers users to create personalized educational experiences by turning abstract concepts or skills into engaging gameplay. The platform leverages AI to generate game mechanics, challenges, and content tailored to the specific learning material. It's free to use and aims to make learning more enjoyable and effective through a \"learn by playing, play by learning\" philosophy. A quick start is available via npx.",
+    "category": "Education",
+    "whyItIsUseful": "Game-Anything offers a novel approach to education by gamifying the learning process, making it significantly more engaging than traditional methods. It's incredibly useful for anyone struggling with a particular subject or seeking a more dynamic way to acquire new knowledge. The AI-driven customization ensures that the games are relevant and challenging, adapting to the user's progress. This tool is perfect for self-learners, educators looking for innovative teaching tools, or even parents wanting to make studying more fun for their children. Its ability to turn dry subjects into interactive adventures saves users from boredom and frustration, fostering a deeper understanding and retention of information.",
+    "everydayUse": "You need to learn a complex new software feature for work but find the documentation tedious. You'd use Game-Anything to turn the learning process into a series of challenges and quizzes, making it feel less like studying and more like playing a game. It helps you master new skills quickly and enjoyably.",
+    "imageIdea": "robot playing video game",
+    "websiteLink": "https://github.com/HKUDS/Game-Anything",
+    "type": "tool",
+    "dateAdded": "2026-12-18",
+    "signals": {
+      "checkedAt": "2026-12-18",
+      "github": {
+        "repo": "HKUDS/Game-Anything",
+        "stars": 8353,
+        "forks": 803,
+        "archived": false,
+        "pushedAt": "2026-12-18",
+        "license": "MIT"
       }
     }
   }
