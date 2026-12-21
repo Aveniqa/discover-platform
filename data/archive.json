@@ -49009,5 +49009,103 @@
       }
     },
     "archivedAt": "2026-12-18"
+  },
+  {
+    "id": 812,
+    "slug": "gaussian-splat-strawberry",
+    "name": "Gaussian Splat of a Strawberry",
+    "seoTitle": "Gaussian Splat Strawberry — Interactive 3D Model",
+    "whatItDoes": "This interactive 3D model presents a strikingly realistic strawberry, brought to life through advanced Gaussian Splatting technology.  Unlike conventional 3D models that rely on geometric meshes, this technique utilizes millions of individual colored and semi-transparent splats to define the object's surface. This approach results in an exceptionally detailed and lifelike representation, allowing users to freely rotate, zoom, and explore the strawberry from any vantage point. Viewers can appreciate the nuanced textures, subtle variations in color, and even minor imperfections that contribute to its organic appearance.",
+    "category": "Entertainment",
+    "whyItIsUseful": "While its subject matter may appear simple, the 'Gaussian Splat of a Strawberry' serves as a compelling demonstration of the transformative capabilities of Gaussian Splatting for achieving unparalleled visual fidelity. It powerfully illustrates the potential for capturing and rendering real-world objects in 3D with a level of detail previously unattainable. For professionals in creative fields such as digital art, game development, and 3D scanning, this model offers valuable insight into emerging rendering paradigms. Its near-photographic realism far surpasses that of traditional 3D models, positioning it as an ideal candidate for virtual product displays, immersive digital art experiences, or in educational contexts exploring advanced visualization techniques.",
+    "imageIdea": "close-up macro photograph of a single perfect strawberry",
+    "websiteLink": "https://superspl.at/scene/84df8849",
+    "type": "hidden-gem",
+    "dateAdded": "2026-05-19",
+    "screenshotUrl": "/screenshots/gaussian-splat-strawberry.webp",
+    "everydayUse": "You might use this while planning your week's grocery budget, trying to visualize the fresh ingredients for a healthy meal. Or perhaps you're showing a friend the vibrant colors of a summer fruit before you head out for a walk.",
+    "signals": {
+      "checkedAt": "2026-11-27"
+    },
+    "archivedAt": "2026-12-21"
+  },
+  {
+    "id": 813,
+    "slug": "peter-neumann-obituary",
+    "name": "Peter Neumann has died",
+    "seoTitle": "Peter Neumann Obituary — Computer Scientist",
+    "whatItDoes": "This is a poignant announcement and reflection on the passing of Peter Neumann, a highly influential figure in computer security and reliability. The linked email from the Trusted Systems Research Group (TSRG) at SRI International marks the sad occasion and begins to detail his profound impact on the field, referencing his work on systems security, formal methods, and the broader implications of computing. It serves as a historical marker and an initial tribute to his legacy.",
+    "category": "Reference",
+    "whyItIsUseful": "This is a significant historical document for anyone involved in computer science, particularly in security and system reliability. Neumann was a pioneer whose work laid foundational principles for many modern security practices. This announcement, while somber, points to the deep well of knowledge and contributions he made. For researchers and historians of computing, understanding his impact and the ongoing influence of his work is invaluable. It's a testament to a career dedicated to making complex systems safer and more dependable.",
+    "imageIdea": "vintage portrait of a distinguished-looking scientist",
+    "websiteLink": "https://www.tuhs.org/pipermail/tuhs/2026-May/033748.html",
+    "type": "hidden-gem",
+    "dateAdded": "2026-05-19",
+    "screenshotUrl": "/screenshots/peter-neumann-obituary.webp",
+    "everydayUse": "You might reach for this when a colleague mentions Peter Neumann's foundational work and you want to understand the impact. It's also relevant if you're researching historical figures in computer security for a project or a presentation.",
+    "signals": {
+      "checkedAt": "2026-11-27"
+    },
+    "archivedAt": "2026-12-21"
+  },
+  {
+    "id": 866,
+    "slug": "mimo-code",
+    "toolName": "MiMo-Code",
+    "seoTitle": "MiMo-Code — AI Models Agents Evolve",
+    "whatItDoes": "MiMo-Code is an innovative TypeScript project focused on the co-evolution of AI models and agents. It provides a framework for exploring how these entities can learn from and influence each other over time, pushing the boundaries of artificial intelligence development. The project is open-source, encouraging community contributions and experimentation in areas like adaptive learning and multi-agent systems. It aims to facilitate the creation of more sophisticated and autonomous AI systems that can adapt to new information and challenges.",
+    "category": "Developer",
+    "whyItIsUseful": "For developers and AI researchers, MiMo-Code offers a unique playground to experiment with advanced AI concepts. Its focus on co-evolution means it's not just about building individual AI components, but about understanding how they can synergize and grow together. This can lead to more robust and intelligent systems that are less brittle and more adaptable to dynamic environments. The substantial star count on GitHub indicates a strong community interest and active development, suggesting a vibrant ecosystem for collaboration and learning. It's particularly valuable for those interested in cutting-edge AI research, distributed AI systems, and the future of machine learning.",
+    "imageIdea": "abstract ai network branches",
+    "websiteLink": "https://github.com/XiaomiMiMo/MiMo-Code",
+    "type": "tool",
+    "dateAdded": "2026-07-03",
+    "screenshotUrl": "/screenshots/mimo-code.webp",
+    "everydayUse": "You're trying to train a new AI assistant and want it to learn from your past interactions, or you're building a simulation to see how different automated systems might adapt to each other's behavior.",
+    "signals": {
+      "checkedAt": "2026-10-28",
+      "github": {
+        "repo": "XiaomiMiMo/MiMo-Code",
+        "stars": 13735,
+        "forks": 1453,
+        "archived": false,
+        "pushedAt": "2026-10-28",
+        "license": "MIT"
+      }
+    },
+    "archivedAt": "2026-12-21"
+  },
+  {
+    "id": 867,
+    "slug": "omnigent",
+    "toolName": "omnigent",
+    "seoTitle": "omnigent — Open-Source AI Agent Framework",
+    "whatItDoes": "Omnigent is a powerful open-source AI agent framework and meta-harness designed to orchestrate a diverse range of AI models and custom agents. It allows users to seamlessly swap between different AI backends, including popular options like Claude Code, Codex, Cursor, and Pi, without extensive code rewrites. A key feature is its ability to enforce policies and sandboxing, ensuring secure and controlled execution of AI tasks. This framework simplifies the complex process of integrating and managing multiple AI agents, making it easier to build sophisticated AI-powered applications.",
+    "category": "Developer",
+    "whyItIsUseful": "Omnigent dramatically simplifies the development and deployment of AI agent-based systems. Its meta-harness approach means developers can experiment with different AI models to find the best fit for a specific task without being locked into a single vendor or architecture. The built-in policy enforcement and sandboxing are crucial for building secure and reliable AI applications, especially in sensitive environments. This tool is invaluable for developers looking to build complex AI workflows, integrate multiple AI services, or create custom AI agents that can interact with each other and the environment. Its flexibility and focus on interoperability save significant development time and effort.",
+    "imageIdea": "ai agent network orchestration",
+    "websiteLink": "https://github.com/omnigent-ai/omnigent",
+    "type": "tool",
+    "dateAdded": "2026-07-03",
+    "screenshotUrl": "/screenshots/omnigent.webp",
+    "everydayUse": "You're trying to quickly draft an email to your team summarizing a complex project update before heading out for lunch. Later, you need to generate a few different versions of a social media post for a local community event to see which resonates best.",
+    "signals": {
+      "checkedAt": "2026-10-28",
+      "github": {
+        "repo": "omnigent-ai/omnigent",
+        "stars": 11098,
+        "forks": 1825,
+        "archived": false,
+        "pushedAt": "2026-10-29",
+        "license": "Apache-2.0"
+      },
+      "video": {
+        "id": "msbX9blY_wI",
+        "title": "Omnigent Meta-Harness: Orchestrate Claude Code, Codex, and Cursor",
+        "channel": "Open Lakehouse + AI and Omnigent",
+        "durationSec": 1468
+      }
+    },
+    "archivedAt": "2026-12-21"
   }
 ]

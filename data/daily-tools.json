@@ -1,63 +1,5 @@
 [
   {
-    "id": 866,
-    "slug": "mimo-code",
-    "toolName": "MiMo-Code",
-    "seoTitle": "MiMo-Code — AI Models Agents Evolve",
-    "whatItDoes": "MiMo-Code is an innovative TypeScript project focused on the co-evolution of AI models and agents. It provides a framework for exploring how these entities can learn from and influence each other over time, pushing the boundaries of artificial intelligence development. The project is open-source, encouraging community contributions and experimentation in areas like adaptive learning and multi-agent systems. It aims to facilitate the creation of more sophisticated and autonomous AI systems that can adapt to new information and challenges.",
-    "category": "Developer",
-    "whyItIsUseful": "For developers and AI researchers, MiMo-Code offers a unique playground to experiment with advanced AI concepts. Its focus on co-evolution means it's not just about building individual AI components, but about understanding how they can synergize and grow together. This can lead to more robust and intelligent systems that are less brittle and more adaptable to dynamic environments. The substantial star count on GitHub indicates a strong community interest and active development, suggesting a vibrant ecosystem for collaboration and learning. It's particularly valuable for those interested in cutting-edge AI research, distributed AI systems, and the future of machine learning.",
-    "imageIdea": "abstract ai network branches",
-    "websiteLink": "https://github.com/XiaomiMiMo/MiMo-Code",
-    "type": "tool",
-    "dateAdded": "2026-07-03",
-    "screenshotUrl": "/screenshots/mimo-code.webp",
-    "everydayUse": "You're trying to train a new AI assistant and want it to learn from your past interactions, or you're building a simulation to see how different automated systems might adapt to each other's behavior.",
-    "signals": {
-      "checkedAt": "2026-10-28",
-      "github": {
-        "repo": "XiaomiMiMo/MiMo-Code",
-        "stars": 13735,
-        "forks": 1453,
-        "archived": false,
-        "pushedAt": "2026-10-28",
-        "license": "MIT"
-      }
-    }
-  },
-  {
-    "id": 867,
-    "slug": "omnigent",
-    "toolName": "omnigent",
-    "seoTitle": "omnigent — Open-Source AI Agent Framework",
-    "whatItDoes": "Omnigent is a powerful open-source AI agent framework and meta-harness designed to orchestrate a diverse range of AI models and custom agents. It allows users to seamlessly swap between different AI backends, including popular options like Claude Code, Codex, Cursor, and Pi, without extensive code rewrites. A key feature is its ability to enforce policies and sandboxing, ensuring secure and controlled execution of AI tasks. This framework simplifies the complex process of integrating and managing multiple AI agents, making it easier to build sophisticated AI-powered applications.",
-    "category": "Developer",
-    "whyItIsUseful": "Omnigent dramatically simplifies the development and deployment of AI agent-based systems. Its meta-harness approach means developers can experiment with different AI models to find the best fit for a specific task without being locked into a single vendor or architecture. The built-in policy enforcement and sandboxing are crucial for building secure and reliable AI applications, especially in sensitive environments. This tool is invaluable for developers looking to build complex AI workflows, integrate multiple AI services, or create custom AI agents that can interact with each other and the environment. Its flexibility and focus on interoperability save significant development time and effort.",
-    "imageIdea": "ai agent network orchestration",
-    "websiteLink": "https://github.com/omnigent-ai/omnigent",
-    "type": "tool",
-    "dateAdded": "2026-07-03",
-    "screenshotUrl": "/screenshots/omnigent.webp",
-    "everydayUse": "You're trying to quickly draft an email to your team summarizing a complex project update before heading out for lunch. Later, you need to generate a few different versions of a social media post for a local community event to see which resonates best.",
-    "signals": {
-      "checkedAt": "2026-10-28",
-      "github": {
-        "repo": "omnigent-ai/omnigent",
-        "stars": 11098,
-        "forks": 1825,
-        "archived": false,
-        "pushedAt": "2026-10-29",
-        "license": "Apache-2.0"
-      },
-      "video": {
-        "id": "msbX9blY_wI",
-        "title": "Omnigent Meta-Harness: Orchestrate Claude Code, Codex, and Cursor",
-        "channel": "Open Lakehouse + AI and Omnigent",
-        "durationSec": 1468
-      }
-    }
-  },
-  {
     "id": 868,
     "slug": "goldfish-app",
     "toolName": "Goldfish",
@@ -8224,7 +8166,8 @@
         "channel": "Tech On Cue",
         "durationSec": 449
       }
-    }
+    },
+    "screenshotUrl": "/screenshots/phonebox.webp"
   },
   {
     "id": 1292,
@@ -8282,7 +8225,8 @@
         "archived": false,
         "pushedAt": "2026-12-04"
       }
-    }
+    },
+    "screenshotUrl": "/screenshots/linger.webp"
   },
   {
     "id": 1295,
@@ -8307,7 +8251,8 @@
         "pushedAt": "2026-12-07",
         "license": "GPL-3.0"
       }
-    }
+    },
+    "screenshotUrl": "/screenshots/sculta.webp"
   },
   {
     "id": 1296,
@@ -8338,7 +8283,8 @@
         "channel": "Better Stack",
         "durationSec": 634
       }
-    }
+    },
+    "screenshotUrl": "/screenshots/unkernel.webp"
   },
   {
     "id": 1297,
@@ -8363,7 +8309,8 @@
         "pushedAt": "2026-12-09",
         "license": "MIT"
       }
-    }
+    },
+    "screenshotUrl": "/screenshots/freehand.webp"
   },
   {
     "id": 1298,
@@ -8388,7 +8335,8 @@
         "pushedAt": "2026-11-29",
         "license": "MIT"
       }
-    }
+    },
+    "screenshotUrl": "/screenshots/ung220z-tool.webp"
   },
   {
     "id": 1299,
@@ -8413,7 +8361,8 @@
         "pushedAt": "2026-12-12",
         "license": "GPL-3.0"
       }
-    }
+    },
+    "screenshotUrl": "/screenshots/idroid-ios-on-android.webp"
   },
   {
     "id": 1300,
@@ -8438,7 +8387,8 @@
         "pushedAt": "2026-12-12",
         "license": "MIT"
       }
-    }
+    },
+    "screenshotUrl": "/screenshots/llm-asm-bare-metal-ai.webp"
   },
   {
     "id": 1301,
@@ -8469,7 +8419,8 @@
         "channel": "Alex Hitt",
         "durationSec": 520
       }
-    }
+    },
+    "screenshotUrl": "/screenshots/rscode.webp"
   },
   {
     "id": 1302,
@@ -8517,7 +8468,8 @@
         "channel": "RainyTech",
         "durationSec": 461
       }
-    }
+    },
+    "screenshotUrl": "/screenshots/freefall.webp"
   },
   {
     "id": 1304,
@@ -8548,7 +8500,8 @@
         "channel": "Prime Guides ",
         "durationSec": 100
       }
-    }
+    },
+    "screenshotUrl": "/screenshots/tailremote.webp"
   },
   {
     "id": 1305,
@@ -8573,7 +8526,8 @@
         "pushedAt": "2026-12-17",
         "license": "GPL-3.0"
       }
-    }
+    },
+    "screenshotUrl": "/screenshots/vodka.webp"
   },
   {
     "id": 1306,
@@ -8598,6 +8552,41 @@
         "pushedAt": "2026-12-18",
         "license": "MIT"
       }
+    },
+    "screenshotUrl": "/screenshots/game-anything.webp"
+  },
+  {
+    "id": 1307,
+    "slug": "layerpx",
+    "toolName": "LayerPx",
+    "seoTitle": "LayerPx — Visual planner for messy ideas",
+    "whatItDoes": "LayerPx transforms disorganized thoughts and information into a structured plan. You can paste notes, AI outputs like ChatGPT responses, or even dictate ideas, and the tool automatically generates a hierarchical tree of goals, sub-branches, and actionable next steps. It moves beyond simple to-do lists to provide a visual roadmap for complex projects or personal objectives. The tool operates on a freemium model, offering basic planning capabilities for free with premium features available through subscription.",
+    "category": "Productivity",
+    "whyItIsUseful": "For anyone feeling overwhelmed by a barrage of ideas or tasks, LayerPx offers a clear path forward. Its visual, tree-like structure is far more intuitive for understanding project scope and dependencies than a flat list. This makes it invaluable for solo entrepreneurs, project managers, or even students planning a large assignment. The ability to paste AI-generated content directly into the planner streamlines the ideation process, turning raw information into concrete action items. Its emphasis on visual organization helps users maintain focus and reduce mental clutter, ensuring that important details don't get lost in the shuffle. Enthusiastic users praise its ability to untangle complex projects and make them feel manageable.",
+    "everydayUse": "When you have a flurry of new ideas for a personal project or a work initiative, paste them into LayerPx. It will organize them into a clear, visual tree of goals and steps, making it easy to see what needs to be done next and in what order.",
+    "imageIdea": "visual mind map project diagram",
+    "websiteLink": "https://www.producthunt.com/r/ZFMCYY5JED54E4",
+    "type": "tool",
+    "dateAdded": "2026-12-21",
+    "signals": {
+      "checkedAt": "2026-12-21"
+    }
+  },
+  {
+    "id": 1308,
+    "slug": "buffbyfreebuff",
+    "toolName": "Buffy by Freebuff",
+    "seoTitle": "Buffy by Freebuff — Free AI assistant automates life",
+    "whatItDoes": "Buffy by Freebuff is a completely free and unlimited personal AI assistant designed to automate various aspects of your daily life. It connects with your existing tools, handles tasks like shopping and scheduling, and proactively assists you in increasing productivity. Buffy can process emails, Slack messages, and even code to understand projects and take appropriate actions. It's built to operate autonomously, running on schedules or reacting to new information.",
+    "category": "Productivity",
+    "whyItIsUseful": "In a world of expensive AI tools, Buffy stands out as a truly free and unlimited personal AI assistant. It offers a significant advantage by taking over mundane yet important tasks, freeing up valuable time for users to focus on more critical activities. Its ability to integrate with common communication platforms and understand context allows it to perform complex actions, like fixing code errors or managing appointments, with simple, one-time instructions. This makes it particularly useful for busy professionals, entrepreneurs, and anyone looking to streamline their digital workflow and regain control of their schedule. Its proactive nature means it can anticipate needs and act before being explicitly asked, offering a seamless and efficient personal assistance experience.",
+    "everydayUse": "Set Buffy to check your emails each morning and then consolidate important action items into your calendar. You can also tell it to monitor specific project channels for updates and alert you to any urgent tasks that require your attention.",
+    "imageIdea": "digital personal assistant robot helping with tasks",
+    "websiteLink": "https://www.producthunt.com/r/RD6EF55BQSF572",
+    "type": "tool",
+    "dateAdded": "2026-12-21",
+    "signals": {
+      "checkedAt": "2026-12-21"
     }
   }
 ]

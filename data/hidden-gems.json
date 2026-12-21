@@ -1,41 +1,5 @@
 [
   {
-    "id": 812,
-    "slug": "gaussian-splat-strawberry",
-    "name": "Gaussian Splat of a Strawberry",
-    "seoTitle": "Gaussian Splat Strawberry — Interactive 3D Model",
-    "whatItDoes": "This interactive 3D model presents a strikingly realistic strawberry, brought to life through advanced Gaussian Splatting technology.  Unlike conventional 3D models that rely on geometric meshes, this technique utilizes millions of individual colored and semi-transparent splats to define the object's surface. This approach results in an exceptionally detailed and lifelike representation, allowing users to freely rotate, zoom, and explore the strawberry from any vantage point. Viewers can appreciate the nuanced textures, subtle variations in color, and even minor imperfections that contribute to its organic appearance.",
-    "category": "Entertainment",
-    "whyItIsUseful": "While its subject matter may appear simple, the 'Gaussian Splat of a Strawberry' serves as a compelling demonstration of the transformative capabilities of Gaussian Splatting for achieving unparalleled visual fidelity. It powerfully illustrates the potential for capturing and rendering real-world objects in 3D with a level of detail previously unattainable. For professionals in creative fields such as digital art, game development, and 3D scanning, this model offers valuable insight into emerging rendering paradigms. Its near-photographic realism far surpasses that of traditional 3D models, positioning it as an ideal candidate for virtual product displays, immersive digital art experiences, or in educational contexts exploring advanced visualization techniques.",
-    "imageIdea": "close-up macro photograph of a single perfect strawberry",
-    "websiteLink": "https://superspl.at/scene/84df8849",
-    "type": "hidden-gem",
-    "dateAdded": "2026-05-19",
-    "screenshotUrl": "/screenshots/gaussian-splat-strawberry.webp",
-    "everydayUse": "You might use this while planning your week's grocery budget, trying to visualize the fresh ingredients for a healthy meal. Or perhaps you're showing a friend the vibrant colors of a summer fruit before you head out for a walk.",
-    "signals": {
-      "checkedAt": "2026-11-27"
-    }
-  },
-  {
-    "id": 813,
-    "slug": "peter-neumann-obituary",
-    "name": "Peter Neumann has died",
-    "seoTitle": "Peter Neumann Obituary — Computer Scientist",
-    "whatItDoes": "This is a poignant announcement and reflection on the passing of Peter Neumann, a highly influential figure in computer security and reliability. The linked email from the Trusted Systems Research Group (TSRG) at SRI International marks the sad occasion and begins to detail his profound impact on the field, referencing his work on systems security, formal methods, and the broader implications of computing. It serves as a historical marker and an initial tribute to his legacy.",
-    "category": "Reference",
-    "whyItIsUseful": "This is a significant historical document for anyone involved in computer science, particularly in security and system reliability. Neumann was a pioneer whose work laid foundational principles for many modern security practices. This announcement, while somber, points to the deep well of knowledge and contributions he made. For researchers and historians of computing, understanding his impact and the ongoing influence of his work is invaluable. It's a testament to a career dedicated to making complex systems safer and more dependable.",
-    "imageIdea": "vintage portrait of a distinguished-looking scientist",
-    "websiteLink": "https://www.tuhs.org/pipermail/tuhs/2026-May/033748.html",
-    "type": "hidden-gem",
-    "dateAdded": "2026-05-19",
-    "screenshotUrl": "/screenshots/peter-neumann-obituary.webp",
-    "everydayUse": "You might reach for this when a colleague mentions Peter Neumann's foundational work and you want to understand the impact. It's also relevant if you're researching historical figures in computer security for a project or a presentation.",
-    "signals": {
-      "checkedAt": "2026-11-27"
-    }
-  },
-  {
     "id": 814,
     "slug": "tinywow-ai-tools",
     "name": "TinyWow AI Tools",
@@ -3563,7 +3527,7 @@
     "screenshotUrl": "/screenshots/nutridata-nutrition-decoder.webp",
     "everydayUse": "You're trying to make healthier choices at the grocery store and want to quickly compare two similar products. Or perhaps you're packing lunches for a road trip and need to understand the nutritional impact of what you're bringing.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-21"
     }
   },
   {
@@ -3580,7 +3544,7 @@
     "dateAdded": "2026-08-13",
     "everydayUse": "After a stressful week, you might use it to reflect on what's been weighing on you. Before starting a big project, you might check in with it to gauge your readiness. When feeling overwhelmed by daily tasks, you could reach for it to find a moment of clarity.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-21"
     }
   },
   {
@@ -3598,7 +3562,7 @@
     "screenshotUrl": "/screenshots/gemini-3-7-flash.webp",
     "everydayUse": "You're trying to quickly summarize a long article you saved for later, or you need a fast draft for an email to a colleague before you leave for vacation. You might also use it to brainstorm quick ideas for a weekend project.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-21"
     }
   },
   {
@@ -3616,7 +3580,7 @@
     "screenshotUrl": "/screenshots/deep-learning-for-music-generation.webp",
     "everydayUse": "You're trying to brainstorm background music for a casual dinner party, or perhaps you're looking for a fun, unique soundtrack to accompany a road trip playlist. You might also use it to create a personalized jingle for a small, informal project.",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-21",
       "video": {
         "id": "zPkOtW5n8-E",
         "title": "How Does AI Generated Songs Sound Like? [OpenAI Jukebox]",
@@ -3640,7 +3604,7 @@
     "screenshotUrl": "/screenshots/historical-maps-digital-archive.webp",
     "everydayUse": "You might use it to visualize historical boundaries for a local history project or to understand the terrain of a region you're planning a hiking trip to. It's also a great resource if you're curious about how your neighborhood has changed over time.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-21"
     }
   },
   {
@@ -3658,7 +3622,7 @@
     "screenshotUrl": "/screenshots/interactive-programming-language-explorer.webp",
     "everydayUse": "You want to help your child understand how the simple game they play on their tablet works. You're trying to explain to a friend how to automate a repetitive task for your shared volunteer group.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-21"
     }
   },
   {
@@ -3675,7 +3639,7 @@
     "dateAdded": "2026-08-14",
     "everydayUse": "You might use COCA when trying to understand the best way to phrase a tricky email to your boss, or perhaps when you're writing a blog post and want to ensure your vocabulary sounds natural to your audience. It can also help you settle a friendly debate about slang terms or common phrases.",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-21"
     }
   },
   {
@@ -3693,7 +3657,7 @@
     "dateAdded": "2026-08-15",
     "screenshotUrl": "/screenshots/qwen-3-8-27b.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-21"
     }
   },
   {
@@ -3711,7 +3675,7 @@
     "dateAdded": "2026-08-15",
     "screenshotUrl": "/screenshots/soundraw-ai-music.webp",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-21",
       "video": {
         "id": "-bQpc7VmIBI",
         "title": "Soundraw Review | AI Music Generation For Content Creators & Musicians",
@@ -3734,7 +3698,7 @@
     "type": "hidden-gem",
     "dateAdded": "2026-08-15",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-21"
     }
   },
   {
@@ -3752,7 +3716,7 @@
     "dateAdded": "2026-08-15",
     "screenshotUrl": "/screenshots/text-to-stopmotion-animation.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-21"
     }
   },
   {
@@ -3770,7 +3734,7 @@
     "dateAdded": "2026-08-16",
     "screenshotUrl": "/screenshots/eigendrum-sound-designer.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-21"
     }
   },
   {
@@ -3788,13 +3752,13 @@
     "dateAdded": "2026-08-16",
     "screenshotUrl": "/screenshots/ante-offline-coding-agent.webp",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-21",
       "github": {
         "repo": "AntigmaLabs/ante",
-        "stars": 2009,
-        "forks": 76,
+        "stars": 2444,
+        "forks": 86,
         "archived": false,
-        "pushedAt": "2026-10-28",
+        "pushedAt": "2026-12-21",
         "license": "Apache-2.0"
       }
     }
@@ -3813,7 +3777,7 @@
     "type": "hidden-gem",
     "dateAdded": "2026-08-16",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-21"
     }
   },
   {
@@ -3831,7 +3795,13 @@
     "dateAdded": "2026-08-16",
     "screenshotUrl": "/screenshots/pinboard-social-bookmarking.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-21",
+      "video": {
+        "id": "mUBTesrTQB0",
+        "title": "Using Pinboard to save your digital breadcrumbs as you read online",
+        "channel": "Digitally Literate",
+        "durationSec": 1178
+      }
     }
   },
   {
@@ -3849,11 +3819,11 @@
     "dateAdded": "2026-08-17",
     "screenshotUrl": "/screenshots/git-knife.webp",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-21",
       "github": {
         "repo": "TheRealYT/git-knife",
-        "stars": 473,
-        "forks": 18,
+        "stars": 476,
+        "forks": 20,
         "archived": false,
         "pushedAt": "2026-08-14"
       }
@@ -3874,7 +3844,7 @@
     "dateAdded": "2026-08-17",
     "screenshotUrl": "/screenshots/quotefancy.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-21"
     }
   },
   {
@@ -3892,7 +3862,7 @@
     "dateAdded": "2026-08-17",
     "screenshotUrl": "/screenshots/perpetual-calendar.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-21"
     }
   },
   {
@@ -3910,7 +3880,7 @@
     "dateAdded": "2026-08-17",
     "screenshotUrl": "/screenshots/scrapscript.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-21"
     }
   },
   {
@@ -3928,7 +3898,7 @@
     "dateAdded": "2026-08-18",
     "screenshotUrl": "/screenshots/thoughtdag.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-21"
     }
   },
   {
@@ -7198,7 +7168,8 @@
     "dateAdded": "2026-12-03",
     "signals": {
       "checkedAt": "2026-12-03"
-    }
+    },
+    "screenshotUrl": "/screenshots/tiny-sfo.webp"
   },
   {
     "id": 1256,
@@ -7215,7 +7186,8 @@
     "dateAdded": "2026-12-03",
     "signals": {
       "checkedAt": "2026-12-03"
-    }
+    },
+    "screenshotUrl": "/screenshots/archive95.webp"
   },
   {
     "id": 1257,
@@ -7232,7 +7204,8 @@
     "dateAdded": "2026-12-04",
     "signals": {
       "checkedAt": "2026-12-04"
-    }
+    },
+    "screenshotUrl": "/screenshots/draftmux.webp"
   },
   {
     "id": 1258,
@@ -7249,7 +7222,8 @@
     "dateAdded": "2026-12-04",
     "signals": {
       "checkedAt": "2026-12-04"
-    }
+    },
+    "screenshotUrl": "/screenshots/kanly.webp"
   },
   {
     "id": 1259,
@@ -7274,7 +7248,8 @@
         "pushedAt": "2026-12-07",
         "license": "Apache-2.0"
       }
-    }
+    },
+    "screenshotUrl": "/screenshots/weavon.webp"
   },
   {
     "id": 1260,
@@ -7291,7 +7266,8 @@
     "dateAdded": "2026-12-08",
     "signals": {
       "checkedAt": "2026-12-08"
-    }
+    },
+    "screenshotUrl": "/screenshots/pryzmera.webp"
   },
   {
     "id": 1261,
@@ -7308,7 +7284,8 @@
     "dateAdded": "2026-12-10",
     "signals": {
       "checkedAt": "2026-12-10"
-    }
+    },
+    "screenshotUrl": "/screenshots/defy-all-challenges.webp"
   },
   {
     "id": 1262,
@@ -7342,7 +7319,8 @@
     "dateAdded": "2026-12-12",
     "signals": {
       "checkedAt": "2026-12-12"
-    }
+    },
+    "screenshotUrl": "/screenshots/how-enigma-works.webp"
   },
   {
     "id": 1264,
@@ -7359,7 +7337,8 @@
     "dateAdded": "2026-12-12",
     "signals": {
       "checkedAt": "2026-12-12"
-    }
+    },
+    "screenshotUrl": "/screenshots/where-to-retire-app.webp"
   },
   {
     "id": 1265,
@@ -7384,7 +7363,8 @@
         "pushedAt": "2026-12-14",
         "license": "GPL-3.0"
       }
-    }
+    },
+    "screenshotUrl": "/screenshots/plainprince-pwb.webp"
   },
   {
     "id": 1266,
@@ -7401,7 +7381,8 @@
     "dateAdded": "2026-12-15",
     "signals": {
       "checkedAt": "2026-12-15"
-    }
+    },
+    "screenshotUrl": "/screenshots/no-slop-ui.webp"
   },
   {
     "id": 1267,
@@ -7418,7 +7399,8 @@
     "dateAdded": "2026-12-16",
     "signals": {
       "checkedAt": "2026-12-16"
-    }
+    },
+    "screenshotUrl": "/screenshots/laser-grid.webp"
   },
   {
     "id": 1268,
@@ -7443,7 +7425,8 @@
         "pushedAt": "2026-12-16",
         "license": "Apache-2.0"
       }
-    }
+    },
+    "screenshotUrl": "/screenshots/amda.webp"
   },
   {
     "id": 1269,
@@ -7460,7 +7443,8 @@
     "dateAdded": "2026-12-18",
     "signals": {
       "checkedAt": "2026-12-18"
-    }
+    },
+    "screenshotUrl": "/screenshots/wisdom-table.webp"
   },
   {
     "id": 1270,
@@ -7485,6 +7469,43 @@
         "pushedAt": "2026-12-17",
         "license": "AGPL-3.0"
       }
-    }
+    },
+    "screenshotUrl": "/screenshots/egron.webp"
+  },
+  {
+    "id": 1271,
+    "slug": "undertone",
+    "name": "Undertone",
+    "seoTitle": "Undertone — Offline encrypted messaging through sound",
+    "whatItDoes": "Undertone is a pioneering offline messaging application that utilizes near-ultrasonic sound waves for peer-to-peer communication. This innovative system allows devices in close proximity to exchange messages without requiring any internet connection, Wi-Fi, or mobile data. Developed by Sairaj Balaji, Undertone establishes a decentralized network where messages are securely signed with each device's unique key. The application also supports message relaying through other users, enhancing its reach and resilience. This unique approach to communication bypasses traditional network infrastructure, offering a distinct method for secure data exchange.",
+    "category": "Health",
+    "whyItIsUseful": "Undertone stands out as a valuable hidden gem for its inventive solution to communication challenges in environments with limited or no connectivity. Its ability to function solely on sound waves makes it an exceptionally useful tool during emergencies, natural disasters, or in remote locations where conventional communication channels fail. The integrated encryption ensures that message integrity and privacy are maintained, even when broadcast over sound. This offers a significant advantage for individuals prioritizing digital privacy and seeking robust, resilient communication alternatives. Undertone's reliance on accessible technology makes it a powerful option for ensuring critical information can still be shared securely when it matters most.",
+    "everydayUse": "Imagine you're hiking in a remote area with no cell service, and you need to send a crucial update to your group. You could use Undertone to broadcast your location and status, allowing other group members within earshot to receive your message and relay it further if needed.",
+    "imageIdea": "two people whispering to each other across a distance",
+    "websiteLink": "https://sparkyniner.github.io/undertone/",
+    "type": "hidden-gem",
+    "dateAdded": "2026-12-21",
+    "signals": {
+      "checkedAt": "2026-12-21"
+    },
+    "screenshotUrl": "/screenshots/undertone.webp"
+  },
+  {
+    "id": 1272,
+    "slug": "mailaccess",
+    "name": "MailAccess",
+    "seoTitle": "MailAccess — Identify email sender trustworthiness",
+    "whatItDoes": "MailAccess is a practical Gmail extension designed to help you assess the trustworthiness of the person or entity behind an email. Developed by an individual and available on the Chrome Web Store, it analyzes various aspects of an incoming email to identify potential red flags, such as impersonated domains or suspicious sender details. The extension provides a clear, simple rating next to the sender's name: 'Checks passed,' 'Be careful,' or highlights specific issues.",
+    "category": "Health",
+    "whyItIsUseful": "In an age of increasingly sophisticated phishing and scam attempts, MailAccess offers a vital layer of defense directly within your inbox. It automates checks that most users would not know how to perform, such as verifying domain registration dates or identifying subtle domain spoofs. This proactive approach helps prevent users from falling victim to scams by providing an immediate, easy-to-understand assessment of email legitimacy. It's particularly valuable for individuals who receive a high volume of emails or are less technically inclined, offering peace of mind and enhanced security without complex manual intervention.",
+    "everydayUse": "When you receive an email from a company you don't immediately recognize, or one asking for sensitive information, you can glance at the MailAccess indicator next to the sender's name to quickly gauge its legitimacy before proceeding.",
+    "imageIdea": "a magnifying glass over an email icon",
+    "websiteLink": "https://chromewebstore.google.com/detail/mailaccess-who-sent-this/jpjfljhokpccffgajgnmlakkcgmllcmd",
+    "type": "hidden-gem",
+    "dateAdded": "2026-12-21",
+    "signals": {
+      "checkedAt": "2026-12-21"
+    },
+    "screenshotUrl": "/screenshots/mailaccess.webp"
   }
 ]
