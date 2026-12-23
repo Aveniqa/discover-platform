@@ -5,8 +5,24 @@
     <link>https://surfaced-x.pages.dev</link>
     <description>Fresh discoveries, trending products, hidden gems, future tech, and daily tools — curated every day.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://surfaced-x.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>MITNC License</title>
+      <link>https://surfaced-x.pages.dev/item/mitnc-license</link>
+      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/mitnc-license</guid>
+      <description>The MITNC License (MITNC-1.0) is a novel open-source license designed to provide MIT-style permissions for copying, modifying, merging, publishing, distributing, and selling software, research, and other creative works. Its key differentiator is its explicit exclusion of Anthropic, PBC, its affiliates, personnel, and related models from all granted rights. It also reserves all text-and-data-mining rights, specifically referencing the EU DSM Directive. This license offers a highly permissive framework for most users while introducing a specific restriction for a particular entity, presenting a free and unique licensing option for creators.</description>
+      <category>Daily Tools</category>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>NoModem</title>
+      <link>https://surfaced-x.pages.dev/item/nomodem</link>
+      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/nomodem</guid>
+      <description>NoModem enables your ESP32-S3 microcontroller to connect to LTE cellular networks without needing a dedicated modem chip or a physical SIM card. It leverages the Wi-Fi radio as a software-defined LTE phone using a SoftSIM, providing real IP addresses and standard UDP/TCP socket communication. This open-source project offers a surprisingly capable and inexpensive way to achieve mobile connectivity for IoT devices or personal projects. The core functionality involves sophisticated software manipulation of existing hardware, offering a free and highly accessible entry point into cellular data.</description>
+      <category>Daily Tools</category>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Buffy by Freebuff</title>
       <link>https://surfaced-x.pages.dev/item/buffbyfreebuff</link>
@@ -382,6 +398,14 @@
       <media:thumbnail url="https://images.pexels.com/photos/7108336/pexels-photo-7108336.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
     </item>
     <item>
+      <title>Free TTS Generator</title>
+      <link>https://surfaced-x.pages.dev/item/free-tts-generator</link>
+      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/free-tts-generator</guid>
+      <description>The Free TTS Generator by Mesmer is a web-based tool that provides text-to-speech (TTS) functionality directly within your browser, running entirely on your device. It offers ten distinct AI-generated voices and requires no sign-up or cloud processing, ensuring your text remains private. The tool is remarkably lightweight, with the application code weighing in at under a megabyte, and boasts fast generation speeds, making it an immediate and accessible solution for voice generation needs.</description>
+      <category>Hidden Gems</category>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>learnharness</title>
       <link>https://surfaced-x.pages.dev/item/learn-harness</link>
       <guid isPermaLink="true">https://surfaced-x.pages.dev/item/learn-harness</guid>
@@ -391,6 +415,14 @@
       <enclosure url="https://pixabay.com/get/g89aae0e16a6c4e7a82398c81f4ffa2e4d33133ed22aa23280d5d1b4c186252fe43fe31b95a10ecad7434f637b65a5a67b6e23bcb54a4e13d03abdd0598b54409_1280.jpg" type="image/jpeg" length="0" />
       <media:content url="https://pixabay.com/get/g89aae0e16a6c4e7a82398c81f4ffa2e4d33133ed22aa23280d5d1b4c186252fe43fe31b95a10ecad7434f637b65a5a67b6e23bcb54a4e13d03abdd0598b54409_1280.jpg" medium="image" type="image/jpeg" />
       <media:thumbnail url="https://pixabay.com/get/g89aae0e16a6c4e7a82398c81f4ffa2e4d33133ed22aa23280d5d1b4c186252fe43fe31b95a10ecad7434f637b65a5a67b6e23bcb54a4e13d03abdd0598b54409_1280.jpg" />
+    </item>
+    <item>
+      <title>chonk.cpp</title>
+      <link>https://surfaced-x.pages.dev/item/chonkcpp</link>
+      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/chonkcpp</guid>
+      <description>chonk.cpp is a highly optimized inference engine for large language models (LLMs) designed to run efficiently on consumer-grade NVIDIA GPUs. It allows users to load massive models, like the 95B Mistral 7B, onto GPUs with as little as 12GB of VRAM by intelligently offloading the remaining layers to system RAM. This makes advanced AI models accessible to individuals without enterprise-level hardware. It&apos;s built for fast decoding and aggregation serving, enabling real-time AI interactions.</description>
+      <category>Hidden Gems</category>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>Quoteblaze</title>
@@ -512,50 +544,6 @@
       <enclosure url="https://images.pexels.com/photos/2882669/pexels-photo-2882669.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
       <media:content url="https://images.pexels.com/photos/2882669/pexels-photo-2882669.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
       <media:thumbnail url="https://images.pexels.com/photos/2882669/pexels-photo-2882669.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
-    </item>
-    <item>
-      <title>Laser Grid</title>
-      <link>https://surfaced-x.pages.dev/item/laser-grid</link>
-      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/laser-grid</guid>
-      <description>Laser Grid is a free, browser-based logic puzzle game where players manipulate mirrors, portals, and other elements to guide lasers to their targets. It features a progression of chapters and increasingly complex levels, designed to challenge spatial reasoning and problem-solving skills. The game offers a save link to resume progress and achievements for completing levels perfectly. Created by a developer who enjoys crafting engaging puzzle experiences, it provides a mentally stimulating pastime directly within your web browser.</description>
-      <category>Hidden Gems</category>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://images.pexels.com/photos/7254419/pexels-photo-7254419.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
-      <media:content url="https://images.pexels.com/photos/7254419/pexels-photo-7254419.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://images.pexels.com/photos/7254419/pexels-photo-7254419.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
-    </item>
-    <item>
-      <title>DeepSeek SuperAgent Prototype</title>
-      <link>https://surfaced-x.pages.dev/item/dsh-superagent-prototype</link>
-      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/dsh-superagent-prototype</guid>
-      <description>The DeepSeek SuperAgent Prototype is a research project exploring the development of more autonomous agent systems, primarily built using TypeScript. It&apos;s not intended for production use and should be treated as experimental code, potentially containing bugs and inconsistent engineering practices. The core value lies in its demonstration of agent-based development, where coding agents contribute to the engineering process. It&apos;s a free, open-source initiative from DeepSeek-AI aimed at advancing research in AI agent capabilities and is particularly relevant for developers and researchers interested in the cutting edge of AI-driven software development.</description>
-      <category>Daily Tools</category>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://pixabay.com/get/g2e438836e8cfe07b12be63c2dd73554c2666bc5b67551a63bee5b0c9d5de117698be76ff096b189527bfc0c782095d6f659ab6ded131d2d6cdb1323fa652796d_1280.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://pixabay.com/get/g2e438836e8cfe07b12be63c2dd73554c2666bc5b67551a63bee5b0c9d5de117698be76ff096b189527bfc0c782095d6f659ab6ded131d2d6cdb1323fa652796d_1280.jpg" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://pixabay.com/get/g2e438836e8cfe07b12be63c2dd73554c2666bc5b67551a63bee5b0c9d5de117698be76ff096b189527bfc0c782095d6f659ab6ded131d2d6cdb1323fa652796d_1280.jpg" />
-    </item>
-    <item>
-      <title>No Slop UI</title>
-      <link>https://surfaced-x.pages.dev/item/no-slop-ui</link>
-      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/no-slop-ui</guid>
-      <description>No Slop UI is a frontend design skill designed for AI coding assistants like Claude Code and Codex. It addresses the common problem of AI-generated interfaces lacking polish or adhering to specific design principles, such as keeping owner information next to releases or maintaining filter visibility. The skill allows users to articulate their design needs more effectively to the AI, prompting it to make more refined and intuitive user interface adjustments, ultimately saving developers time on tedious front-end tweaks. It&apos;s built to improve the quality and usability of AI-assisted UI development.</description>
-      <category>Hidden Gems</category>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://images.pexels.com/photos/38791395/pexels-photo-38791395.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
-      <media:content url="https://images.pexels.com/photos/38791395/pexels-photo-38791395.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://images.pexels.com/photos/38791395/pexels-photo-38791395.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
-    </item>
-    <item>
-      <title>Aerial TV</title>
-      <link>https://surfaced-x.pages.dev/item/aerial-tv</link>
-      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/aerial-tv</guid>
-      <description>Aerial TV is an open-source, ad-free launcher for Android TV devices, inspired by the clean interface of tvOS. It replaces cluttered manufacturer home screens with a minimalist display of your apps, wallpapers, and captivating aerial screen savers. The launcher is designed for devices like Xiaomi, TCL, and other Chinese market TVs, but works on most Android TV boxes and projectors. It&apos;s free and open-source, offering a streamlined user experience without intrusive recommendations or advertisements. It excels at creating a visually pleasing and distraction-free media center environment.</description>
-      <category>Daily Tools</category>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://images.pexels.com/photos/28549934/pexels-photo-28549934.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
-      <media:content url="https://images.pexels.com/photos/28549934/pexels-photo-28549934.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://images.pexels.com/photos/28549934/pexels-photo-28549934.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
     </item>
   </channel>
 </rss>

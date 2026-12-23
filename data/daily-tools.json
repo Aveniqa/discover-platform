@@ -1,55 +1,5 @@
 [
   {
-    "id": 868,
-    "slug": "goldfish-app",
-    "toolName": "Goldfish",
-    "seoTitle": "Goldfish — AI Contextual Writing Assistant",
-    "whatItDoes": "Goldfish is an AI-powered writing assistant for Mac that proactively understands your work context. Unlike many AI tools that require extensive prompting and background explanation, Goldfish privately remembers your ongoing projects and writing activities across your Mac. It then uses this context to provide relevant suggestions and improvements directly within any application you're using. This allows for a more seamless and intuitive writing experience, as the AI already knows what you're trying to achieve.",
-    "category": "Productivity",
-    "whyItIsUseful": "Goldfish earns a permanent spot in a writer's workflow by removing the friction of repeatedly explaining context to an AI. Its ability to 'just know' what you're working on across your Mac significantly speeds up the writing process and improves the quality of suggestions. This is particularly beneficial for professionals, students, and anyone who writes extensively, as it reduces cognitive load and enhances creativity. The privacy-focused approach ensures your work remains secure. For users who value efficiency and intelligent assistance without constant interruption, Goldfish is a game-changer, making writing feel more natural and less like a chore.",
-    "imageIdea": "macbook screen with contextual ai suggestions",
-    "websiteLink": "https://www.producthunt.com/r/P4WFRWL26YL6CK",
-    "type": "tool",
-    "dateAdded": "2026-07-03",
-    "screenshotUrl": "/screenshots/goldfish-app.webp",
-    "everydayUse": "You're drafting an email to your team about a shared project, and Goldfish suggests better phrasing based on your recent meeting notes. Later, you're writing a personal blog post and it offers to expand on a point you've only briefly touched on.",
-    "signals": {
-      "checkedAt": "2026-10-28"
-    }
-  },
-  {
-    "id": 869,
-    "slug": "deepspec-code",
-    "toolName": "DeepSpec",
-    "seoTitle": "DeepSpec — Speculative Decoding Algorithms",
-    "whatItDoes": "DeepSpec is a full-stack codebase designed for training and evaluating speculative decoding algorithms. These algorithms are crucial for improving the efficiency and speed of large language models (LLMs) by allowing them to predict multiple future tokens in parallel, rather than sequentially. The project provides the necessary tools and infrastructure for researchers and developers to experiment with, implement, and benchmark these advanced decoding strategies, aiming to make LLMs more performant and accessible.",
-    "category": "Developer",
-    "whyItIsUseful": "For anyone working with or deploying large language models, DeepSpec offers a critical set of tools to enhance performance. Speculative decoding is a key area for optimizing LLM inference, and this codebase provides a comprehensive environment for exploring and implementing these techniques. It can lead to significant reductions in inference time and computational cost, making it more feasible to run powerful AI models on less powerful hardware or to serve more users concurrently. Researchers will find it an invaluable resource for advancing the state-of-the-art in efficient LLM generation, while practitioners can leverage it to build faster and more cost-effective AI applications.",
-    "imageIdea": "neural network graph with speculative paths",
-    "websiteLink": "https://github.com/deepseek-ai/DeepSpec",
-    "type": "tool",
-    "dateAdded": "2026-07-03",
-    "screenshotUrl": "/screenshots/deepspec-code.webp",
-    "everydayUse": "When you're trying to get a quick draft of that email to your team before a meeting, or when you're mapping out the fastest way to get everyone to agree on a restaurant for dinner.",
-    "signals": {
-      "checkedAt": "2026-10-28",
-      "github": {
-        "repo": "deepseek-ai/DeepSpec",
-        "stars": 7254,
-        "forks": 693,
-        "archived": false,
-        "pushedAt": "2026-07-09",
-        "license": "MIT"
-      },
-      "video": {
-        "id": "EWnu-pQ1Vt0",
-        "title": "DeepSeek Just Made AI 85% Faster : DSpark, DeepSpec Explained",
-        "channel": "Cloud Codes",
-        "durationSec": 596
-      }
-    }
-  },
-  {
     "id": 870,
     "slug": "loop-engineering-ai",
     "toolName": "loop-engineering",
@@ -8513,7 +8463,6 @@
     "whyItIsUseful": "For developers and enthusiasts looking to test or experience Xbox Series games on PC, vodka offers a powerful and efficient compatibility layer. Its core strength lies in its focus on raw performance, pushing frame rates and VRAM stability beyond what might be expected from a typical emulation or compatibility solution. The emphasis on effortless PC setup means less time fiddling with complex configurations and more time engaging with the games themselves. Its open-source nature fosters community contributions and transparency, making it a valuable tool for those invested in PC gaming and compatibility research. It's particularly useful for those who want to explore the technical aspects of running console games on PC hardware.",
     "everydayUse": "You want to try out a newly released Xbox Series game on your high-end PC but are unsure about its performance. You'd use vodka to see how smoothly it runs, focusing on achieving the highest possible frame rates and stable VRAM usage. It's for those moments when you prioritize pushing your hardware to its limits for the best possible visual experience.",
     "imageIdea": "game controller laptop setup",
-    "websiteLink": "https://github.com/skuza-oss/vodka",
     "type": "tool",
     "dateAdded": "2026-12-18",
     "signals": {
@@ -8587,6 +8536,55 @@
     "dateAdded": "2026-12-21",
     "signals": {
       "checkedAt": "2026-12-21"
+    }
+  },
+  {
+    "id": 1309,
+    "slug": "nomodem",
+    "toolName": "NoModem",
+    "seoTitle": "NoModem — ESP32 LTE on a Budget",
+    "whatItDoes": "NoModem enables your ESP32-S3 microcontroller to connect to LTE cellular networks without needing a dedicated modem chip or a physical SIM card. It leverages the Wi-Fi radio as a software-defined LTE phone using a SoftSIM, providing real IP addresses and standard UDP/TCP socket communication. This open-source project offers a surprisingly capable and inexpensive way to achieve mobile connectivity for IoT devices or personal projects. The core functionality involves sophisticated software manipulation of existing hardware, offering a free and highly accessible entry point into cellular data.",
+    "category": "Developer",
+    "whyItIsUseful": "For developers and makers, NoModem is revolutionary, democratizing cellular connectivity. It transforms a low-cost ESP32-S3 into a functional LTE device, eliminating the need for expensive cellular modules and SIM contracts for many applications. This dramatically reduces the barrier to entry for projects requiring remote data transmission, such as remote sensors, asset trackers, or simple mobile communication prototypes. Its ability to work with readily available ESP32-S3 boards means a vast community can experiment and build without significant investment. Users praise its ingenuity and the potential for offline-first applications and true independent connectivity.",
+    "everydayUse": "Imagine deploying a weather station in a remote area without Wi-Fi or cellular towers. NoModem lets your ESP32-S3 device connect to the nearest LTE signal, sending vital data back to you. Or, build a custom emergency beacon that can transmit its location using just an ESP32-S3 and a SoftSIM, ensuring communication even when traditional networks are down.",
+    "imageIdea": "ESP32-S3 microcontroller with antenna connected",
+    "websiteLink": "https://github.com/jonathanmuller/NoModem",
+    "type": "tool",
+    "dateAdded": "2026-12-23",
+    "signals": {
+      "checkedAt": "2026-12-23",
+      "github": {
+        "repo": "jonathanmuller/NoModem",
+        "stars": 10941,
+        "forks": 1446,
+        "archived": false,
+        "pushedAt": "2026-12-22",
+        "license": "AGPL-3.0"
+      }
+    }
+  },
+  {
+    "id": 1310,
+    "slug": "mitnc-license",
+    "toolName": "MITNC License",
+    "seoTitle": "MITNC License — Permissive Terms Excluding Anthropic",
+    "whatItDoes": "The MITNC License (MITNC-1.0) is a novel open-source license designed to provide MIT-style permissions for copying, modifying, merging, publishing, distributing, and selling software, research, and other creative works. Its key differentiator is its explicit exclusion of Anthropic, PBC, its affiliates, personnel, and related models from all granted rights. It also reserves all text-and-data-mining rights, specifically referencing the EU DSM Directive. This license offers a highly permissive framework for most users while introducing a specific restriction for a particular entity, presenting a free and unique licensing option for creators.",
+    "category": "Developer",
+    "whyItIsUseful": "For open-source developers and organizations, the MITNC License provides a familiar, permissive framework similar to the widely adopted MIT License, ensuring broad adoption and usability. However, it uniquely addresses concerns about large AI companies potentially leveraging open-source work for training proprietary models without explicit consent or attribution. By excluding Anthropic, PBC, it offers a way to share work openly while maintaining control over its use in specific contexts. This license is particularly valuable for those who want to contribute to the open-source community but wish to set boundaries regarding AI training data, fostering a more equitable ecosystem.",
+    "everydayUse": "If you're an independent developer releasing a tool or library, you can apply the MITNC License to ensure your work is freely available for most to use and build upon, but not for training specific AI models you wish to exclude. It's a straightforward way to contribute to open source while asserting your preferences on how your creations are utilized in the evolving AI landscape.",
+    "imageIdea": "legal document with 'MITNC' stamp",
+    "websiteLink": "https://github.com/the-shop/mitnc",
+    "type": "tool",
+    "dateAdded": "2026-12-23",
+    "signals": {
+      "checkedAt": "2026-12-23",
+      "github": {
+        "repo": "the-shop/mitnc",
+        "stars": 23288,
+        "forks": 648,
+        "archived": false,
+        "pushedAt": "2026-12-23"
+      }
     }
   }
 ]

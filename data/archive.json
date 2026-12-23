@@ -49107,5 +49107,101 @@
       }
     },
     "archivedAt": "2026-12-21"
+  },
+  {
+    "id": 814,
+    "slug": "tinywow-ai-tools",
+    "name": "TinyWow AI Tools",
+    "seoTitle": "TinyWow AI Tools — Free AI-powered utilities",
+    "whatItDoes": "TinyWow offers a vast collection of free AI-powered tools for various tasks, from PDF manipulation and image editing to text generation and video conversion. Built with a focus on accessibility and ease of use, it aims to democratize access to powerful AI functionalities without requiring technical expertise or subscriptions. Users can convert PDFs to Word documents, remove backgrounds from images, generate social media captions, or even translate text, all within a simple web interface.",
+    "category": "Productivity",
+    "whyItIsUseful": "While many AI toolkits exist, TinyWow stands out for its comprehensive suite of *truly free* and integrated utilities. Unlike competitors that often gate basic functionality behind paywalls or require extensive sign-ups, TinyWow allows immediate use for a wide range of common digital tasks. Its strength lies in its sheer breadth; instead of needing separate tools for PDF editing, image resizing, and video conversion, users can find them all in one place, often with surprisingly good results. This makes it incredibly valuable for students, small business owners, or anyone who needs to perform quick, one-off digital transformations without investing in expensive software or navigating complex AI platforms. Power users appreciate the ability to chain certain functions, like converting a scanned document to an editable PDF, then extracting text using another AI tool on the same site.",
+    "imageIdea": "magnifying glass over a stack of diverse digital files",
+    "websiteLink": "https://www.tinywow.com",
+    "type": "hidden-gem",
+    "dateAdded": "2026-05-19",
+    "screenshotUrl": "/screenshots/tinywow-ai-tools.webp",
+    "everydayUse": "You need to quickly convert a scanned PDF receipt into an editable spreadsheet for your household budget. Or perhaps you're trying to find a specific quote from a lengthy article you saved for later, and you need to extract the text from an image.",
+    "signals": {
+      "checkedAt": "2026-11-30"
+    },
+    "archivedAt": "2026-12-23"
+  },
+  {
+    "id": 815,
+    "slug": "excalidraw-collaborative-whiteboard",
+    "name": "Excalidraw",
+    "seoTitle": "Excalidraw — Collaborative digital whiteboard",
+    "whatItDoes": "Excalidraw is an open-source virtual whiteboard that emphasizes ease of use and a hand-drawn aesthetic. It's designed for quickly sketching diagrams, wireframes, flowcharts, and mockups, making it ideal for collaborative brainstorming sessions or explaining complex ideas visually. The tool features a minimalist interface with a variety of drawing tools and shapes, all rendered in a distinctive, approachable style that feels more like sketching on paper than using rigid digital tools. It supports real-time collaboration, allowing multiple users to contribute to a drawing simultaneously.",
+    "category": "Productivity",
+    "whyItIsUseful": "Excalidraw has gained traction among developers and designers for its frictionless approach to visual communication. Its primary advantage over more feature-rich, but often clunky, whiteboard applications is its speed and intuitive nature. The hand-drawn style lowers the barrier to entry, encouraging users to focus on ideas rather than perfect execution. Real-time collaboration is seamless, making it perfect for remote team meetings where quick ideation is crucial. Unlike enterprise-level solutions that can feel overwhelming, Excalidraw feels approachable and fun. Its open-source nature also means it's constantly evolving based on community contributions, and you can even host your own instance for added privacy. It's a go-to for anyone who needs to rapidly visualize concepts without getting bogged down in tool complexity.",
+    "imageIdea": "sketchbook with a pencil and a glowing lightbulb",
+    "websiteLink": "https://excalidraw.com",
+    "type": "hidden-gem",
+    "dateAdded": "2026-05-19",
+    "screenshotUrl": "/screenshots/excalidraw-collaborative-whiteboard.webp",
+    "everydayUse": "You're planning a group trip and need to map out a rough itinerary or decide on activities. When you need to quickly sketch out a process for a colleague before you go on vacation, or even just organize those browser tabs you meant to read later.",
+    "signals": {
+      "checkedAt": "2026-11-30",
+      "video": {
+        "id": "OU83LfTIWn8",
+        "title": "How to Use Excalidraw: Complete Beginner Tutorial (2026 Update)",
+        "channel": "Lvl 99 TechSkillz",
+        "durationSec": 185
+      }
+    },
+    "archivedAt": "2026-12-23"
+  },
+  {
+    "id": 868,
+    "slug": "goldfish-app",
+    "toolName": "Goldfish",
+    "seoTitle": "Goldfish — AI Contextual Writing Assistant",
+    "whatItDoes": "Goldfish is an AI-powered writing assistant for Mac that proactively understands your work context. Unlike many AI tools that require extensive prompting and background explanation, Goldfish privately remembers your ongoing projects and writing activities across your Mac. It then uses this context to provide relevant suggestions and improvements directly within any application you're using. This allows for a more seamless and intuitive writing experience, as the AI already knows what you're trying to achieve.",
+    "category": "Productivity",
+    "whyItIsUseful": "Goldfish earns a permanent spot in a writer's workflow by removing the friction of repeatedly explaining context to an AI. Its ability to 'just know' what you're working on across your Mac significantly speeds up the writing process and improves the quality of suggestions. This is particularly beneficial for professionals, students, and anyone who writes extensively, as it reduces cognitive load and enhances creativity. The privacy-focused approach ensures your work remains secure. For users who value efficiency and intelligent assistance without constant interruption, Goldfish is a game-changer, making writing feel more natural and less like a chore.",
+    "imageIdea": "macbook screen with contextual ai suggestions",
+    "websiteLink": "https://www.producthunt.com/r/P4WFRWL26YL6CK",
+    "type": "tool",
+    "dateAdded": "2026-07-03",
+    "screenshotUrl": "/screenshots/goldfish-app.webp",
+    "everydayUse": "You're drafting an email to your team about a shared project, and Goldfish suggests better phrasing based on your recent meeting notes. Later, you're writing a personal blog post and it offers to expand on a point you've only briefly touched on.",
+    "signals": {
+      "checkedAt": "2026-10-28"
+    },
+    "archivedAt": "2026-12-23"
+  },
+  {
+    "id": 869,
+    "slug": "deepspec-code",
+    "toolName": "DeepSpec",
+    "seoTitle": "DeepSpec — Speculative Decoding Algorithms",
+    "whatItDoes": "DeepSpec is a full-stack codebase designed for training and evaluating speculative decoding algorithms. These algorithms are crucial for improving the efficiency and speed of large language models (LLMs) by allowing them to predict multiple future tokens in parallel, rather than sequentially. The project provides the necessary tools and infrastructure for researchers and developers to experiment with, implement, and benchmark these advanced decoding strategies, aiming to make LLMs more performant and accessible.",
+    "category": "Developer",
+    "whyItIsUseful": "For anyone working with or deploying large language models, DeepSpec offers a critical set of tools to enhance performance. Speculative decoding is a key area for optimizing LLM inference, and this codebase provides a comprehensive environment for exploring and implementing these techniques. It can lead to significant reductions in inference time and computational cost, making it more feasible to run powerful AI models on less powerful hardware or to serve more users concurrently. Researchers will find it an invaluable resource for advancing the state-of-the-art in efficient LLM generation, while practitioners can leverage it to build faster and more cost-effective AI applications.",
+    "imageIdea": "neural network graph with speculative paths",
+    "websiteLink": "https://github.com/deepseek-ai/DeepSpec",
+    "type": "tool",
+    "dateAdded": "2026-07-03",
+    "screenshotUrl": "/screenshots/deepspec-code.webp",
+    "everydayUse": "When you're trying to get a quick draft of that email to your team before a meeting, or when you're mapping out the fastest way to get everyone to agree on a restaurant for dinner.",
+    "signals": {
+      "checkedAt": "2026-10-28",
+      "github": {
+        "repo": "deepseek-ai/DeepSpec",
+        "stars": 7254,
+        "forks": 693,
+        "archived": false,
+        "pushedAt": "2026-07-09",
+        "license": "MIT"
+      },
+      "video": {
+        "id": "EWnu-pQ1Vt0",
+        "title": "DeepSeek Just Made AI 85% Faster : DSpark, DeepSpec Explained",
+        "channel": "Cloud Codes",
+        "durationSec": 596
+      }
+    },
+    "archivedAt": "2026-12-23"
   }
 ]

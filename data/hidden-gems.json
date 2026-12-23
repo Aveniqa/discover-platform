@@ -1,47 +1,5 @@
 [
   {
-    "id": 814,
-    "slug": "tinywow-ai-tools",
-    "name": "TinyWow AI Tools",
-    "seoTitle": "TinyWow AI Tools — Free AI-powered utilities",
-    "whatItDoes": "TinyWow offers a vast collection of free AI-powered tools for various tasks, from PDF manipulation and image editing to text generation and video conversion. Built with a focus on accessibility and ease of use, it aims to democratize access to powerful AI functionalities without requiring technical expertise or subscriptions. Users can convert PDFs to Word documents, remove backgrounds from images, generate social media captions, or even translate text, all within a simple web interface.",
-    "category": "Productivity",
-    "whyItIsUseful": "While many AI toolkits exist, TinyWow stands out for its comprehensive suite of *truly free* and integrated utilities. Unlike competitors that often gate basic functionality behind paywalls or require extensive sign-ups, TinyWow allows immediate use for a wide range of common digital tasks. Its strength lies in its sheer breadth; instead of needing separate tools for PDF editing, image resizing, and video conversion, users can find them all in one place, often with surprisingly good results. This makes it incredibly valuable for students, small business owners, or anyone who needs to perform quick, one-off digital transformations without investing in expensive software or navigating complex AI platforms. Power users appreciate the ability to chain certain functions, like converting a scanned document to an editable PDF, then extracting text using another AI tool on the same site.",
-    "imageIdea": "magnifying glass over a stack of diverse digital files",
-    "websiteLink": "https://www.tinywow.com",
-    "type": "hidden-gem",
-    "dateAdded": "2026-05-19",
-    "screenshotUrl": "/screenshots/tinywow-ai-tools.webp",
-    "everydayUse": "You need to quickly convert a scanned PDF receipt into an editable spreadsheet for your household budget. Or perhaps you're trying to find a specific quote from a lengthy article you saved for later, and you need to extract the text from an image.",
-    "signals": {
-      "checkedAt": "2026-11-30"
-    }
-  },
-  {
-    "id": 815,
-    "slug": "excalidraw-collaborative-whiteboard",
-    "name": "Excalidraw",
-    "seoTitle": "Excalidraw — Collaborative digital whiteboard",
-    "whatItDoes": "Excalidraw is an open-source virtual whiteboard that emphasizes ease of use and a hand-drawn aesthetic. It's designed for quickly sketching diagrams, wireframes, flowcharts, and mockups, making it ideal for collaborative brainstorming sessions or explaining complex ideas visually. The tool features a minimalist interface with a variety of drawing tools and shapes, all rendered in a distinctive, approachable style that feels more like sketching on paper than using rigid digital tools. It supports real-time collaboration, allowing multiple users to contribute to a drawing simultaneously.",
-    "category": "Productivity",
-    "whyItIsUseful": "Excalidraw has gained traction among developers and designers for its frictionless approach to visual communication. Its primary advantage over more feature-rich, but often clunky, whiteboard applications is its speed and intuitive nature. The hand-drawn style lowers the barrier to entry, encouraging users to focus on ideas rather than perfect execution. Real-time collaboration is seamless, making it perfect for remote team meetings where quick ideation is crucial. Unlike enterprise-level solutions that can feel overwhelming, Excalidraw feels approachable and fun. Its open-source nature also means it's constantly evolving based on community contributions, and you can even host your own instance for added privacy. It's a go-to for anyone who needs to rapidly visualize concepts without getting bogged down in tool complexity.",
-    "imageIdea": "sketchbook with a pencil and a glowing lightbulb",
-    "websiteLink": "https://excalidraw.com",
-    "type": "hidden-gem",
-    "dateAdded": "2026-05-19",
-    "screenshotUrl": "/screenshots/excalidraw-collaborative-whiteboard.webp",
-    "everydayUse": "You're planning a group trip and need to map out a rough itinerary or decide on activities. When you need to quickly sketch out a process for a colleague before you go on vacation, or even just organize those browser tabs you meant to read later.",
-    "signals": {
-      "checkedAt": "2026-11-30",
-      "video": {
-        "id": "OU83LfTIWn8",
-        "title": "How to Use Excalidraw: Complete Beginner Tutorial (2026 Update)",
-        "channel": "Lvl 99 TechSkillz",
-        "durationSec": 185
-      }
-    }
-  },
-  {
     "id": 816,
     "slug": "ciechanow-internal-combustion-engine",
     "name": "Internal Combustion Engine",
@@ -3916,7 +3874,7 @@
     "dateAdded": "2026-08-18",
     "screenshotUrl": "/screenshots/desktopcolors.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-23"
     }
   },
   {
@@ -3934,7 +3892,7 @@
     "dateAdded": "2026-08-18",
     "screenshotUrl": "/screenshots/write-md.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-23"
     }
   },
   {
@@ -3952,13 +3910,13 @@
     "dateAdded": "2026-08-18",
     "screenshotUrl": "/screenshots/arcade-maker.webp",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-23",
       "github": {
         "repo": "ArcadeMakerSources/ArcadeMaker",
-        "stars": 160,
-        "forks": 16,
+        "stars": 166,
+        "forks": 19,
         "archived": false,
-        "pushedAt": "2026-10-27",
+        "pushedAt": "2026-12-13",
         "license": "MIT"
       }
     }
@@ -3978,7 +3936,7 @@
     "dateAdded": "2026-08-18",
     "screenshotUrl": "/screenshots/openrouter-gpt5-6-sol-pricing-cut.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-23"
     }
   },
   {
@@ -3996,7 +3954,7 @@
     "dateAdded": "2026-08-19",
     "screenshotUrl": "/screenshots/luacad.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-23"
     }
   },
   {
@@ -4014,13 +3972,13 @@
     "dateAdded": "2026-08-19",
     "screenshotUrl": "/screenshots/mole-research-agent.webp",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-23",
       "github": {
         "repo": "lajosdeme/mole",
-        "stars": 317,
+        "stars": 324,
         "forks": 20,
         "archived": false,
-        "pushedAt": "2026-10-28",
+        "pushedAt": "2026-11-24",
         "license": "Apache-2.0"
       }
     }
@@ -4040,7 +3998,7 @@
     "dateAdded": "2026-08-19",
     "screenshotUrl": "/screenshots/mic-drop-karaoke.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-23"
     }
   },
   {
@@ -4058,7 +4016,7 @@
     "dateAdded": "2026-08-19",
     "screenshotUrl": "/screenshots/modelmap-huggingface-viz.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-23"
     }
   },
   {
@@ -4076,7 +4034,13 @@
     "dateAdded": "2026-08-19",
     "screenshotUrl": "/screenshots/openlogi-logistics-platform.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-23",
+      "video": {
+        "id": "qVVwZnd_2_U",
+        "title": "OpenLogi 🖱️⌨️ The Open Source alternative that will humiliate Options+ 🤬Logitech should be ASHAMED!",
+        "channel": "GuiPoM - G. testé !",
+        "durationSec": 1628
+      }
     }
   },
   {
@@ -4094,13 +4058,13 @@
     "dateAdded": "2026-08-20",
     "screenshotUrl": "/screenshots/lucasartsifier.webp",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-23",
       "github": {
         "repo": "katiahayati/lucasartsifier",
         "stars": 51,
         "forks": 1,
         "archived": false,
-        "pushedAt": "2026-08-25"
+        "pushedAt": "2026-12-09"
       }
     }
   },
@@ -4119,7 +4083,7 @@
     "dateAdded": "2026-08-20",
     "screenshotUrl": "/screenshots/dontpastetheai.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-23"
     }
   },
   {
@@ -4137,7 +4101,7 @@
     "dateAdded": "2026-08-20",
     "screenshotUrl": "/screenshots/the-old-new-thing-windows-rorschach-test.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-23"
     }
   },
   {
@@ -4154,7 +4118,7 @@
     "dateAdded": "2026-08-20",
     "websiteLink": "https://www.commandlinefu.com/",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-23"
     }
   },
   {
@@ -4171,7 +4135,7 @@
     "type": "hidden-gem",
     "dateAdded": "2026-08-20",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-23"
     }
   },
   {
@@ -4188,7 +4152,7 @@
     "type": "hidden-gem",
     "dateAdded": "2026-08-21",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-23"
     }
   },
   {
@@ -4206,7 +4170,7 @@
     "dateAdded": "2026-08-21",
     "screenshotUrl": "/screenshots/zotero-groups.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-23"
     }
   },
   {
@@ -4224,7 +4188,7 @@
     "dateAdded": "2026-08-22",
     "screenshotUrl": "/screenshots/rust-glancer.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-23"
     }
   },
   {
@@ -4242,7 +4206,7 @@
     "dateAdded": "2026-08-22",
     "screenshotUrl": "/screenshots/felony-bench.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-23"
     }
   },
   {
@@ -4260,7 +4224,7 @@
     "dateAdded": "2026-08-22",
     "screenshotUrl": "/screenshots/beancount-ledger.webp",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-23",
       "video": {
         "id": "Ef3AUuNpfR8",
         "title": "Beancount.io v3.0 Launch: The GitHub of Finance — Your Accounting Data, Your Control",
@@ -4284,13 +4248,7 @@
     "dateAdded": "2026-08-22",
     "screenshotUrl": "/screenshots/hidden-gem-explainshell.webp",
     "signals": {
-      "checkedAt": "2026-10-28",
-      "video": {
-        "id": "Eh3Ttzi3aVQ",
-        "title": "Neovim - explainshell and shellcheck (shell scripting)",
-        "channel": "Avahe Kellenberger",
-        "durationSec": 281
-      }
+      "checkedAt": "2026-12-23"
     }
   },
   {
@@ -7507,5 +7465,47 @@
       "checkedAt": "2026-12-21"
     },
     "screenshotUrl": "/screenshots/mailaccess.webp"
+  },
+  {
+    "id": 1273,
+    "slug": "chonkcpp",
+    "name": "chonk.cpp",
+    "seoTitle": "chonk.cpp — AI model serving on GPU",
+    "whatItDoes": "chonk.cpp is a highly optimized inference engine for large language models (LLMs) designed to run efficiently on consumer-grade NVIDIA GPUs. It allows users to load massive models, like the 95B Mistral 7B, onto GPUs with as little as 12GB of VRAM by intelligently offloading the remaining layers to system RAM. This makes advanced AI models accessible to individuals without enterprise-level hardware. It's built for fast decoding and aggregation serving, enabling real-time AI interactions.",
+    "category": "Developer",
+    "whyItIsUseful": "This tool is a game-changer for developers and AI enthusiasts who want to experiment with and deploy large language models locally. It bypasses the need for expensive, high-VRAM GPUs by using a clever system RAM offloading technique, making powerful AI accessible on more common hardware. Its efficiency is remarkable, demonstrated by its high token-per-second throughput. Users appreciate its straightforward installation process and the ability to run models that would otherwise be out of reach, fostering local experimentation and development.",
+    "everydayUse": "If you're a developer wanting to build a chatbot that runs locally, you'd use chonk.cpp to quickly load and test advanced AI models without needing to rent cloud servers. It's ideal for prototyping AI-powered features for personal projects or learning new LLM architectures.",
+    "imageIdea": "stack of computer chips with RAM modules",
+    "websiteLink": "https://github.com/V3sr/chonk.cpp",
+    "type": "hidden-gem",
+    "dateAdded": "2026-12-23",
+    "signals": {
+      "checkedAt": "2026-12-23",
+      "github": {
+        "repo": "V3sr/chonk.cpp",
+        "stars": 341,
+        "forks": 29,
+        "archived": false,
+        "pushedAt": "2026-12-22",
+        "license": "MIT"
+      }
+    }
+  },
+  {
+    "id": 1274,
+    "slug": "free-tts-generator",
+    "name": "Free TTS Generator",
+    "seoTitle": "Free TTS Generator — AI voices on device",
+    "whatItDoes": "The Free TTS Generator by Mesmer is a web-based tool that provides text-to-speech (TTS) functionality directly within your browser, running entirely on your device. It offers ten distinct AI-generated voices and requires no sign-up or cloud processing, ensuring your text remains private. The tool is remarkably lightweight, with the application code weighing in at under a megabyte, and boasts fast generation speeds, making it an immediate and accessible solution for voice generation needs.",
+    "category": "Entertainment",
+    "whyItIsUseful": "This TTS generator is a standout because it prioritizes user privacy and accessibility by running all processing locally. Unlike many other free TTS tools that require sign-ups, track usage, or rely on cloud servers, this one is completely self-contained within your browser tab. The inclusion of ten diverse voices and its impressive speed make it a versatile option for content creators, students needing to listen to text, or anyone who values having a private, on-demand voice synthesis tool without any barriers to entry.",
+    "everydayUse": "When you need to quickly hear an article you're reading aloud without leaving your current webpage, you can paste the text into this generator. It's perfect for students needing to review notes audibly or for anyone who prefers listening to reading for a bit of downtime.",
+    "imageIdea": "vintage microphone with sound waves",
+    "websiteLink": "https://mesmer.tools/free-tools/tts-generator",
+    "type": "hidden-gem",
+    "dateAdded": "2026-12-23",
+    "signals": {
+      "checkedAt": "2026-12-23"
+    }
   }
 ]
