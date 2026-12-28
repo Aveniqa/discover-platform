@@ -1,57 +1,5 @@
 [
   {
-    "id": 870,
-    "slug": "loop-engineering-ai",
-    "toolName": "loop-engineering",
-    "seoTitle": "loop-engineering — AI Coding Agents Patterns",
-    "whatItDoes": "Loop Engineering provides practical patterns, starters, and CLI tools for designing systems that effectively prompt and orchestrate AI coding agents. Inspired by prominent figures in the AI and software design fields, it focuses on building robust and scalable AI agent systems. The project includes utilities like `loop-audit` to help analyze and improve agent behavior, encouraging a systematic approach to developing AI-powered solutions. It's designed for developers who want to create more intelligent and autonomous systems by leveraging the power of multiple AI agents working in concert.",
-    "category": "Developer",
-    "whyItIsUseful": "This project is highly valuable for developers venturing into the complex world of AI agent engineering. It abstracts away much of the boilerplate and offers proven design patterns, significantly accelerating the development of sophisticated AI systems. The inclusion of tools for auditing and refining agent performance means users can build more reliable and efficient AI applications. For teams building AI copilots, automated coding assistants, or complex simulation environments, loop-engineering offers a structured and well-supported path to success. It empowers developers to move beyond simple AI prompts and build truly integrated, agent-driven workflows.",
-    "imageIdea": "workflow diagram with interconnected ai agents",
-    "websiteLink": "https://github.com/cobusgreyling/loop-engineering",
-    "type": "tool",
-    "dateAdded": "2026-07-03",
-    "screenshotUrl": "/screenshots/loop-engineering-ai.webp",
-    "everydayUse": "When you're trying to automate a repetitive coding task and want to ensure the AI agent's logic is sound, you'd use this. If you're designing a new AI assistant and need to structure its interactions for maximum efficiency, you'd reach for this tool.",
-    "signals": {
-      "checkedAt": "2026-10-28",
-      "github": {
-        "repo": "cobusgreyling/loop-engineering",
-        "stars": 11654,
-        "forks": 1570,
-        "archived": false,
-        "pushedAt": "2026-10-28",
-        "license": "MIT"
-      }
-    }
-  },
-  {
-    "id": 871,
-    "slug": "astrid-os-book",
-    "toolName": "Astrid OS Book",
-    "seoTitle": "Astrid OS Book — OS Reference Documentation",
-    "whatItDoes": "This comprehensive documentation, presented as a book, serves as the definitive guide to the Astrid Operating System. It meticulously details the kernel, capsule management, host ABI, inter-process communication via the bus, and the overall security model.  It's a free, open-source resource designed to provide in-depth technical understanding for developers and contributors interested in the inner workings of Astrid OS. The book excels at explaining complex architectural decisions and their implications for system stability and security.",
-    "category": "Reference",
-    "whyItIsUseful": "For anyone delving into the Astrid OS ecosystem, this book is indispensable. It provides a foundational understanding crucial for contributing to the project, debugging issues, or simply grasping its design philosophy. The detailed explanations of the kernel and security model are particularly valuable for developers aiming to build robust applications or understand potential vulnerabilities. Its open-source nature ensures transparency and accessibility. The structured approach, covering everything from core components to advanced security concepts, makes it an excellent learning resource for both newcomers and seasoned system engineers.",
-    "imageIdea": "technical documentation book on desk",
-    "websiteLink": "https://github.com/unicity-astrid/book",
-    "type": "tool",
-    "dateAdded": "2026-07-04",
-    "screenshotUrl": "/screenshots/astrid-os-book.webp",
-    "everydayUse": "You're debugging a tricky inter-process communication issue on your Astrid system and need to understand how the bus handles messages. Or perhaps you're planning a new feature and want to confirm the exact behavior of a kernel system call for your implementation.",
-    "signals": {
-      "checkedAt": "2026-10-28",
-      "github": {
-        "repo": "unicity-astrid/book",
-        "stars": 7451,
-        "forks": 32,
-        "archived": false,
-        "pushedAt": "2026-09-08",
-        "license": "Apache-2.0"
-      }
-    }
-  },
-  {
     "id": 872,
     "slug": "astrid-os-handbook",
     "toolName": "Astrid OS Handbook",
@@ -8561,7 +8509,8 @@
         "pushedAt": "2026-12-22",
         "license": "AGPL-3.0"
       }
-    }
+    },
+    "screenshotUrl": "/screenshots/nomodem.webp"
   },
   {
     "id": 1310,
@@ -8585,6 +8534,71 @@
         "archived": false,
         "pushedAt": "2026-12-23"
       }
-    }
+    },
+    "screenshotUrl": "/screenshots/mitnc-license.webp"
+  },
+  {
+    "id": 1311,
+    "slug": "opensky",
+    "toolName": "opensky",
+    "seoTitle": "Opensky — Voice Control for Your Computer",
+    "whatItDoes": "Opensky is a free, open-source AI desktop agent designed to allow users to control their macOS, Windows, or Linux computers using voice or text commands. It acts as a powerful alternative to proprietary solutions, enabling you to open applications, navigate interfaces, click buttons, scroll, and type across different windows. You can leverage your existing OpenAI ChatGPT plan, use your own API key, or run AI models entirely offline with options like Ollama and Whisper for enhanced privacy and control. Voice command functionality is available immediately upon installation on Mac and Windows.",
+    "category": "Developer",
+    "whyItIsUseful": "Opensky significantly boosts productivity by allowing hands-free or streamlined interaction with your computer, making it ideal for multitasking or users with accessibility needs. Its open-source nature fosters transparency and allows for community contributions, ensuring continuous improvement. The flexibility to use local AI models is a major advantage for privacy-conscious users or those who want to avoid API costs. It excels at automating repetitive desktop tasks, freeing up mental bandwidth and saving valuable time. Enthusiastic users praise its responsiveness and the ability to customize its behavior. Developers and power users who manage complex workflows will find it particularly indispensable.",
+    "everydayUse": "Imagine you're juggling multiple projects and need to quickly switch between your code editor, a browser tab for documentation, and your terminal. With Opensky, you can simply say 'Open VS Code' or 'Search for X on Stack Overflow' without taking your hands off the keyboard or interrupting your flow. It's also great for setting up meeting reminders or launching your favorite music player while you're busy with other tasks.",
+    "imageIdea": "person using voice assistant laptop",
+    "websiteLink": "https://github.com/saadkamal/opensky",
+    "type": "tool",
+    "dateAdded": "2026-12-28",
+    "signals": {
+      "checkedAt": "2026-12-28",
+      "github": {
+        "repo": "saadkamal/opensky",
+        "stars": 9455,
+        "forks": 1418,
+        "archived": false,
+        "pushedAt": "2026-12-28",
+        "license": "MIT"
+      },
+      "video": {
+        "id": "e_Aj5m0U0Y4",
+        "title": "OpenSky vs OpenAI Skydive: $0 Local AI Takes Over Your Windows PC in 309ms!",
+        "channel": "Ray Codes",
+        "durationSec": 817
+      }
+    },
+    "screenshotUrl": "/screenshots/opensky.webp"
+  },
+  {
+    "id": 1312,
+    "slug": "blood",
+    "toolName": "blood",
+    "seoTitle": "Blood — Fast Programming Language",
+    "whatItDoes": "Blood is a new, general-purpose programming language engineered for exceptional speed, aiming to be a 'stupidly fast language for building anything.' It compiles to native code and WebAssembly, making it versatile for various platforms and applications. Developed with a focus on performance, Blood's architecture is designed to optimize execution speed. While currently in the early pre-alpha stage, it holds the promise of efficient development for demanding software. Blood is free and open-source, encouraging community involvement in its development and evolution.",
+    "category": "Developer",
+    "whyItIsUseful": "For developers seeking maximum performance, Blood offers a compelling new option that challenges existing benchmarks. Its ability to compile to both native executables and WebAssembly means it can power high-performance desktop applications and lightning-fast web frontends or backends. The language's core design prioritizes speed, which can translate into significant improvements for computationally intensive tasks. As an open-source project, it provides an opportunity for developers to contribute to a cutting-edge technology and gain early experience with a language that could shape future software development. It's particularly valuable for those working on systems programming, game development, or performance-critical backend services where every millisecond counts.",
+    "everydayUse": "When you're building a computationally intensive application, like a real-time data processing pipeline or a complex simulation, Blood can help you achieve much faster execution times compared to other languages. This means your application can handle more data, provide quicker results, and deliver a smoother user experience, especially in scenarios where performance is paramount.",
+    "imageIdea": "abstract fast flowing code",
+    "websiteLink": "https://github.com/anomalyco/blood",
+    "type": "tool",
+    "dateAdded": "2026-12-28",
+    "signals": {
+      "checkedAt": "2026-12-28",
+      "github": {
+        "repo": "anomalyco/blood",
+        "stars": 19739,
+        "forks": 829,
+        "archived": false,
+        "pushedAt": "2026-12-28",
+        "license": "MIT"
+      },
+      "video": {
+        "id": "tF1XM_RmHCI",
+        "title": "Blood Programming Language for Agents in 6 Minutes",
+        "channel": "Developers Digest",
+        "durationSec": 348
+      }
+    },
+    "screenshotUrl": "/screenshots/blood.webp"
   }
 ]

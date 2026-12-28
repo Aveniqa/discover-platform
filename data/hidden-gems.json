@@ -1,41 +1,5 @@
 [
   {
-    "id": 816,
-    "slug": "ciechanow-internal-combustion-engine",
-    "name": "Internal Combustion Engine",
-    "seoTitle": "Internal Combustion Engine — Interactive Simulation Explained",
-    "whatItDoes": "This is a highly interactive and visually rich web-based simulation that breaks down the complex workings of an internal combustion engine. Developed by Bartek, it allows users to explore the thermodynamics, mechanics, and fluid dynamics involved in the process. You can manipulate parameters like throttle, ignition timing, and fuel mixture to see in real-time how these changes affect the engine's performance and operation. It's an incredibly detailed and educational tool for anyone curious about how cars and other machines are powered.",
-    "category": "Education",
-    "whyItIsUseful": "While many resources explain internal combustion engines, few offer this level of interactive depth and clarity. Ciechanow's approach, using elegant web graphics and clear explanations, makes a notoriously complex topic accessible and engaging. Power users, like engineering students or hobbyist mechanics, can use this to test hypotheses and gain an intuitive understanding that textbooks often fail to provide. Its ability to visualize the interplay of forces and energy transfer, and to see the immediate consequences of parameter changes, makes it a standout tool for hands-on learning and exploration. It’s far more illuminating than static diagrams or dry text.",
-    "imageIdea": "cutaway view engine schematic",
-    "websiteLink": "https://ciechanow.ski/internal-combustion-engine/",
-    "type": "hidden-gem",
-    "dateAdded": "2026-07-01",
-    "screenshotUrl": "/screenshots/ciechanow-internal-combustion-engine.webp",
-    "everydayUse": "You're trying to understand why your car's check engine light is on after a long road trip. Or perhaps you're helping a younger sibling with a science project and need to explain how a car actually moves.",
-    "signals": {
-      "checkedAt": "2026-11-30"
-    }
-  },
-  {
-    "id": 819,
-    "slug": "zcode-claude-code",
-    "name": "ZCode: Claude Code from the Makers of GLM",
-    "seoTitle": "ZCode — AI Code Assistant",
-    "whatItDoes": "ZCode is a new AI-powered coding assistant developed by the creators of GLM (General Language Model), a prominent AI research organization. It's designed to help developers write, debug, and optimize code more efficiently. Leveraging advanced large language models, ZCode understands context, suggests code completions, identifies potential errors, and can even generate boilerplate code based on natural language descriptions. The tool aims to streamline the software development lifecycle by providing intelligent assistance directly within the coding environment.",
-    "category": "Developer",
-    "whyItIsUseful": "In a crowded AI coding assistant market, ZCode stands out due to the pedigree of its developers and its potential to offer sophisticated, nuanced code assistance. The makers of GLM are known for pushing the boundaries of AI capabilities, suggesting ZCode might offer advantages in understanding complex code logic or generating more idiomatic and efficient code. For developers who value cutting-edge AI research applied directly to their workflow, ZCode promises a powerful, integrated solution. It’s particularly useful for those working on intricate projects or seeking to adopt the latest advancements in AI-assisted programming, potentially reducing development time and improving code quality significantly.",
-    "imageIdea": "glowing code editor interface",
-    "websiteLink": "https://zcode.z.ai/cn",
-    "type": "hidden-gem",
-    "dateAdded": "2026-07-01",
-    "screenshotUrl": "/screenshots/zcode-claude-code.webp",
-    "everydayUse": "You're stuck on a stubborn bug late on a Tuesday night and need to get it fixed before your morning meeting. Or perhaps you're trying to quickly build a small script to automate a repetitive task you do every week. You might even be trying to understand a complex piece of legacy code you've inherited.",
-    "signals": {
-      "checkedAt": "2026-11-30"
-    }
-  },
-  {
     "id": 820,
     "slug": "color-contrast-checker-2",
     "name": "Color Contrast Checker",
@@ -4265,7 +4229,7 @@
     "dateAdded": "2026-08-22",
     "websiteLink": "https://www.currencyconverterapi.com/",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-28"
     },
     "screenshotUrl": "/screenshots/currency-converter-api.webp"
   },
@@ -4284,7 +4248,7 @@
     "dateAdded": "2026-08-23",
     "screenshotUrl": "/screenshots/sleep-cycle-tracker-research.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-28"
     }
   },
   {
@@ -4302,7 +4266,7 @@
     "dateAdded": "2026-08-23",
     "screenshotUrl": "/screenshots/prescription-history-tool.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-28"
     }
   },
   {
@@ -4320,7 +4284,7 @@
     "dateAdded": "2026-08-23",
     "screenshotUrl": "/screenshots/ambient-sound-generator.webp",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-28",
       "video": {
         "id": "DaEsgmiVRPw",
         "title": "How to use myNoise.net as a Noise Blocker • Tutorial",
@@ -4344,7 +4308,7 @@
     "dateAdded": "2026-08-24",
     "screenshotUrl": "/screenshots/terminal-code.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-28"
     }
   },
   {
@@ -4362,7 +4326,7 @@
     "dateAdded": "2026-08-24",
     "screenshotUrl": "/screenshots/shoehorn-model-quantizer.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-28"
     }
   },
   {
@@ -4380,7 +4344,7 @@
     "dateAdded": "2026-08-24",
     "screenshotUrl": "/screenshots/everything-i-own-owned.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-28"
     }
   },
   {
@@ -4398,7 +4362,7 @@
     "dateAdded": "2026-08-25",
     "screenshotUrl": "/screenshots/techno-machine-html.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-28"
     }
   },
   {
@@ -4416,7 +4380,7 @@
     "dateAdded": "2026-08-25",
     "screenshotUrl": "/screenshots/glassbox-browser-privacy.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-28"
     }
   },
   {
@@ -4434,7 +4398,7 @@
     "dateAdded": "2026-08-25",
     "screenshotUrl": "/screenshots/picomq-durable-streams-http.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-28"
     }
   },
   {
@@ -4452,13 +4416,13 @@
     "dateAdded": "2026-08-26",
     "screenshotUrl": "/screenshots/lattice-db.webp",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-28",
       "github": {
         "repo": "jeffhajewski/latticedb",
-        "stars": 743,
-        "forks": 33,
+        "stars": 773,
+        "forks": 42,
         "archived": false,
-        "pushedAt": "2026-10-27",
+        "pushedAt": "2026-12-28",
         "license": "MIT"
       }
     }
@@ -4478,13 +4442,13 @@
     "dateAdded": "2026-08-26",
     "screenshotUrl": "/screenshots/car-watch.webp",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-28",
       "github": {
         "repo": "ThinkOffApp/CarWatch",
-        "stars": 299,
-        "forks": 20,
+        "stars": 309,
+        "forks": 21,
         "archived": false,
-        "pushedAt": "2026-10-09",
+        "pushedAt": "2026-11-27",
         "license": "AGPL-3.0"
       }
     }
@@ -4504,7 +4468,7 @@
     "dateAdded": "2026-08-26",
     "screenshotUrl": "/screenshots/notesnook-app.webp",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-28",
       "video": {
         "id": "Nnxy3zep6TU",
         "title": "Notesnook Review: A Privacy Focused App for Simple Note-Taking",
@@ -4528,7 +4492,7 @@
     "dateAdded": "2026-08-26",
     "screenshotUrl": "/screenshots/lens-social-network.webp",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-28",
       "video": {
         "id": "LG9uYoxFxtw",
         "title": "Lens Protocol - the Metaverse's first true social layer",
@@ -4552,7 +4516,7 @@
     "dateAdded": "2026-08-27",
     "screenshotUrl": "/screenshots/load-bearing-vocabulary.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-28"
     }
   },
   {
@@ -4570,7 +4534,7 @@
     "dateAdded": "2026-08-27",
     "screenshotUrl": "/screenshots/thoreaubasic-interpreter.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-28"
     }
   },
   {
@@ -4588,7 +4552,7 @@
     "dateAdded": "2026-08-27",
     "screenshotUrl": "/screenshots/small-models-have-arrived.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-28"
     }
   },
   {
@@ -4605,7 +4569,7 @@
     "type": "hidden-gem",
     "dateAdded": "2026-08-27",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-28"
     }
   },
   {
@@ -4623,7 +4587,7 @@
     "dateAdded": "2026-08-28",
     "screenshotUrl": "/screenshots/keyboard-driven-guis.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-28"
     }
   },
   {
@@ -4641,12 +4605,12 @@
     "dateAdded": "2026-08-28",
     "screenshotUrl": "/screenshots/htmx-4-0-release.webp",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-28",
       "video": {
-        "id": "qhfgXVVNYL0",
-        "title": "HTMX 4.0 Is Here - And There's No HTMX 3 (Here's Why)",
-        "channel": "Cloud Codes",
-        "durationSec": 731
+        "id": "PjRMwVmeZ0c",
+        "title": "HTMX 4.0 Explained: What Breaks, What's Brilliant, and Why There's No HTMX 3",
+        "channel": "Signal Coders",
+        "durationSec": 1773
       }
     }
   },
@@ -7489,7 +7453,8 @@
         "pushedAt": "2026-12-22",
         "license": "MIT"
       }
-    }
+    },
+    "screenshotUrl": "/screenshots/chonkcpp.webp"
   },
   {
     "id": 1274,
@@ -7506,6 +7471,51 @@
     "dateAdded": "2026-12-23",
     "signals": {
       "checkedAt": "2026-12-23"
-    }
+    },
+    "screenshotUrl": "/screenshots/free-tts-generator.webp"
+  },
+  {
+    "id": 1275,
+    "slug": "inferrax",
+    "name": "Inferrax",
+    "seoTitle": "Inferrax — Rust LLM engine for Apple Silicon",
+    "whatItDoes": "Inferrax is a high-performance inference engine for large language models (LLMs) built in Rust and optimized for Apple Silicon using Metal. It allows developers to run sophisticated models, such as 95B MoE checkpoints, directly on their Macs with minimal RAM usage (23 GiB for Mistral 5) and no Python or MLX runtime dependencies. This tool enables efficient local LLM deployment for various applications, including custom AI assistants and creative tools. Inferrax supports loading models from Hugging Face repositories, MLX SafeTensors, and its own pre-packed `.rax` checkpoints.",
+    "category": "Developer",
+    "whyItIsUseful": "This tool is a game-changer for developers working with LLMs on macOS who want to avoid the overhead of Python environments. Its native Metal support and Rust foundation mean exceptional speed and efficiency, especially on M-series Apple chips. The ability to run large models locally, without substantial swap usage, opens up possibilities for offline AI development and deployment. For individuals experimenting with cutting-edge models or building AI-powered desktop applications, Inferrax offers a powerful and streamlined experience that many mainstream solutions lack.",
+    "everydayUse": "If you're a developer wanting to test LLM performance locally on your MacBook without draining resources, you'd use Inferrax. It lets you quickly load and interact with models for prototyping AI features in your apps, ensuring a smooth user experience even with demanding AI tasks.",
+    "imageIdea": "abstract glowing neural network on a dark background",
+    "websiteLink": "https://github.com/erfanzar/inferrax",
+    "type": "hidden-gem",
+    "dateAdded": "2026-12-28",
+    "signals": {
+      "checkedAt": "2026-12-28",
+      "github": {
+        "repo": "erfanzar/inferrax",
+        "stars": 1042,
+        "forks": 81,
+        "archived": false,
+        "pushedAt": "2026-12-28",
+        "license": "MIT"
+      }
+    },
+    "screenshotUrl": "/screenshots/inferrax.webp"
+  },
+  {
+    "id": 1276,
+    "slug": "say-sans",
+    "name": "Say Sans",
+    "seoTitle": "Say Sans — see how English sounds",
+    "whatItDoes": "Say Sans is a unique, free font designed to help users understand American English pronunciation. When you type words or sentences, the font overlays subtle visual hints directly onto the letters to indicate their phonetic sounds and stress patterns. It aims to demystify English pronunciation for learners and native speakers alike by providing immediate, context-aware feedback. The hints can be adjusted via a slider, allowing users to progressively hide them as they become more familiar with the sounds. All processing occurs locally on your device for privacy.",
+    "category": "Education",
+    "whyItIsUseful": "This font is a wonderfully creative and practical tool for anyone struggling with English pronunciation, a notoriously tricky aspect of the language. Unlike traditional phonetic guides, Say Sans integrates pronunciation directly into the visual text you're reading, making it far more intuitive and less disruptive to the learning process. Its emphasis on contextual understanding (e.g., differentiating the pronunciation of 'record' based on surrounding words) is a sophisticated touch that sets it apart. It's particularly valuable for language learners, educators, and writers who want to ensure their written English also reflects accurate spoken forms.",
+    "everydayUse": "If you're learning English or want to improve your spoken clarity, you'd use Say Sans to type out sentences and see visual cues on how to pronounce each word correctly. It's a subtle way to reinforce proper articulation while you write.",
+    "imageIdea": "font letter with pronunciation hints",
+    "websiteLink": "https://adam.am/saysans/",
+    "type": "hidden-gem",
+    "dateAdded": "2026-12-28",
+    "signals": {
+      "checkedAt": "2026-12-28"
+    },
+    "screenshotUrl": "/screenshots/say-sans.webp"
   }
 ]

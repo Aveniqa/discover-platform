@@ -49203,5 +49203,97 @@
       }
     },
     "archivedAt": "2026-12-23"
+  },
+  {
+    "id": 816,
+    "slug": "ciechanow-internal-combustion-engine",
+    "name": "Internal Combustion Engine",
+    "seoTitle": "Internal Combustion Engine — Interactive Simulation Explained",
+    "whatItDoes": "This is a highly interactive and visually rich web-based simulation that breaks down the complex workings of an internal combustion engine. Developed by Bartek, it allows users to explore the thermodynamics, mechanics, and fluid dynamics involved in the process. You can manipulate parameters like throttle, ignition timing, and fuel mixture to see in real-time how these changes affect the engine's performance and operation. It's an incredibly detailed and educational tool for anyone curious about how cars and other machines are powered.",
+    "category": "Education",
+    "whyItIsUseful": "While many resources explain internal combustion engines, few offer this level of interactive depth and clarity. Ciechanow's approach, using elegant web graphics and clear explanations, makes a notoriously complex topic accessible and engaging. Power users, like engineering students or hobbyist mechanics, can use this to test hypotheses and gain an intuitive understanding that textbooks often fail to provide. Its ability to visualize the interplay of forces and energy transfer, and to see the immediate consequences of parameter changes, makes it a standout tool for hands-on learning and exploration. It’s far more illuminating than static diagrams or dry text.",
+    "imageIdea": "cutaway view engine schematic",
+    "websiteLink": "https://ciechanow.ski/internal-combustion-engine/",
+    "type": "hidden-gem",
+    "dateAdded": "2026-07-01",
+    "screenshotUrl": "/screenshots/ciechanow-internal-combustion-engine.webp",
+    "everydayUse": "You're trying to understand why your car's check engine light is on after a long road trip. Or perhaps you're helping a younger sibling with a science project and need to explain how a car actually moves.",
+    "signals": {
+      "checkedAt": "2026-11-30"
+    },
+    "archivedAt": "2026-12-28"
+  },
+  {
+    "id": 819,
+    "slug": "zcode-claude-code",
+    "name": "ZCode: Claude Code from the Makers of GLM",
+    "seoTitle": "ZCode — AI Code Assistant",
+    "whatItDoes": "ZCode is a new AI-powered coding assistant developed by the creators of GLM (General Language Model), a prominent AI research organization. It's designed to help developers write, debug, and optimize code more efficiently. Leveraging advanced large language models, ZCode understands context, suggests code completions, identifies potential errors, and can even generate boilerplate code based on natural language descriptions. The tool aims to streamline the software development lifecycle by providing intelligent assistance directly within the coding environment.",
+    "category": "Developer",
+    "whyItIsUseful": "In a crowded AI coding assistant market, ZCode stands out due to the pedigree of its developers and its potential to offer sophisticated, nuanced code assistance. The makers of GLM are known for pushing the boundaries of AI capabilities, suggesting ZCode might offer advantages in understanding complex code logic or generating more idiomatic and efficient code. For developers who value cutting-edge AI research applied directly to their workflow, ZCode promises a powerful, integrated solution. It’s particularly useful for those working on intricate projects or seeking to adopt the latest advancements in AI-assisted programming, potentially reducing development time and improving code quality significantly.",
+    "imageIdea": "glowing code editor interface",
+    "websiteLink": "https://zcode.z.ai/cn",
+    "type": "hidden-gem",
+    "dateAdded": "2026-07-01",
+    "screenshotUrl": "/screenshots/zcode-claude-code.webp",
+    "everydayUse": "You're stuck on a stubborn bug late on a Tuesday night and need to get it fixed before your morning meeting. Or perhaps you're trying to quickly build a small script to automate a repetitive task you do every week. You might even be trying to understand a complex piece of legacy code you've inherited.",
+    "signals": {
+      "checkedAt": "2026-11-30"
+    },
+    "archivedAt": "2026-12-28"
+  },
+  {
+    "id": 870,
+    "slug": "loop-engineering-ai",
+    "toolName": "loop-engineering",
+    "seoTitle": "loop-engineering — AI Coding Agents Patterns",
+    "whatItDoes": "Loop Engineering provides practical patterns, starters, and CLI tools for designing systems that effectively prompt and orchestrate AI coding agents. Inspired by prominent figures in the AI and software design fields, it focuses on building robust and scalable AI agent systems. The project includes utilities like `loop-audit` to help analyze and improve agent behavior, encouraging a systematic approach to developing AI-powered solutions. It's designed for developers who want to create more intelligent and autonomous systems by leveraging the power of multiple AI agents working in concert.",
+    "category": "Developer",
+    "whyItIsUseful": "This project is highly valuable for developers venturing into the complex world of AI agent engineering. It abstracts away much of the boilerplate and offers proven design patterns, significantly accelerating the development of sophisticated AI systems. The inclusion of tools for auditing and refining agent performance means users can build more reliable and efficient AI applications. For teams building AI copilots, automated coding assistants, or complex simulation environments, loop-engineering offers a structured and well-supported path to success. It empowers developers to move beyond simple AI prompts and build truly integrated, agent-driven workflows.",
+    "imageIdea": "workflow diagram with interconnected ai agents",
+    "websiteLink": "https://github.com/cobusgreyling/loop-engineering",
+    "type": "tool",
+    "dateAdded": "2026-07-03",
+    "screenshotUrl": "/screenshots/loop-engineering-ai.webp",
+    "everydayUse": "When you're trying to automate a repetitive coding task and want to ensure the AI agent's logic is sound, you'd use this. If you're designing a new AI assistant and need to structure its interactions for maximum efficiency, you'd reach for this tool.",
+    "signals": {
+      "checkedAt": "2026-10-28",
+      "github": {
+        "repo": "cobusgreyling/loop-engineering",
+        "stars": 11654,
+        "forks": 1570,
+        "archived": false,
+        "pushedAt": "2026-10-28",
+        "license": "MIT"
+      }
+    },
+    "archivedAt": "2026-12-28"
+  },
+  {
+    "id": 871,
+    "slug": "astrid-os-book",
+    "toolName": "Astrid OS Book",
+    "seoTitle": "Astrid OS Book — OS Reference Documentation",
+    "whatItDoes": "This comprehensive documentation, presented as a book, serves as the definitive guide to the Astrid Operating System. It meticulously details the kernel, capsule management, host ABI, inter-process communication via the bus, and the overall security model.  It's a free, open-source resource designed to provide in-depth technical understanding for developers and contributors interested in the inner workings of Astrid OS. The book excels at explaining complex architectural decisions and their implications for system stability and security.",
+    "category": "Reference",
+    "whyItIsUseful": "For anyone delving into the Astrid OS ecosystem, this book is indispensable. It provides a foundational understanding crucial for contributing to the project, debugging issues, or simply grasping its design philosophy. The detailed explanations of the kernel and security model are particularly valuable for developers aiming to build robust applications or understand potential vulnerabilities. Its open-source nature ensures transparency and accessibility. The structured approach, covering everything from core components to advanced security concepts, makes it an excellent learning resource for both newcomers and seasoned system engineers.",
+    "imageIdea": "technical documentation book on desk",
+    "websiteLink": "https://github.com/unicity-astrid/book",
+    "type": "tool",
+    "dateAdded": "2026-07-04",
+    "screenshotUrl": "/screenshots/astrid-os-book.webp",
+    "everydayUse": "You're debugging a tricky inter-process communication issue on your Astrid system and need to understand how the bus handles messages. Or perhaps you're planning a new feature and want to confirm the exact behavior of a kernel system call for your implementation.",
+    "signals": {
+      "checkedAt": "2026-10-28",
+      "github": {
+        "repo": "unicity-astrid/book",
+        "stars": 7451,
+        "forks": 32,
+        "archived": false,
+        "pushedAt": "2026-09-08",
+        "license": "Apache-2.0"
+      }
+    },
+    "archivedAt": "2026-12-28"
   }
 ]
