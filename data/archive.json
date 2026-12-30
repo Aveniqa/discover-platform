@@ -49295,5 +49295,102 @@
       }
     },
     "archivedAt": "2026-12-28"
+  },
+  {
+    "id": 820,
+    "slug": "color-contrast-checker-2",
+    "name": "Color Contrast Checker",
+    "seoTitle": "Color Contrast Checker — Accessible Color Palette Tool",
+    "whatItDoes": "This web-based tool allows designers and developers to easily check the contrast ratio between two colors. It helps ensure that text is legible against its background, adhering to accessibility guidelines like WCAG. You simply input your foreground and background colors using hex codes, RGB, or HSL values, and it provides the contrast ratio, along with a pass/fail indication for different WCAG levels. It's invaluable for creating websites and applications that are usable by everyone, including those with visual impairments. Built by WebAIM, a leading accessibility organization, it's a go-to resource for many in the field.",
+    "category": "Design",
+    "whyItIsUseful": "While many design tools offer basic contrast checks, this standalone checker is incredibly precise and straightforward. Its power lies in its simplicity and unwavering adherence to WCAG standards. Unlike integrated tools that can be buried in complex menus, this one is front-and-center, making it quick to access for a crucial check. It’s particularly useful for anyone working with web design, app development, or even print materials where legibility is paramount. Power users appreciate its ability to instantly verify contrast for various text sizes and weights, ensuring compliance without guesswork. People who rely on it often create universally accessible digital products, making it a vital, though often overlooked, component of a professional workflow.",
+    "imageIdea": "magnifying glass over color swatches",
+    "websiteLink": "https://webaim.org/resources/contrastchecker/",
+    "type": "hidden-gem",
+    "dateAdded": "2026-07-01",
+    "screenshotUrl": "/screenshots/color-contrast-checker-2.webp",
+    "everydayUse": "You're tweaking the colors for a client's new website banner and need to make sure the text pops. Or perhaps you're updating your personal blog's theme and want to ensure all your saved articles remain readable.",
+    "signals": {
+      "checkedAt": "2026-11-30",
+      "video": {
+        "id": "x0q199Mw3ys",
+        "title": "WebAIM Color Contrast Checker",
+        "channel": "Access Mooc",
+        "durationSec": 134
+      }
+    },
+    "archivedAt": "2026-12-30"
+  },
+  {
+    "id": 821,
+    "slug": "half-baked-product",
+    "name": "Half-Baked Product",
+    "seoTitle": "Half-Baked Product — Ideas for imperfect launches",
+    "whatItDoes": "This article explores the concept of launching 'half-baked' products, advocating for an iterative approach to software development and product releases. It challenges the conventional wisdom of aiming for perfection before launch, instead encouraging developers and entrepreneurs to release functional, albeit incomplete, versions to gather real-world feedback. The core idea is to accelerate learning and adaptation by putting products in the hands of users sooner rather than later, even if they lack a full feature set. This strategy aims to reduce wasted development effort on features that users don't actually want or need.",
+    "category": "Productivity",
+    "whyItIsUseful": "In today's fast-paced market, the pressure to release flawless products can lead to paralysis or extensive development cycles that miss market opportunities. 'Half-Baked Product' offers a pragmatic counter-narrative, emphasizing the value of Minimum Viable Products (MVPs) taken to a more actionable extreme. It's particularly useful for startups and established companies alike who want to de-risk new ventures by validating core assumptions early and often. Power users of this methodology often find it fosters a more agile culture, encourages user-centric design through direct feedback, and allows for quicker pivots based on market response rather than internal speculation. It's ideal for anyone building digital products who feels the burden of perfectionism.",
+    "imageIdea": "partially assembled robot",
+    "websiteLink": "https://weli.dev/blog/half-baked-product/",
+    "type": "hidden-gem",
+    "dateAdded": "2026-07-03",
+    "screenshotUrl": "/screenshots/half-baked-product.webp",
+    "everydayUse": "You're trying to get a basic version of your new app out the door to see if users actually want it, before spending months perfecting features. Or perhaps you have a side project you want to test with a small audience instead of waiting for it to be \"finished.",
+    "signals": {
+      "checkedAt": "2026-11-30"
+    },
+    "archivedAt": "2026-12-30"
+  },
+  {
+    "id": 872,
+    "slug": "astrid-os-handbook",
+    "toolName": "Astrid OS Handbook",
+    "seoTitle": "Astrid OS Handbook — Contribution Guide",
+    "whatItDoes": "The Astrid OS Handbook is an essential guide for anyone looking to contribute to the development of the Astrid operating system. It outlines the project's polyrepo structure, the guiding 'kernel-is-dumb' law, the RFC trigger for proposals, contribution tiers, and the detailed release process. This free, open-source resource is crucial for maintaining a streamlined and collaborative development environment. The handbook is particularly adept at clarifying the nuances of proposing and integrating new features within the Astrid ecosystem.",
+    "category": "Developer",
+    "whyItIsUseful": "This handbook is the gateway for developers wishing to participate in the Astrid OS project. It demystifies the contribution process, making it clear how to navigate the codebase, propose changes, and understand the governance surrounding development. The explanation of the RFC process ensures that contributions are well-vetted and align with project goals. For individual developers or teams looking to engage with a community-driven OS, this guide significantly reduces the barrier to entry and fosters productive collaboration. It's a vital tool for ensuring that contributions are meaningful and effectively integrated.",
+    "imageIdea": "developer handbook on laptop",
+    "websiteLink": "https://github.com/unicity-astrid/handbook",
+    "type": "tool",
+    "dateAdded": "2026-07-04",
+    "screenshotUrl": "/screenshots/astrid-os-handbook.webp",
+    "everydayUse": "You might grab this when you're trying to understand how a specific part of Astrid OS works before fixing a bug. It's also useful when you're planning a new feature and need to figure out the proper process for proposing and integrating it.",
+    "signals": {
+      "checkedAt": "2026-10-28",
+      "github": {
+        "repo": "unicity-astrid/handbook",
+        "stars": 7390,
+        "forks": 42,
+        "archived": false,
+        "pushedAt": "2026-09-08",
+        "license": "Apache-2.0"
+      }
+    },
+    "archivedAt": "2026-12-30"
+  },
+  {
+    "id": 873,
+    "slug": "exploitarium-poc-archive",
+    "toolName": "Exploitarium",
+    "seoTitle": "Exploitarium — Exploit PoC Archive",
+    "whatItDoes": "Exploitarium is a public repository of proof-of-concept (PoC) exploits and vulnerability research write-ups. This Python-based project aims to consolidate and share publicly available exploit code and detailed analyses of security vulnerabilities. It operates on a free and open-source model, encouraging researchers to report vulnerabilities before they are widely known, potentially allowing them to claim CVEs. The archive's strength lies in its curated collection of actionable exploit code for educational and defensive security purposes.",
+    "category": "Developer",
+    "whyItIsUseful": "For security professionals, ethical hackers, and developers focused on robust software defense, Exploitarium offers invaluable resources. It provides a practical library of exploits that can be used for penetration testing, security audits, and understanding real-world attack vectors. By offering PoCs, it enables hands-on learning and validation of security measures. The emphasis on reporting before public disclosure encourages a proactive security mindset. This repository serves as a crucial tool for staying ahead of emerging threats and building more resilient systems, offering direct insights into potential weaknesses.",
+    "imageIdea": "cybersecurity exploit code on screen",
+    "websiteLink": "https://github.com/bikini/exploitarium",
+    "type": "tool",
+    "dateAdded": "2026-07-04",
+    "screenshotUrl": "/screenshots/exploitarium-poc-archive.webp",
+    "everydayUse": "When you're trying to understand how a new exploit works before a client presents a similar risk, you might look here. If you've bookmarked a few interesting vulnerability write-ups you meant to dive into, this could help you locate the associated code.",
+    "signals": {
+      "checkedAt": "2026-10-28",
+      "github": {
+        "repo": "bikini/exploitarium",
+        "stars": 5174,
+        "forks": 1309,
+        "archived": false,
+        "pushedAt": "2026-09-16"
+      }
+    },
+    "archivedAt": "2026-12-30"
   }
 ]

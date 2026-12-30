@@ -1,47 +1,5 @@
 [
   {
-    "id": 820,
-    "slug": "color-contrast-checker-2",
-    "name": "Color Contrast Checker",
-    "seoTitle": "Color Contrast Checker — Accessible Color Palette Tool",
-    "whatItDoes": "This web-based tool allows designers and developers to easily check the contrast ratio between two colors. It helps ensure that text is legible against its background, adhering to accessibility guidelines like WCAG. You simply input your foreground and background colors using hex codes, RGB, or HSL values, and it provides the contrast ratio, along with a pass/fail indication for different WCAG levels. It's invaluable for creating websites and applications that are usable by everyone, including those with visual impairments. Built by WebAIM, a leading accessibility organization, it's a go-to resource for many in the field.",
-    "category": "Design",
-    "whyItIsUseful": "While many design tools offer basic contrast checks, this standalone checker is incredibly precise and straightforward. Its power lies in its simplicity and unwavering adherence to WCAG standards. Unlike integrated tools that can be buried in complex menus, this one is front-and-center, making it quick to access for a crucial check. It’s particularly useful for anyone working with web design, app development, or even print materials where legibility is paramount. Power users appreciate its ability to instantly verify contrast for various text sizes and weights, ensuring compliance without guesswork. People who rely on it often create universally accessible digital products, making it a vital, though often overlooked, component of a professional workflow.",
-    "imageIdea": "magnifying glass over color swatches",
-    "websiteLink": "https://webaim.org/resources/contrastchecker/",
-    "type": "hidden-gem",
-    "dateAdded": "2026-07-01",
-    "screenshotUrl": "/screenshots/color-contrast-checker-2.webp",
-    "everydayUse": "You're tweaking the colors for a client's new website banner and need to make sure the text pops. Or perhaps you're updating your personal blog's theme and want to ensure all your saved articles remain readable.",
-    "signals": {
-      "checkedAt": "2026-11-30",
-      "video": {
-        "id": "x0q199Mw3ys",
-        "title": "WebAIM Color Contrast Checker",
-        "channel": "Access Mooc",
-        "durationSec": 134
-      }
-    }
-  },
-  {
-    "id": 821,
-    "slug": "half-baked-product",
-    "name": "Half-Baked Product",
-    "seoTitle": "Half-Baked Product — Ideas for imperfect launches",
-    "whatItDoes": "This article explores the concept of launching 'half-baked' products, advocating for an iterative approach to software development and product releases. It challenges the conventional wisdom of aiming for perfection before launch, instead encouraging developers and entrepreneurs to release functional, albeit incomplete, versions to gather real-world feedback. The core idea is to accelerate learning and adaptation by putting products in the hands of users sooner rather than later, even if they lack a full feature set. This strategy aims to reduce wasted development effort on features that users don't actually want or need.",
-    "category": "Productivity",
-    "whyItIsUseful": "In today's fast-paced market, the pressure to release flawless products can lead to paralysis or extensive development cycles that miss market opportunities. 'Half-Baked Product' offers a pragmatic counter-narrative, emphasizing the value of Minimum Viable Products (MVPs) taken to a more actionable extreme. It's particularly useful for startups and established companies alike who want to de-risk new ventures by validating core assumptions early and often. Power users of this methodology often find it fosters a more agile culture, encourages user-centric design through direct feedback, and allows for quicker pivots based on market response rather than internal speculation. It's ideal for anyone building digital products who feels the burden of perfectionism.",
-    "imageIdea": "partially assembled robot",
-    "websiteLink": "https://weli.dev/blog/half-baked-product/",
-    "type": "hidden-gem",
-    "dateAdded": "2026-07-03",
-    "screenshotUrl": "/screenshots/half-baked-product.webp",
-    "everydayUse": "You're trying to get a basic version of your new app out the door to see if users actually want it, before spending months perfecting features. Or perhaps you have a side project you want to test with a small audience instead of waiting for it to be \"finished.",
-    "signals": {
-      "checkedAt": "2026-11-30"
-    }
-  },
-  {
     "id": 822,
     "slug": "right-to-local-intelligence",
     "name": "Right to Local Intelligence",
@@ -4629,11 +4587,11 @@
     "dateAdded": "2026-08-28",
     "screenshotUrl": "/screenshots/opentie-xwing-alliance-ports.webp",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-30",
       "github": {
         "repo": "elyosh/OpenTIE",
-        "stars": 347,
-        "forks": 18,
+        "stars": 391,
+        "forks": 26,
         "archived": false,
         "pushedAt": "2026-10-04",
         "license": "GPL-3.0"
@@ -4655,12 +4613,12 @@
     "dateAdded": "2026-08-28",
     "screenshotUrl": "/screenshots/readlang.webp",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-30",
       "video": {
-        "id": "SSG4ahvzdls",
-        "title": "Readlang - the BEST way to  read in the language you're learning!",
-        "channel": "Steve Ridout",
-        "durationSec": 203
+        "id": "1NL6Sod5d8M",
+        "title": "How To Practice Reading In A Foreign Language | Readlang Review & Tutorial",
+        "channel": "An Introvert Learns Languages",
+        "durationSec": 962
       }
     }
   },
@@ -4679,13 +4637,13 @@
     "dateAdded": "2026-08-29",
     "screenshotUrl": "/screenshots/vphone-cli.webp",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-30",
       "github": {
         "repo": "Lakr233/vphone-cli",
-        "stars": 16119,
-        "forks": 1908,
+        "stars": 17794,
+        "forks": 2081,
         "archived": false,
-        "pushedAt": "2026-10-26",
+        "pushedAt": "2026-12-30",
         "license": "MIT"
       }
     }
@@ -4705,7 +4663,7 @@
     "dateAdded": "2026-08-29",
     "screenshotUrl": "/screenshots/type-well.webp",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-30",
       "video": {
         "id": "xhyRDw7SzZ4",
         "title": "TypeWell demo - Single Variable Calculus",
@@ -4729,7 +4687,7 @@
     "dateAdded": "2026-08-29",
     "screenshotUrl": "/screenshots/repper.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-30"
     }
   },
   {
@@ -4746,7 +4704,7 @@
     "type": "hidden-gem",
     "dateAdded": "2026-08-29",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-30"
     }
   },
   {
@@ -4764,7 +4722,7 @@
     "dateAdded": "2026-08-29",
     "screenshotUrl": "/screenshots/type-scale.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-30"
     }
   },
   {
@@ -4782,7 +4740,7 @@
     "dateAdded": "2026-08-30",
     "screenshotUrl": "/screenshots/cpython-risc-v-support.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-30"
     }
   },
   {
@@ -4799,7 +4757,13 @@
     "type": "hidden-gem",
     "dateAdded": "2026-08-30",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-30",
+      "video": {
+        "id": "OJB5te444AA",
+        "title": "ServiceNow: REST API Explorer",
+        "channel": "Kavitha Suresh Kumar",
+        "durationSec": 215
+      }
     }
   },
   {
@@ -4817,7 +4781,7 @@
     "dateAdded": "2026-08-30",
     "screenshotUrl": "/screenshots/regex-trainer.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-30"
     }
   },
   {
@@ -4835,7 +4799,7 @@
     "dateAdded": "2026-08-31",
     "screenshotUrl": "/screenshots/openshot-40.webp",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-30",
       "video": {
         "id": "Nzdv-sZ5AqQ",
         "title": "OpenShot 4.0: What Changed?",
@@ -4859,7 +4823,7 @@
     "dateAdded": "2026-08-31",
     "screenshotUrl": "/screenshots/playaphone.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-30"
     }
   },
   {
@@ -4877,7 +4841,7 @@
     "dateAdded": "2026-08-31",
     "screenshotUrl": "/screenshots/voronoigo-com.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-30"
     }
   },
   {
@@ -4895,7 +4859,7 @@
     "dateAdded": "2026-08-31",
     "screenshotUrl": "/screenshots/wilsonharper-projects-businesscard.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-30"
     }
   },
   {
@@ -4913,7 +4877,7 @@
     "dateAdded": "2026-09-01",
     "screenshotUrl": "/screenshots/laser-graffiti.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-30"
     }
   },
   {
@@ -4930,12 +4894,12 @@
     "type": "hidden-gem",
     "dateAdded": "2026-09-01",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-30",
       "video": {
-        "id": "3_JYG0HZhJE",
-        "title": "Numista: Interviewing The Founder of Numista, The Leading World Coin Catalog - Xavier Rogé",
-        "channel": "Treasure Town",
-        "durationSec": 1296
+        "id": "40z9QXLcS00",
+        "title": "Numista | My Favorite Numismatic Website |",
+        "channel": "Numismatic History",
+        "durationSec": 1744
       }
     }
   },
@@ -4954,7 +4918,7 @@
     "dateAdded": "2026-09-01",
     "screenshotUrl": "/screenshots/portfolio-visualizer-asset-allocation.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-30"
     }
   },
   {
@@ -4972,7 +4936,7 @@
     "dateAdded": "2026-09-01",
     "screenshotUrl": "/screenshots/wallet-connect-protocol.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-30"
     }
   },
   {
@@ -4989,7 +4953,7 @@
     "type": "hidden-gem",
     "dateAdded": "2026-09-01",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-12-30"
     }
   },
   {
@@ -5007,13 +4971,13 @@
     "dateAdded": "2026-09-02",
     "screenshotUrl": "/screenshots/slotstream-llm-inference.webp",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-12-30",
       "github": {
         "repo": "carloslfu/slotstream",
-        "stars": 605,
-        "forks": 50,
+        "stars": 695,
+        "forks": 55,
         "archived": false,
-        "pushedAt": "2026-10-26",
+        "pushedAt": "2026-12-28",
         "license": "MIT"
       }
     }
@@ -7517,5 +7481,47 @@
       "checkedAt": "2026-12-28"
     },
     "screenshotUrl": "/screenshots/say-sans.webp"
+  },
+  {
+    "id": 1277,
+    "slug": "trapman-honeypot-maze",
+    "name": "Trapman",
+    "seoTitle": "Trapman — AI attack agent honeypot",
+    "whatItDoes": "Trapman is an innovative, open-source low-interaction honeynet specifically engineered to disrupt and exhaust automated AI attack agents, such as ARTEX. It functions by presenting a seemingly complex, interconnected network of simulated services. Each service provides subtle, misleading clues that lead to the next simulated endpoint, creating an endless labyrinth. Crucially, Trapman never offers a genuine system shell or command execution, ensuring that no real system is ever compromised. The honeynet is designed to mimic the network infrastructure of a fictional freight company, providing a believable yet entirely artificial environment for ensnaring and detaining automated threats.",
+    "category": "Developer",
+    "whyItIsUseful": "Trapman offers a novel defensive strategy against the growing sophistication of AI-driven cyberattacks. Diverging from traditional honeypots focused on intelligence gathering, Trapman's core purpose is to consume the resources and processing power of AI agents, effectively acting as a digital tarpit. Its deterministic and unending structure ensures a continuous stream of novel challenges for attackers without imposing significant resource demands on the defender. Security professionals and developers working with AI systems can leverage Trapman to gain insights into attacker methodologies, disrupt automated threat campaigns, or conduct controlled tests on the robustness and analytical capabilities of their own AI agents.",
+    "everydayUse": "As a cybersecurity researcher, you might deploy Trapman on a server to observe how advanced AI-driven malware behaves when faced with an unsolvable maze of fake services. Developers testing AI agents for malicious intent could also use it to identify weaknesses in their AI's detection or evasion capabilities.",
+    "imageIdea": "labyrinth maze",
+    "websiteLink": "https://github.com/colombo-77/trapman",
+    "type": "hidden-gem",
+    "dateAdded": "2026-12-30",
+    "signals": {
+      "checkedAt": "2026-12-30",
+      "github": {
+        "repo": "colombo-77/trapman",
+        "stars": 714,
+        "forks": 73,
+        "archived": false,
+        "pushedAt": "2026-12-30",
+        "license": "Apache-2.0"
+      }
+    }
+  },
+  {
+    "id": 1278,
+    "slug": "wikimile-wikipedia-game",
+    "name": "Wikimile",
+    "seoTitle": "Wikimile — Pokémon Go for Wikipedia",
+    "whatItDoes": "Wikimile reimagines local exploration through a unique augmented reality game, drawing inspiration from titles like Pokémon Go but focusing on knowledge acquisition. Instead of virtual creatures, players collect digital Wikipedia cards linked to specific real-world geographical points.  Developed by a dedicated small team, this application fosters a sense of discovery by connecting users with often overlooked locations and their associated Wikipedia articles. By physically navigating to designated spots, players can 'open packs' revealing these location-specific cards, unlocking fascinating snippets of local history, trivia, and general knowledge.",
+    "category": "Entertainment",
+    "whyItIsUseful": "Wikimile provides an innovative and educational twist on location-based gaming, offering a compelling alternative to typical monster-collecting mechanics. It successfully gamifies the act of learning and encourages active engagement with one's local environment, transforming routine walks or errands into opportunities for discovery.  By tapping into the immense repository of Wikipedia's content, the app effectively shines a light on hidden local gems and historical tidbits that might otherwise go unnoticed. Individuals with an interest in trivia, history, urban exploration, or those seeking a more intellectually stimulating and rewarding method to interact with their surroundings will find Wikimile a particularly valuable and engaging tool.",
+    "everydayUse": "You're walking home from the grocery store and notice a small, unmarked historical plaque on a building. You open Wikimile, go to the location, and find a Wikipedia card with details about its past, turning a routine walk into a mini-discovery.",
+    "imageIdea": "vintage map compass",
+    "websiteLink": "https://wikimile.com/",
+    "type": "hidden-gem",
+    "dateAdded": "2026-12-30",
+    "signals": {
+      "checkedAt": "2026-12-30"
+    }
   }
 ]

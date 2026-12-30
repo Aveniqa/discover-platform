@@ -1,56 +1,5 @@
 [
   {
-    "id": 872,
-    "slug": "astrid-os-handbook",
-    "toolName": "Astrid OS Handbook",
-    "seoTitle": "Astrid OS Handbook — Contribution Guide",
-    "whatItDoes": "The Astrid OS Handbook is an essential guide for anyone looking to contribute to the development of the Astrid operating system. It outlines the project's polyrepo structure, the guiding 'kernel-is-dumb' law, the RFC trigger for proposals, contribution tiers, and the detailed release process. This free, open-source resource is crucial for maintaining a streamlined and collaborative development environment. The handbook is particularly adept at clarifying the nuances of proposing and integrating new features within the Astrid ecosystem.",
-    "category": "Developer",
-    "whyItIsUseful": "This handbook is the gateway for developers wishing to participate in the Astrid OS project. It demystifies the contribution process, making it clear how to navigate the codebase, propose changes, and understand the governance surrounding development. The explanation of the RFC process ensures that contributions are well-vetted and align with project goals. For individual developers or teams looking to engage with a community-driven OS, this guide significantly reduces the barrier to entry and fosters productive collaboration. It's a vital tool for ensuring that contributions are meaningful and effectively integrated.",
-    "imageIdea": "developer handbook on laptop",
-    "websiteLink": "https://github.com/unicity-astrid/handbook",
-    "type": "tool",
-    "dateAdded": "2026-07-04",
-    "screenshotUrl": "/screenshots/astrid-os-handbook.webp",
-    "everydayUse": "You might grab this when you're trying to understand how a specific part of Astrid OS works before fixing a bug. It's also useful when you're planning a new feature and need to figure out the proper process for proposing and integrating it.",
-    "signals": {
-      "checkedAt": "2026-10-28",
-      "github": {
-        "repo": "unicity-astrid/handbook",
-        "stars": 7390,
-        "forks": 42,
-        "archived": false,
-        "pushedAt": "2026-09-08",
-        "license": "Apache-2.0"
-      }
-    }
-  },
-  {
-    "id": 873,
-    "slug": "exploitarium-poc-archive",
-    "toolName": "Exploitarium",
-    "seoTitle": "Exploitarium — Exploit PoC Archive",
-    "whatItDoes": "Exploitarium is a public repository of proof-of-concept (PoC) exploits and vulnerability research write-ups. This Python-based project aims to consolidate and share publicly available exploit code and detailed analyses of security vulnerabilities. It operates on a free and open-source model, encouraging researchers to report vulnerabilities before they are widely known, potentially allowing them to claim CVEs. The archive's strength lies in its curated collection of actionable exploit code for educational and defensive security purposes.",
-    "category": "Developer",
-    "whyItIsUseful": "For security professionals, ethical hackers, and developers focused on robust software defense, Exploitarium offers invaluable resources. It provides a practical library of exploits that can be used for penetration testing, security audits, and understanding real-world attack vectors. By offering PoCs, it enables hands-on learning and validation of security measures. The emphasis on reporting before public disclosure encourages a proactive security mindset. This repository serves as a crucial tool for staying ahead of emerging threats and building more resilient systems, offering direct insights into potential weaknesses.",
-    "imageIdea": "cybersecurity exploit code on screen",
-    "websiteLink": "https://github.com/bikini/exploitarium",
-    "type": "tool",
-    "dateAdded": "2026-07-04",
-    "screenshotUrl": "/screenshots/exploitarium-poc-archive.webp",
-    "everydayUse": "When you're trying to understand how a new exploit works before a client presents a similar risk, you might look here. If you've bookmarked a few interesting vulnerability write-ups you meant to dive into, this could help you locate the associated code.",
-    "signals": {
-      "checkedAt": "2026-10-28",
-      "github": {
-        "repo": "bikini/exploitarium",
-        "stars": 5174,
-        "forks": 1309,
-        "archived": false,
-        "pushedAt": "2026-09-16"
-      }
-    }
-  },
-  {
     "id": 874,
     "slug": "streamdeck-workflow-automation",
     "toolName": "Elgato Stream Deck",
@@ -8600,5 +8549,22 @@
       }
     },
     "screenshotUrl": "/screenshots/blood.webp"
+  },
+  {
+    "id": 1313,
+    "slug": "daily-tool-ynab-2",
+    "toolName": "YNAB (You Need A Budget)",
+    "seoTitle": "YNAB — Budgeting Software for Financial Freedom",
+    "whatItDoes": "YNAB is a comprehensive budgeting software designed to help users gain control of their finances by emphasizing proactive planning and mindful spending. It operates on four core rules: Give Every Dollar a Job, Embrace Your True Expenses, Roll with the Punches, and Age Your Money. The software uses a zero-based budgeting approach, ensuring every dollar of income is allocated to a specific category. YNAB is a paid subscription service after a free trial, but its adherents consider the investment invaluable for achieving financial stability.",
+    "category": "Finance",
+    "whyItIsUseful": "YNAB stands out by teaching a philosophy of intentionality with money, moving beyond simple tracking to active management. It helps users understand where their money is going, plan for irregular expenses like car maintenance or annual insurance premiums, and ultimately reduce financial stress. The 'Roll with the Punches' rule means that if an unexpected expense arises, you can move money from less urgent categories without feeling like your entire budget is ruined. Integrations with bank accounts streamline transaction logging. Enthusiastic users often report paying off debt, building emergency funds, and feeling a profound sense of financial peace. It's ideal for individuals and couples serious about improving their financial health.",
+    "everydayUse": "You’d use YNAB when planning your monthly expenses, assigning funds to groceries, rent, and entertainment. If a car repair pops up unexpectedly, you'd adjust your budget by shifting funds from savings or another category, ensuring you're still covered and in control of your finances.",
+    "imageIdea": "budget spreadsheet digital graph",
+    "websiteLink": "https://www.youneedabudget.com/",
+    "type": "tool",
+    "dateAdded": "2026-12-30",
+    "signals": {
+      "checkedAt": "2026-12-30"
+    }
   }
 ]

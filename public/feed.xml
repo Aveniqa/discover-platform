@@ -5,8 +5,16 @@
     <link>https://surfaced-x.pages.dev</link>
     <description>Fresh discoveries, trending products, hidden gems, future tech, and daily tools — curated every day.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://surfaced-x.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>YNAB (You Need A Budget)</title>
+      <link>https://surfaced-x.pages.dev/item/daily-tool-ynab-2</link>
+      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/daily-tool-ynab-2</guid>
+      <description>YNAB is a comprehensive budgeting software designed to help users gain control of their finances by emphasizing proactive planning and mindful spending. It operates on four core rules: Give Every Dollar a Job, Embrace Your True Expenses, Roll with the Punches, and Age Your Money. The software uses a zero-based budgeting approach, ensuring every dollar of income is allocated to a specific category. YNAB is a paid subscription service after a free trial, but its adherents consider the investment invaluable for achieving financial stability.</description>
+      <category>Daily Tools</category>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>blood</title>
       <link>https://surfaced-x.pages.dev/item/blood</link>
@@ -382,6 +390,14 @@
       <media:thumbnail url="https://pixabay.com/get/g99b17249a0e5b17a863598f6400378dbca462b5003bd6324498b4cb80f5868d896df56bb607c85c52b73808f744acfbaa32831dd8e760818f7e19d926a399e28_1280.jpg" />
     </item>
     <item>
+      <title>Wikimile</title>
+      <link>https://surfaced-x.pages.dev/item/wikimile-wikipedia-game</link>
+      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/wikimile-wikipedia-game</guid>
+      <description>Wikimile reimagines local exploration through a unique augmented reality game, drawing inspiration from titles like Pokémon Go but focusing on knowledge acquisition. Instead of virtual creatures, players collect digital Wikipedia cards linked to specific real-world geographical points.  Developed by a dedicated small team, this application fosters a sense of discovery by connecting users with often overlooked locations and their associated Wikipedia articles. By physically navigating to designated spots, players can &apos;open packs&apos; revealing these location-specific cards, unlocking fascinating snippets of local history, trivia, and general knowledge.</description>
+      <category>Hidden Gems</category>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>misterdownloadmanager</title>
       <link>https://surfaced-x.pages.dev/item/misterdownloadmanager</link>
       <guid isPermaLink="true">https://surfaced-x.pages.dev/item/misterdownloadmanager</guid>
@@ -391,6 +407,14 @@
       <enclosure url="https://images.pexels.com/photos/21854532/pexels-photo-21854532.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
       <media:content url="https://images.pexels.com/photos/21854532/pexels-photo-21854532.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
       <media:thumbnail url="https://images.pexels.com/photos/21854532/pexels-photo-21854532.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
+    </item>
+    <item>
+      <title>Trapman</title>
+      <link>https://surfaced-x.pages.dev/item/trapman-honeypot-maze</link>
+      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/trapman-honeypot-maze</guid>
+      <description>Trapman is an innovative, open-source low-interaction honeynet specifically engineered to disrupt and exhaust automated AI attack agents, such as ARTEX. It functions by presenting a seemingly complex, interconnected network of simulated services. Each service provides subtle, misleading clues that lead to the next simulated endpoint, creating an endless labyrinth. Crucially, Trapman never offers a genuine system shell or command execution, ensuring that no real system is ever compromised. The honeynet is designed to mimic the network infrastructure of a fictional freight company, providing a believable yet entirely artificial environment for ensnaring and detaining automated threats.</description>
+      <category>Hidden Gems</category>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>/dev/null</title>
@@ -523,39 +547,6 @@
       <enclosure url="https://images.pexels.com/photos/7696117/pexels-photo-7696117.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
       <media:content url="https://images.pexels.com/photos/7696117/pexels-photo-7696117.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
       <media:thumbnail url="https://images.pexels.com/photos/7696117/pexels-photo-7696117.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
-    </item>
-    <item>
-      <title>unslop</title>
-      <link>https://surfaced-x.pages.dev/item/unslop</link>
-      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/unslop</guid>
-      <description>unslop is a specialized Claude Code and Codex skill designed to transform AI-generated, often messy &apos;vibecoded&apos; user interfaces into polished, designed interfaces. It intelligently identifies and removes common AI UI &apos;slop&apos;—like excessive gradients, glows, emoji clutter, and inconsistent spacing—and applies design principles to create a cohesive look. This tool is free. Its strength lies in its ability to interpret your product&apos;s intent and meticulously refine UI elements, pass by pass, much like a human designer.</description>
-      <category>Daily Tools</category>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://images.pexels.com/photos/27141303/pexels-photo-27141303.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
-      <media:content url="https://images.pexels.com/photos/27141303/pexels-photo-27141303.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://images.pexels.com/photos/27141303/pexels-photo-27141303.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
-    </item>
-    <item>
-      <title>Egron</title>
-      <link>https://surfaced-x.pages.dev/item/egron</link>
-      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/egron</guid>
-      <description>Egron is a free and open-source firewall and network monitoring application for macOS, drawing inspiration from established tools like Little Snitch. Developed by Azzurriii, Egron empowers users with fine-grained control over all outgoing network connections originating from their Mac. It presents a comprehensive dashboard of network activity, enabling users to meticulously review and authorize or deny each application&apos;s request to access the internet. This granular oversight allows individuals to proactively manage their Mac&apos;s digital footprint, enhancing both privacy and security by ensuring that only intended and approved network traffic is allowed.</description>
-      <category>Hidden Gems</category>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://images.pexels.com/photos/26954324/pexels-photo-26954324.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
-      <media:content url="https://images.pexels.com/photos/26954324/pexels-photo-26954324.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://images.pexels.com/photos/26954324/pexels-photo-26954324.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
-    </item>
-    <item>
-      <title>dsh-Go</title>
-      <link>https://surfaced-x.pages.dev/item/dsh-go</link>
-      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/dsh-go</guid>
-      <description>dsh-Go is an Android client for DeepSeek Harness, allowing you to run and control your computer&apos;s DeepSeek Harness instance directly from your mobile device. It provides a convenient way to manage your computational tasks remotely. This tool is free to use. It excels at offering on-the-go access to your powerful computing resources without needing to be physically at your desk.</description>
-      <category>Daily Tools</category>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://images.pexels.com/photos/27038893/pexels-photo-27038893.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
-      <media:content url="https://images.pexels.com/photos/27038893/pexels-photo-27038893.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://images.pexels.com/photos/27038893/pexels-photo-27038893.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
     </item>
   </channel>
 </rss>
