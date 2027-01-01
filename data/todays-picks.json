@@ -1,19 +1,19 @@
 [
   {
-    "slug": "wikimile-wikipedia-game",
-    "title": "Wikimile",
+    "slug": "picgrep",
+    "title": "Picgrep",
     "category": "hidden-gems",
     "categoryLabel": "Hidden Gem",
-    "description": "Wikimile reimagines local exploration through a unique augmented reality game, drawing inspiration from titles like Poké",
+    "description": "Picgrep is a powerful command-line tool that functions like `ripgrep` but for local image files. It enables you to searc",
     "badge": null,
     "type": "hidden-gem"
   },
   {
-    "slug": "daily-tool-ynab-2",
-    "title": "YNAB (You Need A Budget)",
+    "slug": "smooth",
+    "title": "smooth",
     "category": "daily-tools",
     "categoryLabel": "Daily Tool",
-    "description": "YNAB is a comprehensive budgeting software designed to help users gain control of their finances by emphasizing proactiv",
+    "description": "Smooth is a minimalist, open-source shell for Windows 11, written entirely in Rust. It reimagines the core user interfac",
     "badge": null,
     "type": "tool"
   }

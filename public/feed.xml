@@ -5,8 +5,24 @@
     <link>https://surfaced-x.pages.dev</link>
     <description>Fresh discoveries, trending products, hidden gems, future tech, and daily tools — curated every day.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://surfaced-x.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>smooth</title>
+      <link>https://surfaced-x.pages.dev/item/smooth</link>
+      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/smooth</guid>
+      <description>Smooth is a minimalist, open-source shell for Windows 11, written entirely in Rust. It reimagines the core user interface elements like the taskbar, Start menu, Alt+Tab switcher, and quick settings into a single, elegant, floating bar. This &apos;glass island&apos; design aims to provide a cleaner, more visually appealing, and potentially more efficient way to interact with your Windows environment. It&apos;s a free, community-driven project focused on enhancing the Windows 11 experience.</description>
+      <category>Daily Tools</category>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Humanoit</title>
+      <link>https://surfaced-x.pages.dev/item/humanoit</link>
+      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/humanoit</guid>
+      <description>Humanoit is a comprehensive, open-source, browser-based 3D character editor designed for intuitive and accessible character creation. It enables users to meticulously sculpt detailed bodies and faces, offering a robust platform for visual design.  The tool features a sophisticated strand-based system for realistic hair styling, allowing for precise grooming and shaping. Beyond character models, Humanoit supports the design and creation of custom garments. Furthermore, it provides animation capabilities, making it a versatile solution for bringing characters to life.  All these functionalities are accessible directly within a web browser, eliminating the need for complex software installations and making 3D character development readily available.</description>
+      <category>Daily Tools</category>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>YNAB (You Need A Budget)</title>
       <link>https://surfaced-x.pages.dev/item/daily-tool-ynab-2</link>
@@ -368,6 +384,14 @@
       <media:thumbnail url="https://images.pexels.com/photos/7635005/pexels-photo-7635005.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
     </item>
     <item>
+      <title>Picgrep</title>
+      <link>https://surfaced-x.pages.dev/item/picgrep</link>
+      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/picgrep</guid>
+      <description>Picgrep is a powerful command-line tool that functions like `ripgrep` but for local image files. It enables you to search through your image library using descriptive text queries, object detection, spatial layout checks, and even OCR text matching. It&apos;s built for efficiency, running entirely locally and offline with zero telemetry, making it ideal for developers, designers, and content creators managing large visual assets. You can find images of &apos;two cats on a sofa&apos; or filter out images containing &apos;dogs&apos; with ease.</description>
+      <category>Hidden Gems</category>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>kiri</title>
       <link>https://surfaced-x.pages.dev/item/kiri</link>
       <guid isPermaLink="true">https://surfaced-x.pages.dev/item/kiri</guid>
@@ -377,6 +401,14 @@
       <enclosure url="https://images.pexels.com/photos/39277867/pexels-photo-39277867.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
       <media:content url="https://images.pexels.com/photos/39277867/pexels-photo-39277867.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
       <media:thumbnail url="https://images.pexels.com/photos/39277867/pexels-photo-39277867.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
+    </item>
+    <item>
+      <title>Windows 3.1</title>
+      <link>https://surfaced-x.pages.dev/item/windows-3-1</link>
+      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/windows-3-1</guid>
+      <description>This project brings a functional version of Windows 3.1 directly into your web browser, rendered using WebAssembly. It requires no downloads, installations, emulators, or virtual machines, offering a seamless way to experience a classic operating system. You can interact with the familiar interface, manage files within its sandboxed environment, and even explore its native applications. Developed by John Leitch, it&apos;s a fascinating dive into computing history accessible to anyone with a modern web browser.</description>
+      <category>Hidden Gems</category>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
     </item>
     <item>
       <title>rea-video</title>
@@ -503,50 +535,6 @@
       <enclosure url="https://images.pexels.com/photos/6636474/pexels-photo-6636474.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
       <media:content url="https://images.pexels.com/photos/6636474/pexels-photo-6636474.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
       <media:thumbnail url="https://images.pexels.com/photos/6636474/pexels-photo-6636474.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
-    </item>
-    <item>
-      <title>Quoteblaze</title>
-      <link>https://surfaced-x.pages.dev/item/quoteblaze</link>
-      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/quoteblaze</guid>
-      <description>Quoteblaze is an AI-powered tool designed to help writers generate compelling quotes and impactful text snippets. It analyzes your input and can suggest variations, rephrasings, and entirely new quotes that capture a specific tone or message. This freemium tool is particularly useful for content creators, marketers, and anyone looking to enhance their writing with memorable phrases. It excels at quickly producing multiple quote options for social media posts, blog intros, or even creative writing.</description>
-      <category>Daily Tools</category>
-      <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://images.pexels.com/photos/8294813/pexels-photo-8294813.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
-      <media:content url="https://images.pexels.com/photos/8294813/pexels-photo-8294813.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://images.pexels.com/photos/8294813/pexels-photo-8294813.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
-    </item>
-    <item>
-      <title>MailAccess</title>
-      <link>https://surfaced-x.pages.dev/item/mailaccess</link>
-      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/mailaccess</guid>
-      <description>MailAccess is a practical Gmail extension designed to help you assess the trustworthiness of the person or entity behind an email. Developed by an individual and available on the Chrome Web Store, it analyzes various aspects of an incoming email to identify potential red flags, such as impersonated domains or suspicious sender details. The extension provides a clear, simple rating next to the sender&apos;s name: &apos;Checks passed,&apos; &apos;Be careful,&apos; or highlights specific issues.</description>
-      <category>Hidden Gems</category>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://images.unsplash.com/photo-1786840506907-f4911c1ee3b0?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3w5MTg2MDZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc4ODM5MDd8&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" type="image/jpeg" length="0" />
-      <media:content url="https://images.unsplash.com/photo-1786840506907-f4911c1ee3b0?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3w5MTg2MDZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc4ODM5MDd8&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://images.unsplash.com/photo-1786840506907-f4911c1ee3b0?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3w5MTg2MDZ8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc4ODM5MDd8&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" />
-    </item>
-    <item>
-      <title>openidea</title>
-      <link>https://surfaced-x.pages.dev/item/openidea</link>
-      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/openidea</guid>
-      <description>OpenIDEA is a native desktop IDE built in Rust, aiming to replicate the familiar IntelliJ IDEA workflow for developers. It offers an IntelliJ IDEA-style keymap, tool windows, and the powerful &apos;search everywhere&apos; functionality, all within a fast, native application. Beyond the editor, it includes code insight, a debugger, Git integration, a terminal, and database and HTTP clients, supporting over 60 languages. It&apos;s a free and open-source project focused on delivering a premium IDE experience with excellent performance.</description>
-      <category>Daily Tools</category>
-      <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://images.pexels.com/photos/574077/pexels-photo-574077.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
-      <media:content url="https://images.pexels.com/photos/574077/pexels-photo-574077.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://images.pexels.com/photos/574077/pexels-photo-574077.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
-    </item>
-    <item>
-      <title>Undertone</title>
-      <link>https://surfaced-x.pages.dev/item/undertone</link>
-      <guid isPermaLink="true">https://surfaced-x.pages.dev/item/undertone</guid>
-      <description>Undertone is a pioneering offline messaging application that utilizes near-ultrasonic sound waves for peer-to-peer communication. This innovative system allows devices in close proximity to exchange messages without requiring any internet connection, Wi-Fi, or mobile data. Developed by Sairaj Balaji, Undertone establishes a decentralized network where messages are securely signed with each device&apos;s unique key. The application also supports message relaying through other users, enhancing its reach and resilience. This unique approach to communication bypasses traditional network infrastructure, offering a distinct method for secure data exchange.</description>
-      <category>Hidden Gems</category>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-      <enclosure url="https://images.pexels.com/photos/7696117/pexels-photo-7696117.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" type="image/jpeg" length="0" />
-      <media:content url="https://images.pexels.com/photos/7696117/pexels-photo-7696117.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://images.pexels.com/photos/7696117/pexels-photo-7696117.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" />
     </item>
   </channel>
 </rss>

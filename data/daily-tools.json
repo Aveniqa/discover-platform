@@ -1,61 +1,5 @@
 [
   {
-    "id": 874,
-    "slug": "streamdeck-workflow-automation",
-    "toolName": "Elgato Stream Deck",
-    "seoTitle": "Stream Deck — Customizable macro keyboard",
-    "whatItDoes": "The Elgato Stream Deck is a physical device featuring a grid of LCD keys that can be programmed to trigger a vast array of actions with a single press. It's designed to streamline workflows by acting as a dynamic control panel for software, applications, and system functions. Users can assign custom icons to each key, creating visual shortcuts for everything from launching applications and opening specific files to controlling smart home devices and executing complex multi-step macros. The accompanying software is free, and the hardware comes in various sizes at different price points.",
-    "category": "Productivity",
-    "whyItIsUseful": "For anyone who uses a computer for more than just basic browsing, the Stream Deck offers unparalleled efficiency gains. Imagine launching your entire creative suite with one button, or switching between virtual desktops and muting your microphone during a video call without looking away from your main screen. Its integration capabilities are extensive, supporting popular apps like OBS Studio, Twitch, Zoom, and many more through official plugins and community-developed integrations. Power users and streamers especially benefit from the ability to automate repetitive tasks and manage complex setups with ease, saving significant time and reducing cognitive load.",
-    "imageIdea": "programmable keyboard macro controller",
-    "websiteLink": "https://www.elgato.com/en/stream-deck",
-    "type": "tool",
-    "dateAdded": "2026-07-04",
-    "screenshotUrl": "/screenshots/streamdeck-workflow-automation.webp",
-    "everydayUse": "You might press a key to quickly switch to your budget spreadsheet on a Sunday afternoon. Later, you could use it to launch your favorite music app for a study session. It's also useful for opening a folder of travel documents before a group trip.",
-    "signals": {
-      "checkedAt": "2026-10-28",
-      "video": {
-        "id": "M7vYAwuvWqw",
-        "title": "What is Elgato Stream Deck + XL? Introduction and overview",
-        "channel": "Elgato",
-        "durationSec": 502
-      }
-    }
-  },
-  {
-    "id": 875,
-    "slug": "openwiki",
-    "toolName": "openwiki",
-    "seoTitle": "openwiki — AI agent documentation generator",
-    "whatItDoes": "OpenWiki is a command-line interface (CLI) tool designed to automate the process of writing and maintaining documentation for your AI agents. It scans your codebase, understands the agent's functions and parameters, and generates clear, structured documentation. This process eliminates the manual, often tedious task of documenting AI systems, ensuring that your agents remain understandable and maintainable as they evolve. OpenWiki is free and open-source, making it an accessible solution for developers working with AI agents.",
-    "category": "Developer",
-    "whyItIsUseful": "For anyone building and deploying AI agents, keeping documentation up-to-date is a significant challenge. OpenWiki directly addresses this by integrating documentation generation into the development workflow. Its ability to parse code and automatically create relevant documentation saves countless hours of manual writing and ensures consistency. This is particularly valuable in fast-paced AI development where agents are frequently updated. Developers can trust that their agent's functionality, inputs, and outputs are clearly explained, fostering better collaboration and easier onboarding for new team members. The tool's integration with common development practices makes it seamless to adopt. Users on GitHub praise its efficiency and accuracy in capturing agent logic, making complex AI systems more transparent and manageable.",
-    "imageIdea": "coding terminal documentation generation",
-    "websiteLink": "https://github.com/langchain-ai/openwiki",
-    "type": "tool",
-    "dateAdded": "2026-07-05",
-    "screenshotUrl": "/screenshots/openwiki.webp",
-    "everydayUse": "When you need to quickly explain your AI project to a new team member joining next week, you'll use openwiki. If you're about to go on vacation and want to leave detailed notes on how your agent works for whoever covers for you, openwiki is the tool.",
-    "signals": {
-      "checkedAt": "2026-10-28",
-      "github": {
-        "repo": "langchain-ai/openwiki",
-        "stars": 17557,
-        "forks": 1297,
-        "archived": false,
-        "pushedAt": "2026-10-28",
-        "license": "MIT"
-      },
-      "video": {
-        "id": "XNX-1h2K-9U",
-        "title": "Building Docs for Agents, Not Humans: Inside OpenWiki",
-        "channel": "LangChain",
-        "durationSec": 1012
-      }
-    }
-  },
-  {
     "id": 876,
     "slug": "tencent-edgeone-makers",
     "toolName": "Tencent EdgeOne Makers",
@@ -8565,6 +8509,62 @@
     "dateAdded": "2026-12-30",
     "signals": {
       "checkedAt": "2026-12-30"
+    }
+  },
+  {
+    "id": 1314,
+    "slug": "humanoit",
+    "toolName": "Humanoit",
+    "seoTitle": "Humanoit — 3D Character Editor",
+    "whatItDoes": "Humanoit is a comprehensive, open-source, browser-based 3D character editor designed for intuitive and accessible character creation. It enables users to meticulously sculpt detailed bodies and faces, offering a robust platform for visual design.  The tool features a sophisticated strand-based system for realistic hair styling, allowing for precise grooming and shaping. Beyond character models, Humanoit supports the design and creation of custom garments. Furthermore, it provides animation capabilities, making it a versatile solution for bringing characters to life.  All these functionalities are accessible directly within a web browser, eliminating the need for complex software installations and making 3D character development readily available.",
+    "category": "Design",
+    "whyItIsUseful": "Humanoit serves as a remarkably accessible gateway into the world of 3D character design, proving especially beneficial for independent game developers, aspiring animators, and educational contexts. Its browser-based architecture ensures compatibility across a wide range of devices, democratizing access to advanced 3D tools. The open-source nature fosters a collaborative environment, inviting community-driven enhancements and expansions. A standout feature is its advanced strand-based hair grooming, which provides professional-grade control typically found in more specialized software. This makes Humanoit ideal for rapid prototyping and efficient iteration on character concepts, bypassing the significant learning curves and financial barriers associated with traditional 3D modeling suites.",
+    "everydayUse": "You can use Humanoit to quickly design a unique avatar for your favorite metaverse platform or to create character concepts for a personal art project. It’s also great for educators wanting to demonstrate character modeling principles to students without requiring specialized software licenses.",
+    "imageIdea": "3d character model wireframe",
+    "websiteLink": "https://github.com/azakhary/humanoit",
+    "type": "tool",
+    "dateAdded": "2027-01-01",
+    "signals": {
+      "checkedAt": "2027-01-01",
+      "github": {
+        "repo": "azakhary/humanoit",
+        "stars": 9419,
+        "forks": 1370,
+        "archived": false,
+        "pushedAt": "2027-01-01",
+        "license": "MIT"
+      },
+      "video": {
+        "id": "7endPwtrHvQ",
+        "title": "Trying out Humanoit an Open Source Character Creator tool (that comes with AI agent MCP Server)",
+        "channel": "Dream Dimension",
+        "durationSec": 341
+      }
+    }
+  },
+  {
+    "id": 1315,
+    "slug": "smooth",
+    "toolName": "smooth",
+    "seoTitle": "smooth — Windows 11 Shell",
+    "whatItDoes": "Smooth is a minimalist, open-source shell for Windows 11, written entirely in Rust. It reimagines the core user interface elements like the taskbar, Start menu, Alt+Tab switcher, and quick settings into a single, elegant, floating bar. This 'glass island' design aims to provide a cleaner, more visually appealing, and potentially more efficient way to interact with your Windows environment. It's a free, community-driven project focused on enhancing the Windows 11 experience.",
+    "category": "Design",
+    "whyItIsUseful": "For users seeking a departure from the standard Windows 11 UI, Smooth offers a refreshing and modern aesthetic. Its floating glass islands can reduce visual clutter and provide a more focused workspace. The integration of multiple functions into a single bar streamlines navigation, potentially saving time on common tasks. Its Rust foundation suggests a focus on performance and stability. Enthusiasts of minimalist design and those looking to customize their desktop experience will find Smooth particularly appealing, offering a unique visual identity for their machine.",
+    "everydayUse": "You'd reach for Smooth when you want your Windows desktop to feel less cluttered and more visually engaging. It’s perfect for those who prefer a clean workspace for coding, writing, or simply browsing, offering a more sophisticated way to manage your open applications and system controls.",
+    "imageIdea": "windows 11 taskbar replacement",
+    "websiteLink": "https://github.com/fursonek/smooth",
+    "type": "tool",
+    "dateAdded": "2027-01-01",
+    "signals": {
+      "checkedAt": "2027-01-01",
+      "github": {
+        "repo": "fursonek/smooth",
+        "stars": 15153,
+        "forks": 1642,
+        "archived": false,
+        "pushedAt": "2026-12-29",
+        "license": "GPL-3.0"
+      }
     }
   }
 ]

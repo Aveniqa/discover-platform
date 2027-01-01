@@ -49392,5 +49392,101 @@
       }
     },
     "archivedAt": "2026-12-30"
+  },
+  {
+    "id": 822,
+    "slug": "right-to-local-intelligence",
+    "name": "Right to Local Intelligence",
+    "seoTitle": "Right to Local Intelligence — Protects your data",
+    "whatItDoes": "The 'Right to Local Intelligence' initiative advocates for individuals' fundamental rights to control and understand the data collected about them locally, especially from IoT devices and smart home technologies. It highlights the growing concerns around pervasive data collection by connected devices in our homes and environments, and the lack of transparency and user control over this information. The project aims to educate the public and policymakers about these issues, pushing for stronger regulations and technical standards that empower individuals to manage their digital footprint.",
+    "category": "Reference",
+    "whyItIsUseful": "While data privacy is a well-known concern, the specific angle of 'local intelligence' – data generated and potentially processed within your own devices and home network – is less commonly discussed. This initiative provides a crucial lens on the invisible data streams emanating from our increasingly connected lives. It's useful for anyone concerned about the privacy implications of smart speakers, security cameras, fitness trackers, and other Internet of Things (IoT) devices that are becoming ubiquitous. By focusing on local data, it tackles privacy issues at their source, offering a more granular and actionable approach to data control than general privacy policies often provide. It's particularly valuable for tech-savvy individuals and privacy advocates seeking to understand and influence the evolving landscape of personal data.",
+    "imageIdea": "digital key unlocking a smart home",
+    "websiteLink": "https://righttointelligence.org/",
+    "type": "hidden-gem",
+    "dateAdded": "2026-07-03",
+    "screenshotUrl": "/screenshots/right-to-local-intelligence.webp",
+    "everydayUse": "You're setting up a new smart speaker and want to know what data it's collecting about your conversations. When planning a group vacation, you want to understand how your shared location data might be used by travel apps.",
+    "signals": {
+      "checkedAt": "2026-11-30"
+    },
+    "archivedAt": "2027-01-01"
+  },
+  {
+    "id": 823,
+    "slug": "virginia-bans-sale-of-geolocation-data",
+    "name": "Virginia bans sale of geolocation data",
+    "seoTitle": "Virginia bans sale of geolocation data — Privacy law",
+    "whatItDoes": "This article from Hunton Andrews Kurth LLP details the landmark legislation passed in Virginia that prohibits the sale of geolocation data without consumer consent. It explains the specifics of the law, including what constitutes 'geolocation data' and the implications for businesses that collect, process, or sell such information. The ban aims to give individuals greater control over their location data, which can be highly sensitive and revealing about their habits, routines, and personal associations. It represents a significant step forward in consumer privacy protection regarding location tracking.",
+    "category": "Reference",
+    "whyItIsUseful": "While many states are enacting privacy laws, Virginia's ban on the sale of geolocation data is a particularly strong and focused piece of legislation that directly addresses a highly sensitive data type. This article is useful for understanding the practical implications of such a ban, not just for consumers but also for businesses operating in or marketing to Virginia. It highlights a critical trend where governments are increasingly recognizing the unique privacy risks associated with location data and are taking concrete steps to regulate its monetization. Anyone involved in marketing, data analytics, or concerned about their own location privacy will find this information essential for navigating current and future data regulations. It signals a growing regulatory environment that prioritizes user consent for precise personal information.",
+    "imageIdea": "no trespassing sign over a GPS icon",
+    "websiteLink": "https://www.hunton.com/privacy-and-cybersecurity-law-blog/virginia-bans-sale-of-geolocation-data",
+    "type": "hidden-gem",
+    "dateAdded": "2026-07-03",
+    "screenshotUrl": "/screenshots/virginia-bans-sale-of-geolocation-data.webp",
+    "everydayUse": "You're reviewing your company's data privacy policy before a client meeting. You're also helping a friend understand how their fitness app uses their location after they mention privacy concerns.",
+    "signals": {
+      "checkedAt": "2026-11-30"
+    },
+    "archivedAt": "2027-01-01"
+  },
+  {
+    "id": 874,
+    "slug": "streamdeck-workflow-automation",
+    "toolName": "Elgato Stream Deck",
+    "seoTitle": "Stream Deck — Customizable macro keyboard",
+    "whatItDoes": "The Elgato Stream Deck is a physical device featuring a grid of LCD keys that can be programmed to trigger a vast array of actions with a single press. It's designed to streamline workflows by acting as a dynamic control panel for software, applications, and system functions. Users can assign custom icons to each key, creating visual shortcuts for everything from launching applications and opening specific files to controlling smart home devices and executing complex multi-step macros. The accompanying software is free, and the hardware comes in various sizes at different price points.",
+    "category": "Productivity",
+    "whyItIsUseful": "For anyone who uses a computer for more than just basic browsing, the Stream Deck offers unparalleled efficiency gains. Imagine launching your entire creative suite with one button, or switching between virtual desktops and muting your microphone during a video call without looking away from your main screen. Its integration capabilities are extensive, supporting popular apps like OBS Studio, Twitch, Zoom, and many more through official plugins and community-developed integrations. Power users and streamers especially benefit from the ability to automate repetitive tasks and manage complex setups with ease, saving significant time and reducing cognitive load.",
+    "imageIdea": "programmable keyboard macro controller",
+    "websiteLink": "https://www.elgato.com/en/stream-deck",
+    "type": "tool",
+    "dateAdded": "2026-07-04",
+    "screenshotUrl": "/screenshots/streamdeck-workflow-automation.webp",
+    "everydayUse": "You might press a key to quickly switch to your budget spreadsheet on a Sunday afternoon. Later, you could use it to launch your favorite music app for a study session. It's also useful for opening a folder of travel documents before a group trip.",
+    "signals": {
+      "checkedAt": "2026-10-28",
+      "video": {
+        "id": "M7vYAwuvWqw",
+        "title": "What is Elgato Stream Deck + XL? Introduction and overview",
+        "channel": "Elgato",
+        "durationSec": 502
+      }
+    },
+    "archivedAt": "2027-01-01"
+  },
+  {
+    "id": 875,
+    "slug": "openwiki",
+    "toolName": "openwiki",
+    "seoTitle": "openwiki — AI agent documentation generator",
+    "whatItDoes": "OpenWiki is a command-line interface (CLI) tool designed to automate the process of writing and maintaining documentation for your AI agents. It scans your codebase, understands the agent's functions and parameters, and generates clear, structured documentation. This process eliminates the manual, often tedious task of documenting AI systems, ensuring that your agents remain understandable and maintainable as they evolve. OpenWiki is free and open-source, making it an accessible solution for developers working with AI agents.",
+    "category": "Developer",
+    "whyItIsUseful": "For anyone building and deploying AI agents, keeping documentation up-to-date is a significant challenge. OpenWiki directly addresses this by integrating documentation generation into the development workflow. Its ability to parse code and automatically create relevant documentation saves countless hours of manual writing and ensures consistency. This is particularly valuable in fast-paced AI development where agents are frequently updated. Developers can trust that their agent's functionality, inputs, and outputs are clearly explained, fostering better collaboration and easier onboarding for new team members. The tool's integration with common development practices makes it seamless to adopt. Users on GitHub praise its efficiency and accuracy in capturing agent logic, making complex AI systems more transparent and manageable.",
+    "imageIdea": "coding terminal documentation generation",
+    "websiteLink": "https://github.com/langchain-ai/openwiki",
+    "type": "tool",
+    "dateAdded": "2026-07-05",
+    "screenshotUrl": "/screenshots/openwiki.webp",
+    "everydayUse": "When you need to quickly explain your AI project to a new team member joining next week, you'll use openwiki. If you're about to go on vacation and want to leave detailed notes on how your agent works for whoever covers for you, openwiki is the tool.",
+    "signals": {
+      "checkedAt": "2026-10-28",
+      "github": {
+        "repo": "langchain-ai/openwiki",
+        "stars": 17557,
+        "forks": 1297,
+        "archived": false,
+        "pushedAt": "2026-10-28",
+        "license": "MIT"
+      },
+      "video": {
+        "id": "XNX-1h2K-9U",
+        "title": "Building Docs for Agents, Not Humans: Inside OpenWiki",
+        "channel": "LangChain",
+        "durationSec": 1012
+      }
+    },
+    "archivedAt": "2027-01-01"
   }
 ]

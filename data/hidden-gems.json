@@ -1,41 +1,5 @@
 [
   {
-    "id": 822,
-    "slug": "right-to-local-intelligence",
-    "name": "Right to Local Intelligence",
-    "seoTitle": "Right to Local Intelligence — Protects your data",
-    "whatItDoes": "The 'Right to Local Intelligence' initiative advocates for individuals' fundamental rights to control and understand the data collected about them locally, especially from IoT devices and smart home technologies. It highlights the growing concerns around pervasive data collection by connected devices in our homes and environments, and the lack of transparency and user control over this information. The project aims to educate the public and policymakers about these issues, pushing for stronger regulations and technical standards that empower individuals to manage their digital footprint.",
-    "category": "Reference",
-    "whyItIsUseful": "While data privacy is a well-known concern, the specific angle of 'local intelligence' – data generated and potentially processed within your own devices and home network – is less commonly discussed. This initiative provides a crucial lens on the invisible data streams emanating from our increasingly connected lives. It's useful for anyone concerned about the privacy implications of smart speakers, security cameras, fitness trackers, and other Internet of Things (IoT) devices that are becoming ubiquitous. By focusing on local data, it tackles privacy issues at their source, offering a more granular and actionable approach to data control than general privacy policies often provide. It's particularly valuable for tech-savvy individuals and privacy advocates seeking to understand and influence the evolving landscape of personal data.",
-    "imageIdea": "digital key unlocking a smart home",
-    "websiteLink": "https://righttointelligence.org/",
-    "type": "hidden-gem",
-    "dateAdded": "2026-07-03",
-    "screenshotUrl": "/screenshots/right-to-local-intelligence.webp",
-    "everydayUse": "You're setting up a new smart speaker and want to know what data it's collecting about your conversations. When planning a group vacation, you want to understand how your shared location data might be used by travel apps.",
-    "signals": {
-      "checkedAt": "2026-11-30"
-    }
-  },
-  {
-    "id": 823,
-    "slug": "virginia-bans-sale-of-geolocation-data",
-    "name": "Virginia bans sale of geolocation data",
-    "seoTitle": "Virginia bans sale of geolocation data — Privacy law",
-    "whatItDoes": "This article from Hunton Andrews Kurth LLP details the landmark legislation passed in Virginia that prohibits the sale of geolocation data without consumer consent. It explains the specifics of the law, including what constitutes 'geolocation data' and the implications for businesses that collect, process, or sell such information. The ban aims to give individuals greater control over their location data, which can be highly sensitive and revealing about their habits, routines, and personal associations. It represents a significant step forward in consumer privacy protection regarding location tracking.",
-    "category": "Reference",
-    "whyItIsUseful": "While many states are enacting privacy laws, Virginia's ban on the sale of geolocation data is a particularly strong and focused piece of legislation that directly addresses a highly sensitive data type. This article is useful for understanding the practical implications of such a ban, not just for consumers but also for businesses operating in or marketing to Virginia. It highlights a critical trend where governments are increasingly recognizing the unique privacy risks associated with location data and are taking concrete steps to regulate its monetization. Anyone involved in marketing, data analytics, or concerned about their own location privacy will find this information essential for navigating current and future data regulations. It signals a growing regulatory environment that prioritizes user consent for precise personal information.",
-    "imageIdea": "no trespassing sign over a GPS icon",
-    "websiteLink": "https://www.hunton.com/privacy-and-cybersecurity-law-blog/virginia-bans-sale-of-geolocation-data",
-    "type": "hidden-gem",
-    "dateAdded": "2026-07-03",
-    "screenshotUrl": "/screenshots/virginia-bans-sale-of-geolocation-data.webp",
-    "everydayUse": "You're reviewing your company's data privacy policy before a client meeting. You're also helping a friend understand how their fitness app uses their location after they mention privacy concerns.",
-    "signals": {
-      "checkedAt": "2026-11-30"
-    }
-  },
-  {
     "id": 824,
     "slug": "carplay-is-additive",
     "name": "CarPlay Is Additive",
@@ -4997,7 +4961,7 @@
     "dateAdded": "2026-09-02",
     "screenshotUrl": "/screenshots/lwn-net-articles-1090585.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2027-01-01"
     }
   },
   {
@@ -5015,7 +4979,7 @@
     "dateAdded": "2026-09-02",
     "screenshotUrl": "/screenshots/dfarq-homeip-net-commodore-64.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2027-01-01"
     }
   },
   {
@@ -5033,7 +4997,7 @@
     "dateAdded": "2026-09-03",
     "screenshotUrl": "/screenshots/weedout-safari-extension.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2027-01-01"
     }
   },
   {
@@ -5051,7 +5015,7 @@
     "dateAdded": "2026-09-03",
     "screenshotUrl": "/screenshots/text-to-latex-for-math.webp",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2027-01-01",
       "video": {
         "id": "j06Lt5ztyZA",
         "title": "How to Convert Equations to LaTeX on Mac with Mathpix Snipping Tool (Step-by-Step Guide)",
@@ -5075,7 +5039,7 @@
     "dateAdded": "2026-09-03",
     "screenshotUrl": "/screenshots/himalayan-sound-healing-library.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2027-01-01"
     }
   },
   {
@@ -5093,7 +5057,7 @@
     "dateAdded": "2026-09-03",
     "screenshotUrl": "/screenshots/historical-census-data-browser.webp",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2027-01-01",
       "video": {
         "id": "tZR0aDwr91s",
         "title": "IPUMS USA Data Extract System Tutorial",
@@ -5117,7 +5081,7 @@
     "dateAdded": "2026-09-04",
     "screenshotUrl": "/screenshots/collusion-wiki.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2027-01-01"
     }
   },
   {
@@ -5135,7 +5099,7 @@
     "dateAdded": "2026-09-04",
     "screenshotUrl": "/screenshots/own-time.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2027-01-01"
     }
   },
   {
@@ -5152,7 +5116,7 @@
     "type": "hidden-gem",
     "dateAdded": "2026-09-04",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2027-01-01"
     }
   },
   {
@@ -5170,7 +5134,7 @@
     "dateAdded": "2026-09-04",
     "screenshotUrl": "/screenshots/text-based-game-engine-ink.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2027-01-01"
     }
   },
   {
@@ -5188,7 +5152,7 @@
     "dateAdded": "2026-09-05",
     "screenshotUrl": "/screenshots/recroom-social.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2027-01-01"
     }
   },
   {
@@ -5206,7 +5170,7 @@
     "dateAdded": "2026-09-05",
     "screenshotUrl": "/screenshots/matrix-chat-clients.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2027-01-01"
     }
   },
   {
@@ -5224,12 +5188,12 @@
     "dateAdded": "2026-09-05",
     "screenshotUrl": "/screenshots/remnote-knowledge-management.webp",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2027-01-01",
       "video": {
-        "id": "5w4hCMcojl4",
-        "title": "Ultimate RemNote Review: Best Student Note-Taking App?",
-        "channel": "Tool Finder",
-        "durationSec": 839
+        "id": "zTCv_5q96nw",
+        "title": "Ultimate Study Tool [How To Use RemNote Like A Pro]",
+        "channel": "TheMDJourney",
+        "durationSec": 1477
       }
     }
   },
@@ -5247,7 +5211,7 @@
     "type": "hidden-gem",
     "dateAdded": "2026-09-05",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2027-01-01"
     }
   },
   {
@@ -5266,7 +5230,7 @@
     "dateAdded": "2026-09-06",
     "screenshotUrl": "/screenshots/cloud-in-a-bottle.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2027-01-01"
     }
   },
   {
@@ -5283,7 +5247,7 @@
     "type": "hidden-gem",
     "dateAdded": "2026-09-06",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2027-01-01"
     }
   },
   {
@@ -5300,12 +5264,12 @@
     "type": "hidden-gem",
     "dateAdded": "2026-09-06",
     "signals": {
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2027-01-01",
       "video": {
-        "id": "9dE5OWBw4fE",
-        "title": "What is the Encyclopedia of Life?",
-        "channel": "Encyclopedia of Life",
-        "durationSec": 105
+        "id": "g-_p5F3Lq40",
+        "title": "EOL - Encyclopedia of Life",
+        "channel": "andrewore",
+        "durationSec": 241
       }
     }
   },
@@ -5324,7 +5288,7 @@
     "dateAdded": "2026-09-06",
     "screenshotUrl": "/screenshots/archive-of-scientific-philosophy.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2027-01-01"
     }
   },
   {
@@ -5341,7 +5305,7 @@
     "type": "hidden-gem",
     "dateAdded": "2026-09-07",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2027-01-01"
     }
   },
   {
@@ -5359,7 +5323,13 @@
     "dateAdded": "2026-09-07",
     "screenshotUrl": "/screenshots/markmap-visualize-markdown.webp",
     "signals": {
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2027-01-01",
+      "video": {
+        "id": "SYIFAcoI7vM",
+        "title": "🔴 Crea Mapas Mentales Interactivos en Segundos! Tutorial con Markmap.js.org y ChatGPT | Diagramas🔵",
+        "channel": "Asesor Juan Manuel",
+        "durationSec": 422
+      }
     }
   },
   {
@@ -7522,6 +7492,48 @@
     "dateAdded": "2026-12-30",
     "signals": {
       "checkedAt": "2026-12-30"
+    }
+  },
+  {
+    "id": 1279,
+    "slug": "windows-3-1",
+    "name": "Windows 3.1",
+    "seoTitle": "Windows 3.1 — Run retro OS in browser",
+    "whatItDoes": "This project brings a functional version of Windows 3.1 directly into your web browser, rendered using WebAssembly. It requires no downloads, installations, emulators, or virtual machines, offering a seamless way to experience a classic operating system. You can interact with the familiar interface, manage files within its sandboxed environment, and even explore its native applications. Developed by John Leitch, it's a fascinating dive into computing history accessible to anyone with a modern web browser.",
+    "category": "Entertainment",
+    "whyItIsUseful": "For designers and developers interested in the evolution of user interfaces and operating systems, this is an invaluable, no-fuss tool. It allows for direct interaction with a foundational OS without any technical overhead. Unlike historical simulations or documentaries, you can actually *use* Windows 3.1, opening up possibilities for UI inspiration, nostalgia trips, or even testing early web design aesthetics. Its accessibility makes it a unique educational resource and a delightful curiosity for anyone who appreciates digital heritage.",
+    "everydayUse": "You might fire this up on a lazy Sunday afternoon when you're curious about early graphical user interfaces, or when a specific retro design aesthetic sparks your interest. It's perfect for a quick, nostalgic dive into a bygone era of computing.",
+    "imageIdea": "retro CRT monitor with Windows 3.1 logo",
+    "websiteLink": "https://john-leitch.github.io/win31.html",
+    "type": "hidden-gem",
+    "dateAdded": "2027-01-01",
+    "signals": {
+      "checkedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": 1280,
+    "slug": "picgrep",
+    "name": "Picgrep",
+    "seoTitle": "Picgrep — Image search for terminals",
+    "whatItDoes": "Picgrep is a powerful command-line tool that functions like `ripgrep` but for local image files. It enables you to search through your image library using descriptive text queries, object detection, spatial layout checks, and even OCR text matching. It's built for efficiency, running entirely locally and offline with zero telemetry, making it ideal for developers, designers, and content creators managing large visual assets. You can find images of 'two cats on a sofa' or filter out images containing 'dogs' with ease.",
+    "category": "Developer",
+    "whyItIsUseful": "This tool is a game-changer for anyone who struggles to organize and find images quickly. While most visual search tools are cloud-based or require complex indexing, Picgrep offers a private, offline solution integrated directly into your terminal workflow. Its ability to combine multiple search criteria, like object presence and exclusion, makes it far more nuanced than simple filename searches. Power users appreciate its speed, customizability, and the fact that it respects data privacy by operating locally. It's particularly beneficial for those working with AI coding agents or managing vast digital asset libraries.",
+    "everydayUse": "When you need to find a specific photo for a project but can't recall the filename, you'd reach for Picgrep. Describe what you're looking for, like 'a cityscape at sunset,' and it quickly presents relevant matches from your local drive.",
+    "imageIdea": "magnifying glass over a digital photo collage",
+    "websiteLink": "https://github.com/sunmodza/picgrep",
+    "type": "hidden-gem",
+    "dateAdded": "2027-01-01",
+    "signals": {
+      "checkedAt": "2027-01-01",
+      "github": {
+        "repo": "sunmodza/picgrep",
+        "stars": 396,
+        "forks": 12,
+        "archived": false,
+        "pushedAt": "2027-01-01",
+        "license": "MIT"
+      }
     }
   }
 ]
